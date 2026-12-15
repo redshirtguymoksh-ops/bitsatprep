@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=20261215c">
+<link rel="stylesheet" href="assets/css/site.css?v=20261215d">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -109,11 +109,7 @@
 <main>
 
 <!-- ============ HERO ============ -->
-<section class="hero hero-video">
-  <div class="hero-bg" aria-hidden="true">
-    <img src="assets/campus/hero-poster.webp" alt="" width="1280" height="720" fetchpriority="low">
-    <video muted loop playsinline preload="none" data-src-mp4="assets/campus/campuses.mp4"></video>
-  </div>
+<section class="hero">
   <div class="wrap hero-grid">
     <div>
       <div id="resumeSlot"></div>
@@ -152,12 +148,14 @@
       <div class="preview-caption">Illustration with sample numbers</div>
     </div>
   </div>
-  <div class="wrap campus-switch" role="group" aria-label="Choose the campus drawn in the background">
-    <span>In the background:</span>
-    <button type="button" data-campus="pilani" aria-pressed="true">Pilani</button>
-    <button type="button" data-campus="goa" aria-pressed="false">Goa</button>
-    <button type="button" data-campus="hyderabad" aria-pressed="false">Hyderabad</button>
-  </div>
+  <figure class="wrap campus-band">
+    <img src="assets/campus/campuses-band-1600.webp" srcset="assets/campus/campuses-band-1000.webp 1000w, assets/campus/campuses-band-1600.webp 1600w" sizes="(max-width: 1200px) 100vw, 1200px" width="1600" height="343" loading="lazy" alt="Watercolour illustration of the main buildings at BITS Pilani, Goa and Hyderabad">
+    <figcaption>
+      <a href="bitsat-cutoff.html" style="left:19.4%">Pilani</a>
+      <a href="bitsat-cutoff.html" style="left:50%">Goa</a>
+      <a href="bitsat-cutoff.html" style="left:80.5%">Hyderabad</a>
+    </figcaption>
+  </figure>
 </section>
 
 <!-- ============ METHOD ============ -->
@@ -461,6 +459,6 @@
 </footer>
 
 <script src="assets/js/core.js?v=20261215b" defer></script>
-<script src="assets/js/home.js?v=20261215b" defer></script>
+<script src="assets/js/home.js?v=20261215d" defer></script>
 </body>
 </html>
