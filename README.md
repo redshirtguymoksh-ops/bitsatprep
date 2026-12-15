@@ -2,7 +2,7 @@
 
 Free BITSAT mock tests with analysis and a mistake notebook. No login. A student's attempts are saved only in their own browser.
 
-Name and domain: **BitsatPrep / www.bitsatprep.com**.
+Name and domain: **BitsatPrep / bitsatprep.com**.
 
 ## What is in this folder
 
