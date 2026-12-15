@@ -1,0 +1,12 @@
+{
+  "id": "mock-2",
+  "title": "BITSAT Mock Test 2",
+  "durationMin": 180,
+  "sections": [
+    { "id": "physics",   "name": "Physics",             "short": "Phy",  "file": "physics.txt",   "prefix": "P", "count": 30, "bonusPrefix": "PB", "bonusCount": 3 },
+    { "id": "chemistry", "name": "Chemistry",           "short": "Chem", "file": "chemistry.txt", "prefix": "C", "count": 30, "bonusPrefix": "CB", "bonusCount": 3 },
+    { "id": "english",   "name": "English Proficiency", "short": "Eng",  "file": "english.txt",   "prefix": "E", "count": 10 },
+    { "id": "reasoning", "name": "Logical Reasoning",   "short": "LR",   "file": "reasoning.txt", "prefix": "L", "count": 20, "bonusPrefix": "LB", "bonusCount": 3 },
+    { "id": "maths",     "name": "Mathematics",         "short": "Math", "file": "maths.txt",     "prefix": "M", "count": 40, "bonusPrefix": "MB", "bonusCount": 3 }
+  ]
+}

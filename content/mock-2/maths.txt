@@ -1,0 +1,472 @@
+### M01
+TOPIC: Sets, Relations & Functions
+LEVEL: easy
+Q: Let \( A = \{1, 2, 3\} \). The number of reflexive relations on \( A \) is
+A: \( 8 \)
+B: \( 64 \)
+C: \( 512 \)
+D: \( 27 \)
+ANS: B
+SOL: \( A \times A \) has \( 9 \) ordered pairs. A reflexive relation must contain the 3 pairs \( (1,1), (2,2), (3,3) \), and each of the other 6 pairs may be put in or left out freely. So the number is \( 2^{6} = 64 \). Trap: \( 2^{9} = 512 \) counts all relations on \( A \), and \( 2^{3} = 8 \) wrongly treats the diagonal pairs as the free ones.
+
+### M02
+TOPIC: Sets, Relations & Functions
+LEVEL: medium
+Q: Let \( f(x) = \dfrac{ax + 3}{x - 2} \) for \( x \ne 2 \), where \( a \) is a real constant. If \( f(f(x)) = x \) for every \( x \) in the domain, then \( a \) equals
+A: \( -2 \)
+B: \( 3 \)
+C: \( \dfrac{1}{2} \)
+D: \( 2 \)
+ANS: D
+SOL: Substituting, \( f(f(x)) = \frac{a(ax + 3) + 3(x - 2)}{(ax + 3) - 2(x - 2)} = \frac{(a^2 + 3)x + 3a - 6}{(a - 2)x + 7} \). For this to equal \( x \) for all \( x \) we need \( (a^2 + 3)x + 3a - 6 = (a - 2)x^2 + 7x \), so \( a - 2 = 0 \), \( a^2 + 3 = 7 \) and \( 3a - 6 = 0 \). All three hold only for \( a = 2 \). (Shortcut: \( \frac{ax + b}{cx + d} \) is its own inverse when \( a + d = 0 \), here \( a - 2 = 0 \).) Trap: \( a = -2 \) satisfies \( a^2 + 3 = 7 \) but not the other two conditions.
+
+### M03
+TOPIC: Complex Numbers
+LEVEL: easy
+Q: Where \( i = \sqrt{-1} \), the value of \( i + i^2 + i^3 + \dots + i^{102} \) is
+A: \( -1 + i \)
+B: \( -1 - i \)
+C: \( 0 \)
+D: \( 1 + i \)
+ANS: A
+SOL: Every block of four consecutive powers \( i + i^2 + i^3 + i^4 = i - 1 - i + 1 = 0 \), so the first 100 terms add up to 0. The remaining terms are \( i^{101} = i^{100} \cdot i = i \) and \( i^{102} = i^{100} \cdot i^2 = -1 \). Sum \( = -1 + i \). Trap: the answer is not 0, because 102 is not a multiple of 4; and \( i^{101} \) is \( i \), not \( -i \) (which would give \( -1 - i \)).
+
+### M04
+TOPIC: Complex Numbers
+LEVEL: medium
+Q: The set of all complex numbers \( z \) satisfying \( |z - 2| = 2|z + 1| \) is a circle with
+A: centre \( (2, 0) \) and radius \( 2 \)
+B: centre \( (-2, 0) \) and radius \( 4 \)
+C: centre \( (-2, 0) \) and radius \( 2 \)
+D: centre \( (-1, 0) \) and radius \( 1 \)
+ANS: C
+SOL: Put \( z = x + iy \) and square: \( (x - 2)^2 + y^2 = 4\left[(x + 1)^2 + y^2\right] \). This gives \( x^2 - 4x + 4 + y^2 = 4x^2 + 8x + 4 + 4y^2 \), that is \( 3x^2 + 3y^2 + 12x = 0 \), or \( x^2 + y^2 + 4x = 0 \). So the centre is \( (-2, 0) \) and the radius is \( \sqrt{4} = 2 \). Check: \( z = 0 \) and \( z = -4 \) both satisfy the equation. Trap: radius 4 takes the coefficient of \( x \) as the radius, and \( (2, 0) \) is a sign slip in the centre.
+
+### M05
+TOPIC: Quadratic Equations
+LEVEL: easy
+Q: If \( \alpha \) and \( \beta \) are the roots of \( x^2 - 5x + 3 = 0 \), then \( \alpha^3 + \beta^3 \) equals
+A: \( 125 \)
+B: \( 116 \)
+C: \( 80 \)
+D: \( 170 \)
+ANS: C
+SOL: Here \( \alpha + \beta = 5 \) and \( \alpha\beta = 3 \). Using \( \alpha^3 + \beta^3 = (\alpha + \beta)^3 - 3\alpha\beta(\alpha + \beta) = 125 - 3(3)(5) = 125 - 45 = 80 \). Trap: 116 drops the factor \( (\alpha + \beta) \) in the last term, 170 adds instead of subtracting, and 125 is only \( (\alpha + \beta)^3 \).
+
+### M06
+TOPIC: Quadratic Equations
+LEVEL: medium
+Q: The set of all real values of \( k \) for which both roots of \( x^2 - 2kx + k^2 - 1 = 0 \) lie strictly between \( -2 \) and \( 4 \) is
+A: \( (-1, 3) \)
+B: \( [-1, 3] \)
+C: \( (-3, 1) \)
+D: \( (-2, 4) \)
+ANS: A
+SOL: The equation is \( (x - k)^2 = 1 \), so its roots are \( k - 1 \) and \( k + 1 \). We need \( k - 1 > -2 \) and \( k + 1 < 4 \), that is \( -1 < k < 3 \). Trap: at \( k = -1 \) or \( k = 3 \) one root sits exactly on \( -2 \) or \( 4 \), which is not strictly between, so the closed interval is wrong; \( (-2, 4) \) is the range for the roots, not for \( k \).
+
+### M07
+TOPIC: Sequences & Series
+LEVEL: easy
+Q: The sum of all two-digit numbers that leave remainder 3 when divided by 7 is
+A: \( 624 \)
+B: \( 582 \)
+C: \( 728 \)
+D: \( 676 \)
+ANS: D
+SOL: The numbers are \( 10, 17, 24, \dots, 94 \), an AP with first term 10 and common difference 7 (the next one, 101, has three digits). The number of terms is \( \frac{94 - 10}{7} + 1 = 13 \). Sum \( = \frac{13}{2}(10 + 94) = 13 \times 52 = 676 \). Trap: forgetting the \( +1 \) when counting terms gives 12 terms and \( 6 \times 104 = 624 \).
+
+### M08
+TOPIC: Sequences & Series
+LEVEL: medium
+Q: The sum of the infinite series \( 1 + \dfrac{3}{2} + \dfrac{5}{4} + \dfrac{7}{8} + \dfrac{9}{16} + \dots \) is
+A: \( 4 \)
+B: \( 6 \)
+C: \( 8 \)
+D: \( 3 \)
+ANS: B
+SOL: Let \( S = 1 + \frac{3}{2} + \frac{5}{4} + \frac{7}{8} + \dots \). Then \( \frac{S}{2} = \frac{1}{2} + \frac{3}{4} + \frac{5}{8} + \dots \). Subtracting term by term, \( \frac{S}{2} = 1 + \frac{2}{2} + \frac{2}{4} + \frac{2}{8} + \dots = 1 + 2 = 3 \), so \( S = 6 \). Trap: 3 is \( \frac{S}{2} \) (forgetting to double at the end), and 4 counts only the part \( \sum \frac{2k}{2^{k}} \) and misses \( \sum \frac{1}{2^{k}} = 2 \).
+
+### M09
+TOPIC: Permutations & Combinations
+LEVEL: easy
+Q: There are 10 points in a plane, of which exactly 4 lie on one straight line; apart from these 4, no three of the points are collinear. The number of triangles that can be formed with vertices at these points is
+A: \( 116 \)
+B: \( 120 \)
+C: \( 112 \)
+D: \( 117 \)
+ANS: A
+SOL: Any 3 of the 10 points give \( \binom{10}{3} = 120 \) choices, but a choice of 3 points from the 4 collinear points gives no triangle. These are \( \binom{4}{3} = 4 \) choices, so the number of triangles is \( 120 - 4 = 116 \). Trap: 117 adds back one "triangle" for the line, which is not a triangle at all, and 120 ignores the collinear points.
+
+### M10
+TOPIC: Permutations & Combinations
+LEVEL: medium
+Q: The number of four-digit numbers with all digits different that are divisible by 5 is
+A: \( 1008 \)
+B: \( 504 \)
+C: \( 952 \)
+D: \( 896 \)
+ANS: C
+SOL: The last digit must be 0 or 5. Last digit 0: the other three places are filled from the remaining 9 digits in \( 9 \times 8 \times 7 = 504 \) ways. Last digit 5: the first digit cannot be 0 or 5, so it has 8 choices, then \( 8 \times 7 \) for the middle two, giving \( 8 \times 8 \times 7 = 448 \). Total \( = 504 + 448 = 952 \). Trap: treating the "ends in 5" case like the "ends in 0" case gives \( 2 \times 504 = 1008 \); there the first digit cannot be 0.
+
+### M11
+TOPIC: Binomial Theorem
+LEVEL: easy
+Q: The term independent of \( x \) in the expansion of \( \left(x^2 - \dfrac{2}{x}\right)^{6} \) is
+A: \( -240 \)
+B: \( 60 \)
+C: \( 160 \)
+D: \( 240 \)
+ANS: D
+SOL: The general term is \( \binom{6}{r}\left(x^2\right)^{6 - r}\left(-\frac{2}{x}\right)^{r} = \binom{6}{r}(-2)^{r} x^{12 - 3r} \). It is free of \( x \) when \( 12 - 3r = 0 \), so \( r = 4 \), and the term is \( \binom{6}{4}(-2)^{4} = 15 \times 16 = 240 \). Trap: the minus sign disappears because the power 4 is even (so not \( -240 \)), and forgetting the 2 inside the bracket gives smaller numbers such as 60.
+
+### M12
+TOPIC: Binomial Theorem
+LEVEL: medium
+Q: The remainder when \( 5^{99} \) is divided by \( 13 \) is
+A: \( 5 \)
+B: \( 8 \)
+C: \( 12 \)
+D: \( 1 \)
+ANS: B
+SOL: Write \( 5^{99} = 5 \times 25^{49} = 5(26 - 1)^{49} \). In the binomial expansion of \( (26 - 1)^{49} \) every term except the last, \( (-1)^{49} = -1 \), is a multiple of 26 and hence of 13. So \( 5^{99} = 13m - 5 = 13(m - 1) + 8 \), and the remainder is 8. Trap: 5 drops the minus sign of \( (-1)^{49} \), and 12 (that is \( -1 \)) forgets the extra factor 5; a remainder of \( -5 \) must be written as 8.
+
+### M13
+TOPIC: Matrices & Determinants
+LEVEL: easy
+Q: For real numbers \( a, b, c \), the value of \( \begin{vmatrix} 1 & a & b + c \\ 1 & b & c + a \\ 1 & c & a + b \end{vmatrix} \) is
+A: \( a + b + c \)
+B: \( abc \)
+C: \( 0 \)
+D: \( (a - b)(b - c)(c - a) \)
+ANS: C
+SOL: Apply \( C_3 \to C_3 + C_2 \): every entry of the third column becomes \( a + b + c \). Taking \( a + b + c \) out of that column leaves a column of 1's, identical to the first column, so the determinant is 0. Trap: \( (a - b)(b - c)(c - a) \) is the value of a different (Vandermonde-type) determinant; here two columns become proportional.
+
+### M14
+TOPIC: Matrices & Determinants
+LEVEL: medium
+Q: Let \( A = \begin{bmatrix} 1 & 2 \\ 0 & 1 \end{bmatrix} \) and \( B = \begin{bmatrix} 1 & 0 \\ 3 & 1 \end{bmatrix} \). Then \( (AB)^{-1} \) equals
+A: \( \begin{bmatrix} 1 & -2 \\ -3 & 7 \end{bmatrix} \)
+B: \( \begin{bmatrix} 7 & -2 \\ -3 & 1 \end{bmatrix} \)
+C: \( \begin{bmatrix} 1 & -3 \\ -2 & 7 \end{bmatrix} \)
+D: \( \begin{bmatrix} -1 & 2 \\ 3 & -7 \end{bmatrix} \)
+ANS: A
+SOL: \( AB = \begin{bmatrix} 7 & 2 \\ 3 & 1 \end{bmatrix} \), whose determinant is \( 7 - 6 = 1 \). Swapping the diagonal entries and changing the signs of the others, \( (AB)^{-1} = \begin{bmatrix} 1 & -2 \\ -3 & 7 \end{bmatrix} \). Check: \( \begin{bmatrix} 7 & 2 \\ 3 & 1 \end{bmatrix}\begin{bmatrix} 1 & -2 \\ -3 & 7 \end{bmatrix} = I \). Trap: \( \begin{bmatrix} 7 & -2 \\ -3 & 1 \end{bmatrix} \) is \( A^{-1}B^{-1} \), but the correct rule is \( (AB)^{-1} = B^{-1}A^{-1} \); option C is the transpose of the answer.
+
+### M15
+TOPIC: Matrices & Determinants
+LEVEL: hard
+Q: Let \( A \) be a non-zero \( 3 \times 3 \) matrix with \( A^2 = A \), and let \( I \) be the \( 3 \times 3 \) identity matrix. If \( (I + A)^{6} = I + kA \), then \( k \) equals
+A: \( 64 \)
+B: \( 6 \)
+C: \( 32 \)
+D: \( 63 \)
+ANS: D
+SOL: Since \( I \) and \( A \) commute, the binomial theorem applies: \( (I + A)^6 = \sum_{r=0}^{6} \binom{6}{r} A^{r} \). From \( A^2 = A \) we get \( A^{r} = A \) for every \( r \ge 1 \), so \( (I + A)^6 = I + \left[\binom{6}{1} + \binom{6}{2} + \dots + \binom{6}{6}\right]A = I + (2^6 - 1)A = I + 63A \). As \( A \) is non-zero, \( k = 63 \). Trap: 64 wrongly includes \( \binom{6}{0} \), which belongs to \( I \), and 6 keeps only the first-order term.
+
+### M16
+TOPIC: Trigonometry
+LEVEL: easy
+Q: The maximum value of \( 5\sin x - 12\cos x + 4 \) over all real \( x \) is
+A: \( 21 \)
+B: \( 17 \)
+C: \( 13 \)
+D: \( 9 \)
+ANS: B
+SOL: The expression \( a\sin x + b\cos x \) ranges between \( -\sqrt{a^2 + b^2} \) and \( \sqrt{a^2 + b^2} \). Here \( \sqrt{25 + 144} = 13 \), so \( 5\sin x - 12\cos x \) has maximum 13 and the whole expression has maximum \( 13 + 4 = 17 \). Trap: \( 5 + 12 + 4 = 21 \) assumes \( \sin x = 1 \) and \( \cos x = -1 \) at the same time, which is impossible; 13 forgets the \( +4 \).
+
+### M17
+TOPIC: Trigonometry
+LEVEL: medium
+Q: If \( \sin\theta + \cos\theta = \dfrac{7}{5} \) and \( 0 < \theta < \dfrac{\pi}{4} \), then \( \tan\theta \) equals
+A: \( \dfrac{4}{3} \)
+B: \( \dfrac{12}{25} \)
+C: \( \dfrac{3}{4} \)
+D: \( \dfrac{24}{7} \)
+ANS: C
+SOL: Squaring, \( 1 + 2\sin\theta\cos\theta = \frac{49}{25} \), so \( \sin\theta\cos\theta = \frac{12}{25} \). Then \( \sin\theta \) and \( \cos\theta \) are the roots of \( t^2 - \frac{7}{5}t + \frac{12}{25} = 0 \), that is \( \frac{3}{5} \) and \( \frac{4}{5} \). For \( 0 < \theta < \frac{\pi}{4} \) we have \( \sin\theta < \cos\theta \), so \( \sin\theta = \frac{3}{5} \), \( \cos\theta = \frac{4}{5} \) and \( \tan\theta = \frac{3}{4} \). Trap: \( \frac{4}{3} \) ignores the given range, \( \frac{12}{25} \) is \( \sin\theta\cos\theta \), and \( \frac{24}{7} \) is \( \tan 2\theta \).
+
+### M18
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The distance between the parallel lines \( 3x - 4y + 7 = 0 \) and \( 6x - 8y - 1 = 0 \) is
+A: \( \dfrac{3}{2} \)
+B: \( \dfrac{8}{5} \)
+C: \( \dfrac{4}{5} \)
+D: \( \dfrac{3}{4} \)
+ANS: A
+SOL: First make the coefficients of \( x \) and \( y \) match: the second line is \( 3x - 4y - \frac{1}{2} = 0 \). The distance is \( \frac{\left|7 - \left(-\frac{1}{2}\right)\right|}{\sqrt{3^2 + 4^2}} = \frac{15/2}{5} = \frac{3}{2} \). Trap: using the constants 7 and \( -1 \) directly without dividing the second equation by 2 gives \( \frac{8}{5} \).
+
+### M19
+TOPIC: Straight Lines & Circles
+LEVEL: medium
+Q: The circles \( x^2 + y^2 = 4 \) and \( x^2 + y^2 - 6x - 8y + k = 0 \) touch each other externally. The value of \( k \) is
+A: \( -24 \)
+B: \( 16 \)
+C: \( 21 \)
+D: \( 9 \)
+ANS: B
+SOL: The first circle has centre \( (0, 0) \) and radius 2. The second has centre \( (3, 4) \) and radius \( \sqrt{9 + 16 - k} = \sqrt{25 - k} \). The distance between the centres is 5. External touching needs \( 5 = 2 + \sqrt{25 - k} \), so \( \sqrt{25 - k} = 3 \) and \( k = 16 \). Trap: \( k = -24 \) gives radius 7, and then \( 7 - 2 = 5 \): the circles touch internally, not externally.
+
+### M20
+TOPIC: Conic Sections
+LEVEL: easy
+Q: For the ellipse \( \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1 \) with \( a > b > 0 \), the length of the latus rectum is half the length of the minor axis. The eccentricity of the ellipse is
+A: \( \dfrac{1}{2} \)
+B: \( \dfrac{1}{\sqrt{2}} \)
+C: \( \dfrac{\sqrt{3}}{4} \)
+D: \( \dfrac{\sqrt{3}}{2} \)
+ANS: D
+SOL: The latus rectum has length \( \frac{2b^2}{a} \) and the minor axis has length \( 2b \). So \( \frac{2b^2}{a} = b \), which gives \( \frac{b}{a} = \frac{1}{2} \). Then \( e = \sqrt{1 - \frac{b^2}{a^2}} = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2} \). Trap: \( \frac{1}{2} \) is the ratio \( \frac{b}{a} \), not the eccentricity.
+
+### M21
+TOPIC: Conic Sections
+LEVEL: medium
+Q: A hyperbola has its foci at \( (\pm 5, 0) \), and the distance between its two directrices is \( \dfrac{32}{5} \). Its equation is
+A: \( \dfrac{x^2}{16} - \dfrac{y^2}{9} = 1 \)
+B: \( \dfrac{x^2}{9} - \dfrac{y^2}{16} = 1 \)
+C: \( \dfrac{x^2}{16} - \dfrac{y^2}{25} = 1 \)
+D: \( \dfrac{x^2}{4} - \dfrac{y^2}{21} = 1 \)
+ANS: A
+SOL: For \( \frac{x^2}{a^2} - \frac{y^2}{b^2} = 1 \), the foci are \( (\pm ae, 0) \) and the directrices are \( x = \pm\frac{a}{e} \). So \( ae = 5 \) and \( \frac{2a}{e} = \frac{32}{5} \). Multiplying, \( 2a^2 = 32 \), so \( a^2 = 16 \), and \( b^2 = (ae)^2 - a^2 = 25 - 16 = 9 \). Trap: options B and D also have foci \( (\pm 5, 0) \), but their directrices are \( \frac{18}{5} \) and \( \frac{8}{5} \) apart; option C uses \( b^2 = 25 \), which puts the foci at \( (\pm\sqrt{41}, 0) \).
+
+### M22
+TOPIC: 3D Geometry
+LEVEL: easy
+Q: The angle between the planes \( 2x - y + z = 6 \) and \( x + y + 2z = 7 \) is
+A: \( \dfrac{\pi}{6} \)
+B: \( \dfrac{\pi}{4} \)
+C: \( \dfrac{\pi}{3} \)
+D: \( \dfrac{\pi}{2} \)
+ANS: C
+SOL: The angle between two planes is the angle between their normals \( (2, -1, 1) \) and \( (1, 1, 2) \). So \( \cos\theta = \frac{|2 - 1 + 2|}{\sqrt{6}\sqrt{6}} = \frac{3}{6} = \frac{1}{2} \), and \( \theta = \frac{\pi}{3} \). Trap: \( \frac{\pi}{6} \) comes from using sine instead of cosine, which is the rule for the angle between a line and a plane.
+
+### M23
+TOPIC: 3D Geometry
+LEVEL: medium
+Q: The equation of the plane through the point \( (1, -1, 2) \) that is perpendicular to both the planes \( 2x + 3y - 2z = 5 \) and \( x + 2y - 3z = 8 \) is
+A: \( 5x + 4y + z = 3 \)
+B: \( 5x - 4y - z = 7 \)
+C: \( 5x - 4y + z = 11 \)
+D: \( x + 2y - 3z + 7 = 0 \)
+ANS: B
+SOL: The normal of the required plane is perpendicular to both given normals, so it is along \( (2, 3, -2) \times (1, 2, -3) = (-9 + 4, -2 + 6, 4 - 3) = (-5, 4, 1) \), or \( (5, -4, -1) \). The plane is \( 5(x - 1) - 4(y + 1) - (z - 2) = 0 \), that is \( 5x - 4y - z = 7 \). Check: \( (5, -4, -1) \cdot (2, 3, -2) = 0 \) and \( (5, -4, -1) \cdot (1, 2, -3) = 0 \). Trap: all four options pass through \( (1, -1, 2) \), but A and C come from sign slips in the cross product, and D is parallel to the second plane rather than perpendicular to it.
+
+### M24
+TOPIC: Vectors
+LEVEL: easy
+Q: The scalar projection of the vector \( \vec{a} = 2\hat{i} + 3\hat{j} - \hat{k} \) on the vector \( \vec{b} = \hat{i} - 2\hat{j} + 2\hat{k} \) is
+A: \( 2 \)
+B: \( -6 \)
+C: \( -\dfrac{6}{\sqrt{14}} \)
+D: \( -2 \)
+ANS: D
+SOL: The projection of \( \vec{a} \) on \( \vec{b} \) is \( \frac{\vec{a} \cdot \vec{b}}{|\vec{b}|} \). Here \( \vec{a} \cdot \vec{b} = 2 - 6 - 2 = -6 \) and \( |\vec{b}| = \sqrt{1 + 4 + 4} = 3 \), so the projection is \( -2 \). Trap: dividing by \( |\vec{a}| = \sqrt{14} \) gives the projection of \( \vec{b} \) on \( \vec{a} \); \( -6 \) is only the dot product, and the sign must not be dropped.
+
+### M25
+TOPIC: Vectors
+LEVEL: medium
+Q: The vectors \( \hat{i} + 2\hat{j} + 3\hat{k} \), \( 2\hat{i} + \lambda\hat{j} + 4\hat{k} \) and \( \hat{i} - \hat{j} + \hat{k} \) are coplanar. The value of \( \lambda \) is
+A: \( 1 \)
+B: \( -1 \)
+C: \( 2 \)
+D: \( 0 \)
+ANS: A
+SOL: Three vectors are coplanar exactly when their scalar triple product is zero: \( \begin{vmatrix} 1 & 2 & 3 \\ 2 & \lambda & 4 \\ 1 & -1 & 1 \end{vmatrix} = 1(\lambda + 4) - 2(2 - 4) + 3(-2 - \lambda) = 2 - 2\lambda \). Setting \( 2 - 2\lambda = 0 \) gives \( \lambda = 1 \). Trap: a sign slip in the middle cofactor, \( -2(2 - 4) = +4 \), is the usual source of the wrong value \( -1 \).
+
+### M26
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: easy
+Q: The value of \( \lim_{x \to \infty} \left(1 + \dfrac{3}{x}\right)^{2x} \) is
+A: \( e^{3/2} \)
+B: \( e^{5} \)
+C: \( e^{6} \)
+D: \( 1 \)
+ANS: C
+SOL: This is a \( 1^{\infty} \) form, so the limit is \( e^{L} \) with \( L = \lim_{x \to \infty} 2x \cdot \frac{3}{x} = 6 \). Hence the value is \( e^{6} \). Trap: 1 treats \( 1^{\infty} \) as 1, and \( e^{5} \) adds 3 and 2 instead of multiplying.
+
+### M27
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: medium
+Q: Let \( f(x) = ax^2 + b \) for \( x < 1 \) and \( f(x) = \dfrac{2}{x} \) for \( x \ge 1 \). If \( f \) is differentiable at \( x = 1 \), then \( (a, b) \) equals
+A: \( (1, 1) \)
+B: \( (-1, 3) \)
+C: \( (-2, 4) \)
+D: \( (2, 0) \)
+ANS: B
+SOL: Continuity at 1 needs \( a + b = 2 \). The left derivative at 1 is \( 2a \) and the right derivative is the derivative of \( \frac{2}{x} \), which is \( -\frac{2}{x^2} = -2 \). So \( 2a = -2 \), giving \( a = -1 \) and \( b = 3 \). Trap: all four options satisfy \( a + b = 2 \), so continuity alone is not enough; \( (1, 1) \) forgets the minus sign in \( -\frac{2}{x^2} \).
+
+### M28
+TOPIC: Applications of Derivatives
+LEVEL: easy
+Q: The radius of a circular ink blot increases at the rate of \( 0.5 \) cm/s. The rate at which its area is increasing when the radius is 4 cm is
+A: \( 8\pi \) cm\( ^2 \)/s
+B: \( 2\pi \) cm\( ^2 \)/s
+C: \( 16\pi \) cm\( ^2 \)/s
+D: \( 4\pi \) cm\( ^2 \)/s
+ANS: D
+SOL: \( A = \pi r^2 \), so \( \frac{dA}{dt} = 2\pi r \frac{dr}{dt} = 2\pi(4)(0.5) = 4\pi \) cm\( ^2 \)/s. Trap: \( 8\pi \) leaves out the factor \( \frac{dr}{dt} = 0.5 \), and \( 16\pi \) is the area itself, not its rate of change.
+
+### M29
+TOPIC: Applications of Derivatives
+LEVEL: medium
+Q: For \( f(x) = x^3 - 6x^2 + 11x - 6 \) on \( [1, 3] \), the values of \( c \) in \( (1, 3) \) at which \( f'(c) = 0 \), as promised by Rolle's theorem, are
+A: \( 2 \) only
+B: \( 2 + \dfrac{1}{\sqrt{3}} \) only
+C: \( 2 - \dfrac{1}{\sqrt{3}} \) and \( 2 + \dfrac{1}{\sqrt{3}} \)
+D: \( 2 - \sqrt{3} \) and \( 2 + \sqrt{3} \)
+ANS: C
+SOL: \( f(1) = 0 \) and \( f(3) = 27 - 54 + 33 - 6 = 0 \), and \( f \) is a polynomial, so Rolle's theorem applies. \( f'(c) = 3c^2 - 12c + 11 = 0 \) gives \( c = \frac{12 \pm \sqrt{144 - 132}}{6} = 2 \pm \frac{1}{\sqrt{3}} \), and both values (about 1.42 and 2.58) lie in \( (1, 3) \). Trap: Rolle's theorem promises at least one such \( c \), not exactly one, so both must be kept; \( f'(2) = -1 \ne 0 \), and \( 2 \pm \sqrt{3} \) lie outside the interval.
+
+### M30
+TOPIC: Applications of Derivatives
+LEVEL: hard
+Q: The shortest distance from the point \( (0, 5) \) to the parabola \( y = x^2 \) is
+A: \( \dfrac{\sqrt{19}}{2} \)
+B: \( 5 \)
+C: \( \dfrac{19}{4} \)
+D: \( \dfrac{1}{2} \)
+ANS: A
+SOL: For a point \( (x, x^2) \) on the parabola, write \( y = x^2 \ge 0 \). The square of the distance is \( x^2 + (x^2 - 5)^2 = y + (y - 5)^2 = y^2 - 9y + 25 \). This quadratic in \( y \) is least at \( y = \frac{9}{2} \), where it equals \( \frac{81}{4} - \frac{81}{2} + 25 = \frac{19}{4} \). So the shortest distance is \( \frac{\sqrt{19}}{2} \), at the points \( \left(\pm\frac{3}{\sqrt{2}}, \frac{9}{2}\right) \). Trap: the vertex \( (0, 0) \) is not the nearest point (it gives 5), \( \frac{19}{4} \) is the squared distance, and \( \frac{1}{2} \) is only the vertical gap \( 5 - \frac{9}{2} \).
+
+### M31
+TOPIC: Integral Calculus
+LEVEL: easy
+Q: \( \displaystyle\int \dfrac{dx}{x^2 + 4x + 13} \) equals (here \( C \) is the constant of integration)
+A: \( \tan^{-1}\left(\dfrac{x + 2}{3}\right) + C \)
+B: \( \dfrac{1}{3}\tan^{-1}\left(\dfrac{x + 2}{3}\right) + C \)
+C: \( \dfrac{1}{3}\tan^{-1}\left(\dfrac{x - 2}{3}\right) + C \)
+D: \( \dfrac{1}{9}\tan^{-1}\left(\dfrac{x + 2}{3}\right) + C \)
+ANS: B
+SOL: Complete the square: \( x^2 + 4x + 13 = (x + 2)^2 + 3^2 \). Using \( \int \frac{dx}{u^2 + a^2} = \frac{1}{a}\tan^{-1}\frac{u}{a} + C \) with \( u = x + 2 \) and \( a = 3 \) gives \( \frac{1}{3}\tan^{-1}\left(\frac{x + 2}{3}\right) + C \). Trap: the factor is \( \frac{1}{a} = \frac{1}{3} \), not \( \frac{1}{a^2} = \frac{1}{9} \), and completing the square as \( (x - 2)^2 \) is a sign slip.
+
+### M32
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The value of \( \displaystyle\int_{-1}^{2} \left|x^2 - 1\right| dx \) is
+A: \( 0 \)
+B: \( \dfrac{4}{3} \)
+C: \( 2 \)
+D: \( \dfrac{8}{3} \)
+ANS: D
+SOL: On \( [-1, 1] \), \( x^2 - 1 \le 0 \), so \( |x^2 - 1| = 1 - x^2 \) and \( \int_{-1}^{1}(1 - x^2) dx = 2 - \frac{2}{3} = \frac{4}{3} \). On \( [1, 2] \), \( |x^2 - 1| = x^2 - 1 \) and \( \int_{1}^{2}(x^2 - 1) dx = \left(\frac{8}{3} - 2\right) - \left(\frac{1}{3} - 1\right) = \frac{4}{3} \). Total \( = \frac{8}{3} \). Trap: ignoring the modulus gives \( \int_{-1}^{2}(x^2 - 1) dx = 0 \), and \( \frac{4}{3} \) is only one of the two pieces.
+
+### M33
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The value of \( \displaystyle\int_0^1 \tan^{-1} x \, dx \) is
+A: \( \dfrac{\pi}{4} - \dfrac{1}{2}\ln 2 \)
+B: \( \dfrac{\pi}{4} \)
+C: \( \dfrac{\pi}{4} + \dfrac{1}{2}\ln 2 \)
+D: \( \dfrac{\pi}{4} - \ln 2 \)
+ANS: A
+SOL: Integrate by parts, taking \( \tan^{-1} x \) as the first function and 1 as the second: \( \int_0^1 \tan^{-1} x \, dx = \left[x\tan^{-1} x\right]_0^1 - \int_0^1 \frac{x}{1 + x^2} dx = \frac{\pi}{4} - \left[\frac{1}{2}\ln(1 + x^2)\right]_0^1 = \frac{\pi}{4} - \frac{1}{2}\ln 2 \). Trap: \( \frac{\pi}{4} \) stops after the first part, \( \frac{\pi}{4} + \frac{1}{2}\ln 2 \) has the wrong sign in the by-parts formula, and \( \frac{\pi}{4} - \ln 2 \) loses the \( \frac{1}{2} \) in \( \int \frac{x}{1 + x^2} dx \).
+
+### M34
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \lim_{n \to \infty} \displaystyle\sum_{k=1}^{2n} \dfrac{k}{n^2 + k^2} \) is
+A: \( \dfrac{1}{2}\ln 2 \)
+B: \( \ln 5 \)
+C: \( \dfrac{1}{2}\ln 5 \)
+D: \( \tan^{-1} 2 \)
+ANS: C
+SOL: Write each term as \( \frac{1}{n} \cdot \frac{k/n}{1 + (k/n)^2} \). This is a Riemann sum with \( x = \frac{k}{n} \) running from \( \frac{1}{n} \) up to \( \frac{2n}{n} = 2 \), so the limit is \( \int_0^2 \frac{x}{1 + x^2} dx = \frac{1}{2}\ln(1 + x^2) \Big|_0^2 = \frac{1}{2}\ln 5 \). Trap: the sum runs to \( 2n \), so the upper limit is 2, not 1 (which would give \( \frac{1}{2}\ln 2 \)); \( \tan^{-1} 2 \) integrates \( \frac{1}{1 + x^2} \) instead of \( \frac{x}{1 + x^2} \).
+
+### M35
+TOPIC: Differential Equations
+LEVEL: easy
+Q: The order and degree of the differential equation \( \left[1 + \left(\dfrac{dy}{dx}\right)^2\right]^{3/2} = 5\dfrac{d^2y}{dx^2} \) are respectively
+A: \( 2 \) and \( 1 \)
+B: \( 2 \) and \( 2 \)
+C: \( 1 \) and \( 3 \)
+D: \( 2 \) and \( 3 \)
+ANS: B
+SOL: The highest derivative present is \( \frac{d^2y}{dx^2} \), so the order is 2. To find the degree, first clear the fractional power by squaring: \( \left[1 + \left(\frac{dy}{dx}\right)^2\right]^{3} = 25\left(\frac{d^2y}{dx^2}\right)^2 \). Now the equation is a polynomial in the derivatives and the highest derivative appears with power 2, so the degree is 2. Trap: reading the degree before removing the power \( \frac{3}{2} \) gives 1, and 3 is the power of \( \frac{dy}{dx} \), not of the highest derivative.
+
+### M36
+TOPIC: Probability
+LEVEL: easy
+Q: \( A \) and \( B \) are independent events with \( P(A) = 0.5 \) and \( P(B) = 0.4 \). The probability that neither \( A \) nor \( B \) happens is
+A: \( 0.1 \)
+B: \( 0.7 \)
+C: \( 0.2 \)
+D: \( 0.3 \)
+ANS: D
+SOL: Since \( A \) and \( B \) are independent, so are their complements, and \( P(\text{neither}) = P(A')P(B') = 0.5 \times 0.6 = 0.3 \). Check: \( P(A \cup B) = 0.5 + 0.4 - 0.2 = 0.7 \), and \( 1 - 0.7 = 0.3 \). Trap: \( 1 - (0.5 + 0.4) = 0.1 \) forgets to subtract \( P(A \cap B) \); 0.7 is \( P(A \cup B) \) and 0.2 is \( P(A \cap B) \).
+
+### M37
+TOPIC: Probability
+LEVEL: medium
+Q: A fair coin is tossed \( n \) times. The least value of \( n \) for which the probability of getting at least one head is greater than \( 0.99 \) is
+A: \( 5 \)
+B: \( 6 \)
+C: \( 7 \)
+D: \( 10 \)
+ANS: C
+SOL: \( P(\text{at least one head}) = 1 - \left(\frac{1}{2}\right)^{n} \). We need \( \left(\frac{1}{2}\right)^{n} < 0.01 \), that is \( 2^{n} > 100 \). Since \( 2^6 = 64 \) and \( 2^7 = 128 \), the least \( n \) is 7. Trap: \( n = 6 \) gives \( 1 - \frac{1}{64} \approx 0.984 \), which is less than 0.99; \( n = 10 \) works but is not the least.
+
+### M38
+TOPIC: Statistics
+LEVEL: easy
+Q: The variance of the ten numbers \( 1, 2, 3, \dots, 10 \) is
+A: \( \dfrac{33}{4} \)
+B: \( \dfrac{77}{2} \)
+C: \( \dfrac{11}{2} \)
+D: \( \dfrac{\sqrt{33}}{2} \)
+ANS: A
+SOL: The mean is \( \frac{55}{10} = \frac{11}{2} \), and the mean of the squares is \( \frac{385}{10} = \frac{77}{2} \). Variance \( = \frac{77}{2} - \left(\frac{11}{2}\right)^2 = \frac{154 - 121}{4} = \frac{33}{4} \), which matches the formula \( \frac{n^2 - 1}{12} = \frac{99}{12} \). Trap: \( \frac{77}{2} \) is the mean of the squares (forgetting to subtract the square of the mean), \( \frac{11}{2} \) is the mean, and \( \frac{\sqrt{33}}{2} \) is the standard deviation.
+
+### M39
+TOPIC: Linear Programming
+LEVEL: medium
+Q: The minimum value of \( Z = 2x + 3y \) subject to \( x + y \ge 4 \), \( x + 3y \ge 6 \), \( x \ge 0 \), \( y \ge 0 \) is
+A: \( 12 \)
+B: \( 9 \)
+C: \( 6 \)
+D: \( 8 \)
+ANS: B
+SOL: The feasible region is unbounded, with corner points \( (0, 4) \), \( (3, 1) \) and \( (6, 0) \); the point \( (3, 1) \) is where \( x + y = 4 \) meets \( x + 3y = 6 \). The values of \( Z \) are 12, 9 and 12. Because the region is unbounded, check that 9 really is the least value: \( 2x + 3y = \frac{3}{2}(x + y) + \frac{1}{2}(x + 3y) \ge \frac{3}{2}(4) + \frac{1}{2}(6) = 9 \) everywhere in the region. So the minimum is 9 at \( (3, 1) \). Trap: \( (0, 2) \) gives 6 and \( (4, 0) \) gives 8, but each of these breaks one of the two constraints.
+
+### M40
+TOPIC: Mathematical Reasoning
+LEVEL: medium
+Q: Which one of the following statements is a tautology?
+A: \( (p \rightarrow q) \rightarrow p \)
+B: \( (p \lor q) \rightarrow p \)
+C: \( p \rightarrow (p \lor q) \)
+D: \( p \land \sim(p \lor q) \)
+ANS: C
+SOL: In C, if \( p \) is true then \( p \lor q \) is true, so the implication is true; if \( p \) is false the implication is true automatically. So C is true in every case, a tautology. A is false when \( p \) is false (then \( p \rightarrow q \) is true and the result \( p \) is false). B is false when \( p \) is false and \( q \) is true. D is never true, because \( p \) true makes \( p \lor q \) true; it is a contradiction, the opposite of a tautology.
+
+### MB1
+TOPIC: Complex Numbers
+LEVEL: hard
+Q: The number of complex numbers \( z \) satisfying \( z^2 = \bar{z} \) is
+A: \( 2 \)
+B: \( 3 \)
+C: \( 1 \)
+D: \( 4 \)
+ANS: D
+SOL: Taking modulus, \( |z|^2 = |z| \), so \( |z| = 0 \) or \( |z| = 1 \). The case \( |z| = 0 \) gives \( z = 0 \), which works. If \( |z| = 1 \) then \( \bar{z} = \frac{1}{z} \), so \( z^2 = \frac{1}{z} \), that is \( z^3 = 1 \), which gives the three cube roots of unity \( 1, \omega, \omega^2 \); each has modulus 1, so all three work. Total \( = 4 \). Trap: forgetting \( z = 0 \) gives 3, and looking only for real solutions (0 and 1) gives 2.
+
+### MB2
+TOPIC: Probability
+LEVEL: hard
+Q: Two numbers \( x \) and \( y \) are chosen at random, one after the other and with replacement, from \( \{1, 2, 3, \dots, 20\} \). The probability that \( x^2 - y^2 \) is divisible by 3 is
+A: \( \dfrac{29}{50} \)
+B: \( \dfrac{1}{3} \)
+C: \( \dfrac{9}{100} \)
+D: \( \dfrac{49}{100} \)
+ANS: A
+SOL: A square leaves remainder 0 on division by 3 if the number is a multiple of 3, and remainder 1 otherwise. So \( x^2 - y^2 \) is divisible by 3 exactly when \( x \) and \( y \) are both multiples of 3 or both not. There are 6 multiples of 3 in the set (3, 6, ..., 18) and 14 others, so the probability is \( \left(\frac{6}{20}\right)^2 + \left(\frac{14}{20}\right)^2 = \frac{36 + 196}{400} = \frac{232}{400} = \frac{29}{50} \). Trap: \( \frac{9}{100} \) and \( \frac{49}{100} \) are only one of the two cases each, and \( \frac{1}{3} \) assumes \( x^2 - y^2 \) is equally likely to leave any remainder.
+
+### MB3
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \displaystyle\int_{1/2}^{2} \dfrac{1}{x}\left[1 + \sin\left(x - \dfrac{1}{x}\right)\right] dx \) is
+A: \( 0 \)
+B: \( 2\ln 2 \)
+C: \( \ln 2 \)
+D: \( \dfrac{3}{2} \)
+ANS: B
+SOL: Split it as \( \int_{1/2}^{2} \frac{dx}{x} + J \), where \( J = \int_{1/2}^{2} \frac{1}{x}\sin\left(x - \frac{1}{x}\right) dx \). The first part is \( \ln 2 - \ln\frac{1}{2} = 2\ln 2 \). In \( J \) put \( x = \frac{1}{t} \), so \( dx = -\frac{dt}{t^2} \) and the limits \( \frac{1}{2}, 2 \) become \( 2, \frac{1}{2} \): \( J = \int_{2}^{1/2} t\sin\left(\frac{1}{t} - t\right)\left(-\frac{dt}{t^2}\right) = \int_{1/2}^{2} \frac{1}{t}\sin\left(\frac{1}{t} - t\right) dt = -J \). Hence \( J = 0 \) and the integral is \( 2\ln 2 \). Trap: \( \ln 2 \) evaluates \( \int_{1/2}^{2} \frac{dx}{x} \) as \( \ln 2 \) alone, forgetting \( -\ln\frac{1}{2} \); 0 wrongly cancels the whole integrand, not just the sine part.

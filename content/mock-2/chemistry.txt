@@ -1,0 +1,362 @@
+### C01
+TOPIC: Mole Concept & States of Matter
+LEVEL: medium
+Q: A sample of battery acid contains 49% \( \mathrm{H_2SO_4} \) by mass and has a density of 1.20 g/mL. What is the molarity of \( \mathrm{H_2SO_4} \) in this solution? (H = 1, S = 32, O = 16)
+A: 5.0 M
+B: 9.8 M
+C: 6.0 M
+D: 12.0 M
+ANS: C
+SOL: Take 1 L (1000 mL) of solution. Its mass is \( 1000 \times 1.20 = 1200 \) g, of which 49% is acid: \( 0.49 \times 1200 = 588 \) g of \( \mathrm{H_2SO_4} \). Moles = \( \frac{588}{98} = 6.0 \), so the molarity is 6.0 M. Option A (5.0 M) ignores the density and treats 1000 g of solution as 1 L; option B (9.8) is the molality (49 g acid in 51 g water); option D (12.0) is the normality, not the molarity.
+
+### C02
+TOPIC: Mole Concept & States of Matter
+LEVEL: easy
+Q: Under the same conditions of temperature and pressure, a gas X diffuses at exactly half the rate of methane, \( \mathrm{CH_4} \). The molar mass of X is (C = 12, H = 1)
+A: 32 g/mol
+B: 64 g/mol
+C: 4 g/mol
+D: 128 g/mol
+ANS: B
+SOL: By Graham's law, \( \frac{r_X}{r_{\mathrm{CH_4}}} = \sqrt{\frac{M_{\mathrm{CH_4}}}{M_X}} \). So \( \frac{1}{2} = \sqrt{\frac{16}{M_X}} \), which gives \( \frac{16}{M_X} = \frac{1}{4} \) and \( M_X = 64 \) g/mol. Option A (32) forgets the square root, and option C (4) turns the ratio upside down (the heavier gas must be the slower one).
+
+### C03
+TOPIC: Atomic Structure
+LEVEL: medium
+Q: The ratio of the wavelength of the first line of the Lyman series to the wavelength of the first line of the Balmer series in the hydrogen spectrum is
+A: 5 : 27
+B: 27 : 5
+C: 1 : 4
+D: 4 : 9
+ANS: A
+SOL: \( \frac{1}{\lambda} = R\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right) \). First Lyman line (2 to 1): \( \frac{1}{\lambda_L} = R\left(1 - \frac{1}{4}\right) = \frac{3R}{4} \). First Balmer line (3 to 2): \( \frac{1}{\lambda_B} = R\left(\frac{1}{4} - \frac{1}{9}\right) = \frac{5R}{36} \). So \( \frac{\lambda_L}{\lambda_B} = \frac{5/36}{3/4} = \frac{5}{27} \). Option B is the ratio of the wave numbers (or energies), not the wavelengths; the Lyman line has the higher energy and so the shorter wavelength.
+
+### C04
+TOPIC: Thermodynamics
+LEVEL: easy
+Q: For a certain process, \( \Delta H = +44 \text{ kJ mol}^{-1} \) and \( \Delta S = +110 \text{ J K}^{-1} \text{ mol}^{-1} \). Assuming both stay constant with temperature, the process is spontaneous
+A: at all temperatures
+B: only below 400 K
+C: only above 400 K
+D: at no temperature
+ANS: C
+SOL: \( \Delta G = \Delta H - T\Delta S \) is negative when \( T > \frac{\Delta H}{\Delta S} = \frac{44000}{110} = 400 \) K. With \( \Delta H \) and \( \Delta S \) both positive, the favourable entropy term wins only at high temperature, so the process is spontaneous only above 400 K. Option B gets the direction wrong; options A and D apply only when \( \Delta H \) and \( \Delta S \) have opposite signs.
+
+### C05
+TOPIC: Thermodynamics
+LEVEL: medium
+Q: The standard enthalpies of combustion of graphite, \( \mathrm{H_2(g)} \) and ethyne \( \mathrm{C_2H_2(g)} \) are \( -393 \), \( -286 \) and \( -1300 \) kJ/mol respectively. The standard enthalpy of formation of ethyne is
+A: \( +228 \) kJ/mol
+B: \( -228 \) kJ/mol
+C: \( +621 \) kJ/mol
+D: \( -2372 \) kJ/mol
+ANS: A
+SOL: The formation reaction is \( \mathrm{2C(graphite) + H_2(g) \to C_2H_2(g)} \). By Hess's law, \( \Delta_f H \) = (combustion enthalpies of the reactants) minus (combustion enthalpy of the product) = \( 2(-393) + (-286) - (-1300) = -786 - 286 + 1300 = +228 \) kJ/mol. Option C forgets that two moles of carbon are needed, option B reverses the sign, and option D simply adds all three values.
+
+### C06
+TOPIC: Equilibrium & Solutions
+LEVEL: easy
+Q: 50 mL of 0.10 M HCl is mixed with 50 mL of 0.08 M NaOH at 298 K. The pH of the resulting solution is
+A: 1.0
+B: 1.7
+C: 2.0
+D: 12.0
+ANS: C
+SOL: \( \mathrm{H^+} \) taken = \( 50 \times 0.10 = 5.0 \) mmol; \( \mathrm{OH^-} \) taken = \( 50 \times 0.08 = 4.0 \) mmol. After neutralisation, 1.0 mmol of \( \mathrm{H^+} \) is left in a total volume of 100 mL, so \( [\mathrm{H^+}] = 0.010 \) M and pH = 2.0. Option B divides by 50 mL instead of the total 100 mL, and option D wrongly treats the base as being in excess.
+
+### C07
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: Two liquids P and Q form an ideal solution. At a certain temperature the vapour pressures of pure P and pure Q are 100 mm Hg and 40 mm Hg. For a solution containing equal numbers of moles of P and Q, the mole fraction of P in the vapour in equilibrium with it is
+A: 0.29
+B: 0.50
+C: 0.60
+D: 0.71
+ANS: D
+SOL: By Raoult's law, \( p_P = 0.5 \times 100 = 50 \) mm Hg and \( p_Q = 0.5 \times 40 = 20 \) mm Hg, so the total pressure is 70 mm Hg. By Dalton's law the mole fraction of P in the vapour is \( \frac{50}{70} = 0.71 \). Option B is the mole fraction in the liquid; the vapour is always richer in the more volatile liquid. Option A is the mole fraction of Q in the vapour.
+
+### C08
+TOPIC: Equilibrium & Solutions
+LEVEL: easy
+Q: Dissolving 2.5 g of a non-volatile, non-electrolyte solute in 100 g of benzene lowers the freezing point of benzene by 0.64 K. If \( K_f \) for benzene is \( 5.12 \text{ K kg mol}^{-1} \), the molar mass of the solute is
+A: 100 g/mol
+B: 200 g/mol
+C: 400 g/mol
+D: 20 g/mol
+ANS: B
+SOL: \( \Delta T_f = K_f \times m \), so molality \( m = \frac{0.64}{5.12} = 0.125 \text{ mol kg}^{-1} \). In 0.100 kg of benzene there are \( 0.125 \times 0.100 = 0.0125 \) mol of solute, so \( M = \frac{2.5}{0.0125} = 200 \) g/mol. The usual slip is to leave the solvent mass in grams instead of converting 100 g into 0.100 kg; always use kilograms with molality.
+
+### C09
+TOPIC: Electrochemistry
+LEVEL: easy
+Q: A current of 2.0 A is passed for 965 s through an aqueous solution of \( \mathrm{AgNO_3} \) using platinum electrodes. The mass of silver deposited at the cathode is (Ag = 108, 1 F = 96500 C/mol)
+A: 2.16 g
+B: 1.08 g
+C: 4.32 g
+D: 0.216 g
+ANS: A
+SOL: Charge passed \( Q = It = 2.0 \times 965 = 1930 \) C, which is \( \frac{1930}{96500} = 0.020 \) mol of electrons. Since \( \mathrm{Ag^+ + e^- \to Ag} \) needs one electron per atom, 0.020 mol of Ag (\( 0.020 \times 108 = 2.16 \) g) is deposited. Option B wrongly assumes two electrons per silver atom (as for \( \mathrm{Cu^{2+}} \)), and option D slips a factor of 10.
+
+### C10
+TOPIC: Chemical Kinetics
+LEVEL: hard
+Q: A reaction \( \mathrm{A \to products} \) is of zero order in A. When the initial concentration of A is 0.60 M, its half-life is 15 min. Starting from 0.60 M, how long does it take for the concentration of A to fall to 0.15 M?
+A: 15 min
+B: 22.5 min
+C: 30 min
+D: 45 min
+ANS: B
+SOL: For a zero-order reaction the concentration falls at a constant rate: \( [\mathrm{A}] = [\mathrm{A}]_0 - kt \) and \( t_{1/2} = \frac{[\mathrm{A}]_0}{2k} \). So \( k = \frac{0.60}{2 \times 15} = 0.020 \text{ M min}^{-1} \). The concentration must fall by \( 0.60 - 0.15 = 0.45 \) M, which takes \( \frac{0.45}{0.020} = 22.5 \) min. The trap is 30 min (two half-lives): that would be true for a first-order reaction, but for zero order the half-life gets shorter as the concentration falls.
+
+### C11
+TOPIC: Surface Chemistry
+LEVEL: easy
+Q: Arsenious sulphide, \( \mathrm{As_2S_3} \), forms a negatively charged sol. Equal molar concentrations of the following electrolytes are added to separate samples of this sol. Which one will coagulate it most effectively?
+A: NaCl
+B: \( \mathrm{Na_3PO_4} \)
+C: \( \mathrm{BaCl_2} \)
+D: \( \mathrm{AlCl_3} \)
+ANS: D
+SOL: A sol is coagulated by the ion of opposite charge, and by the Hardy–Schulze rule the higher the charge on that ion, the greater its coagulating power. For a negative sol the effective ions are the cations, and \( \mathrm{Al^{3+}} > \mathrm{Ba^{2+}} > \mathrm{Na^+} \). The trap is \( \mathrm{Na_3PO_4} \): its highly charged ion is the anion \( \mathrm{PO_4^{3-}} \), which has the same charge as the sol and does not coagulate it; its cation is only \( \mathrm{Na^+} \).
+
+### C12
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: Which of the following elements has the highest first ionisation enthalpy?
+A: Boron
+B: Carbon
+C: Nitrogen
+D: Oxygen
+ANS: C
+SOL: Ionisation enthalpy generally increases across period 2, but oxygen is an exception. Nitrogen (\( 2s^2 2p^3 \)) has an extra-stable half-filled p subshell, while in oxygen (\( 2s^2 2p^4 \)) one p orbital holds a paired electron that is repelled by its partner and is easier to remove. So the order is B < C < O < N. Choosing oxygen ignores this exception.
+
+### C13
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: medium
+Q: According to VSEPR theory, which of the following species has a square pyramidal shape?
+A: \( \mathrm{XeF_4} \)
+B: \( \mathrm{BrF_5} \)
+C: \( \mathrm{SF_4} \)
+D: \( \mathrm{PCl_5} \)
+ANS: B
+SOL: In \( \mathrm{BrF_5} \), Br has 5 bond pairs and 1 lone pair (6 electron pairs, octahedral arrangement); the lone pair occupies one corner, so the shape is square pyramidal. \( \mathrm{XeF_4} \) has 4 bond pairs and 2 lone pairs (square planar), \( \mathrm{SF_4} \) has 4 bond pairs and 1 lone pair (see-saw), and \( \mathrm{PCl_5} \) has 5 bond pairs and no lone pair (trigonal bipyramidal).
+
+### C14
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: medium
+Q: A bottle of hydrogen peroxide is labelled "20 volume", meaning 1 L of the solution gives 20 L of \( \mathrm{O_2} \) at 273 K and 1 atm on complete decomposition. The molarity of \( \mathrm{H_2O_2} \) in this solution is (molar volume of a gas at 273 K and 1 atm = 22.4 L)
+A: 0.89 M
+B: 3.57 M
+C: 20.0 M
+D: 1.79 M
+ANS: D
+SOL: \( \mathrm{2H_2O_2 \to 2H_2O + O_2} \). Moles of \( \mathrm{O_2} \) from 1 L = \( \frac{20}{22.4} = 0.893 \) mol. Each mole of \( \mathrm{O_2} \) comes from 2 mol of \( \mathrm{H_2O_2} \), so the solution contains \( 2 \times 0.893 = 1.79 \) mol per litre, i.e. 1.79 M. Option A uses a 1 : 1 ratio between \( \mathrm{H_2O_2} \) and \( \mathrm{O_2} \), option B multiplies by 4 instead of 2, and option C mistakes the volume strength for the molarity.
+
+### C15
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: easy
+Q: Which of the following alkali metals combines directly with nitrogen gas to form a nitride?
+A: Lithium
+B: Sodium
+C: Potassium
+D: Caesium
+ANS: A
+SOL: Lithium shows anomalous behaviour because of its very small size and high charge density, and it resembles magnesium (diagonal relationship). Like magnesium, it reacts directly with nitrogen: \( \mathrm{6Li + N_2 \to 2Li_3N} \). The other alkali metals do not form nitrides in this way.
+
+### C16
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Phosphorous acid, \( \mathrm{H_3PO_3} \), contains three hydrogen atoms. Its basicity (the number of replaceable \( \mathrm{H^+} \) ions per molecule) is
+A: 1
+B: 2
+C: 3
+D: 4
+ANS: B
+SOL: In \( \mathrm{H_3PO_3} \) the phosphorus atom is bonded to one =O, two –OH groups and one H directly (a P–H bond). Only hydrogen atoms in –OH groups are ionisable, so the acid is dibasic (basicity 2) and forms salts such as \( \mathrm{Na_2HPO_3} \). Option C assumes all three H atoms are acidic, which is true for \( \mathrm{H_3PO_4} \) but not for \( \mathrm{H_3PO_3} \).
+
+### C17
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Which of the following oxides dissolves in water to give a mixture of two different oxoacids of the same element?
+A: \( \mathrm{N_2O_5} \)
+B: \( \mathrm{N_2O_3} \)
+C: \( \mathrm{NO_2} \)
+D: \( \mathrm{SO_3} \)
+ANS: C
+SOL: In \( \mathrm{NO_2} \) nitrogen is in the +4 state, between +3 and +5, and with water it disproportionates: \( \mathrm{2NO_2 + H_2O \to HNO_3 + HNO_2} \), giving nitric acid (+5) and nitrous acid (+3). \( \mathrm{N_2O_5} \) gives only \( \mathrm{HNO_3} \), \( \mathrm{N_2O_3} \) gives only \( \mathrm{HNO_2} \), and \( \mathrm{SO_3} \) gives only \( \mathrm{H_2SO_4} \).
+
+### C18
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: An orange solution of \( \mathrm{K_2Cr_2O_7} \) turns yellow when NaOH is added, because chromate ions, \( \mathrm{CrO_4^{2-}} \), are formed. During this change the oxidation state of chromium
+A: changes from +6 to +3
+B: remains +6
+C: changes from +3 to +6
+D: changes from +7 to +6
+ANS: B
+SOL: \( \mathrm{Cr_2O_7^{2-} + 2OH^- \rightleftharpoons 2CrO_4^{2-} + H_2O} \). In \( \mathrm{Cr_2O_7^{2-}} \): \( 2x - 14 = -2 \), so \( x = +6 \); in \( \mathrm{CrO_4^{2-}} \): \( x - 8 = -2 \), so \( x = +6 \). This is an acid–base equilibrium that depends on pH, not a redox reaction, so chromium stays at +6. Option A describes what happens when dichromate acts as an oxidising agent, which is a different reaction.
+
+### C19
+TOPIC: Experimental Chemistry
+LEVEL: easy
+Q: In the qualitative analysis of cations, which of the following ions is precipitated as its sulphide when \( \mathrm{H_2S} \) gas is passed through its solution acidified with dilute HCl?
+A: \( \mathrm{Zn^{2+}} \)
+B: \( \mathrm{Cu^{2+}} \)
+C: \( \mathrm{Ni^{2+}} \)
+D: \( \mathrm{Al^{3+}} \)
+ANS: B
+SOL: In acidic medium the concentration of \( \mathrm{S^{2-}} \) is kept very low, so only sulphides with very low solubility products, such as the black CuS (a group II cation), are precipitated. ZnS and NiS have larger solubility products and are precipitated only in ammoniacal medium (group IV). \( \mathrm{Al^{3+}} \) is precipitated as \( \mathrm{Al(OH)_3} \) with \( \mathrm{NH_4Cl/NH_4OH} \) (group III), not as a sulphide.
+
+### C20
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: The actinoids show a wider range of oxidation states than the lanthanoids. The main reason is that in the actinoids
+A: the 5f, 6d and 7s orbitals have comparable energies
+B: the 5f orbitals are more deeply buried inside the atom than the 4f orbitals
+C: the 5f subshell can hold more electrons than the 4f subshell
+D: electrons are lost from the 7p orbitals
+ANS: A
+SOL: Because the 5f, 6d and 7s levels are close in energy, a varying number of electrons from all three can take part in bonding, giving actinoids oxidation states from +3 up to +7. Option B is the reverse of the truth: the 5f orbitals are less deeply buried than the 4f orbitals, which is why 5f electrons can take part in bonding. Option C is false because every f subshell holds 14 electrons, and the 7p orbitals (option D) are empty.
+
+### C21
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: How many stereoisomers (geometrical and optical together) are possible for the octahedral complex ion \( \mathrm{[Co(en)_2Cl_2]^+} \)? (en = ethane-1,2-diamine, a bidentate ligand)
+A: 2
+B: 3
+C: 4
+D: 6
+ANS: B
+SOL: The two Cl ligands can be trans (opposite) or cis (adjacent), giving two geometrical isomers. The trans isomer has a plane of symmetry and is optically inactive. The cis isomer has no plane of symmetry, so it exists as a pair of non-superimposable mirror images (d and l forms). Total = 1 trans + 2 cis = 3 stereoisomers. Option A counts only the geometrical isomers; option C wrongly makes the trans form optically active too.
+
+### C22
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: easy
+Q: The IUPAC name of the alkane \( \mathrm{CH_3CH(CH_3)CH_2CH(C_2H_5)CH_3} \) is
+A: 2-ethyl-4-methylpentane
+B: 4-ethyl-2-methylpentane
+C: 2,4-dimethylhexane
+D: 3,5-dimethylhexane
+ANS: C
+SOL: The longest chain runs from a methyl carbon on the left, through the CH, \( \mathrm{CH_2} \) and second CH, into the ethyl group, and has six carbons, so the parent is hexane. Numbering from the left puts methyl groups on C-2 and C-4; numbering from the right would give 3 and 5, so the lower set 2,4 is used: 2,4-dimethylhexane. Options A and B choose a five-carbon chain, which is not the longest, and option D numbers from the wrong end.
+
+### C23
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Which option arranges the following acids in decreasing order of acid strength: \( \mathrm{CH_3COOH} \), \( \mathrm{ClCH_2COOH} \), \( \mathrm{Cl_2CHCOOH} \), \( \mathrm{CH_3CH_2COOH} \)?
+A: \( \mathrm{Cl_2CHCOOH > ClCH_2COOH > CH_3COOH > CH_3CH_2COOH} \)
+B: \( \mathrm{ClCH_2COOH > Cl_2CHCOOH > CH_3COOH > CH_3CH_2COOH} \)
+C: \( \mathrm{Cl_2CHCOOH > ClCH_2COOH > CH_3CH_2COOH > CH_3COOH} \)
+D: \( \mathrm{CH_3CH_2COOH > CH_3COOH > ClCH_2COOH > Cl_2CHCOOH} \)
+ANS: A
+SOL: Electron-withdrawing Cl atoms (–I effect) stabilise the carboxylate ion and increase acid strength, and two Cl atoms do this more than one. Electron-donating alkyl groups (+I effect) destabilise the carboxylate ion, and the ethyl group donates slightly more than the methyl group, so propanoic acid is a little weaker than ethanoic acid. Option B reverses the effect of the number of Cl atoms, and option C puts propanoic acid above ethanoic acid.
+
+### C24
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: easy
+Q: Which of the following compounds gives a white precipitate when treated with ammoniacal silver nitrate solution?
+A: Butane
+B: But-1-ene
+C: But-2-yne
+D: But-1-yne
+ANS: D
+SOL: Only a terminal alkyne has a weakly acidic hydrogen on an sp carbon (≡C–H). In but-1-yne, \( \mathrm{CH_3CH_2C{\equiv}CH} \), this hydrogen is replaced by silver to give a white precipitate of the silver acetylide. But-2-yne has no ≡C–H hydrogen, so it does not react, and alkanes and alkenes do not have acidic hydrogens of this kind.
+
+### C25
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: medium
+Q: Which substituent on a benzene ring deactivates the ring towards electrophilic substitution but still directs the incoming electrophile to the ortho and para positions?
+A: –OH
+B: \( \mathrm{-CH_3} \)
+C: –Cl
+D: \( \mathrm{-NO_2} \)
+ANS: C
+SOL: Chlorine withdraws electron density through its strong –I effect, which makes the ring less reactive than benzene. But its lone pairs donate electron density by resonance (+R effect) to the ortho and para positions, so the attack occurs there. –OH and \( \mathrm{-CH_3} \) are activating and ortho/para directing, while \( \mathrm{-NO_2} \) is deactivating and meta directing.
+
+### C26
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: medium
+Q: Which of the following bromides reacts fastest with sodium iodide in dry acetone (an \( \mathrm{S_N2} \) reaction)?
+A: \( \mathrm{(CH_3)_3CBr} \)
+B: \( \mathrm{(CH_3)_3CCH_2Br} \)
+C: \( \mathrm{(CH_3)_2CHBr} \)
+D: \( \mathrm{CH_3CH_2CH_2Br} \)
+ANS: D
+SOL: In an \( \mathrm{S_N2} \) reaction the nucleophile attacks the carbon from the back, so the rate falls as that carbon becomes more crowded: primary > secondary > tertiary. 1-Bromopropane is an unhindered primary bromide and reacts fastest. The trap is option B: it is also primary, but the bulky tert-butyl group next to the \( \mathrm{CH_2Br} \) carbon blocks the backside attack, so it reacts extremely slowly. The tertiary bromide (A) hardly reacts by \( \mathrm{S_N2} \) at all.
+
+### C27
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Which option arranges the following in increasing order of acid strength: ethanol, phenol, 4-methylphenol, 4-nitrophenol?
+A: ethanol < 4-methylphenol < phenol < 4-nitrophenol
+B: 4-methylphenol < ethanol < phenol < 4-nitrophenol
+C: ethanol < phenol < 4-methylphenol < 4-nitrophenol
+D: 4-nitrophenol < phenol < 4-methylphenol < ethanol
+ANS: A
+SOL: Phenols are more acidic than alcohols because the phenoxide ion is stabilised by resonance, while the ethoxide ion is not. An electron-withdrawing \( \mathrm{-NO_2} \) group at the para position stabilises the phenoxide ion further and raises the acidity, while an electron-donating \( \mathrm{-CH_3} \) group destabilises it and lowers the acidity slightly. So ethanol < 4-methylphenol < phenol < 4-nitrophenol. Option C puts the methyl group on the wrong side of phenol, and option D is the reverse order.
+
+### C28
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: hard
+Q: Propanone is treated with \( \mathrm{CH_3MgBr} \) and the product is hydrolysed to give X. X is heated with concentrated \( \mathrm{H_2SO_4} \) to give an alkene Y. Y is treated with HBr in the absence of peroxides to give Z. Z is
+A: 1-bromo-2-methylpropane
+B: 2-bromobutane
+C: 2-bromopropane
+D: 2-bromo-2-methylpropane
+ANS: D
+SOL: A Grignard reagent adds to a ketone to give a tertiary alcohol: propanone + \( \mathrm{CH_3MgBr} \) gives X = \( \mathrm{(CH_3)_3COH} \) (2-methylpropan-2-ol), which has four carbons. Dehydration gives Y = \( \mathrm{(CH_3)_2C{=}CH_2} \) (2-methylpropene). Without peroxide, HBr adds by Markovnikov's rule (H goes to the \( \mathrm{CH_2} \) carbon, through the stable tertiary carbocation), giving Z = \( \mathrm{(CH_3)_3CBr} \), 2-bromo-2-methylpropane. Option A is the anti-Markovnikov product formed only in the presence of peroxide, and option C forgets the carbon added by the Grignard reagent.
+
+### C29
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: An amine reacts with benzenesulphonyl chloride (Hinsberg's reagent) to give a product that is insoluble in aqueous KOH. The amine is
+A: ethanamine
+B: aniline
+C: N-ethylethanamine
+D: N,N-diethylethanamine
+ANS: C
+SOL: A secondary amine such as N-ethylethanamine, \( \mathrm{(C_2H_5)_2NH} \), gives \( \mathrm{C_6H_5SO_2N(C_2H_5)_2} \). This sulphonamide has no H on the nitrogen, so it is not acidic and does not dissolve in alkali. Primary amines (ethanamine, aniline) give sulphonamides with an acidic N–H hydrogen, which dissolve in KOH. A tertiary amine (option D) has no H on nitrogen and does not react with Hinsberg's reagent at all, so it gives no product.
+
+### C30
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: Which of the following nitrogenous bases is present in RNA but not in DNA?
+A: Adenine
+B: Cytosine
+C: Thymine
+D: Uracil
+ANS: D
+SOL: DNA contains adenine, guanine, cytosine and thymine; RNA contains adenine, guanine, cytosine and uracil. So uracil is found only in RNA. Thymine is the trap: it is the base found only in DNA, not only in RNA. Adenine and cytosine occur in both.
+
+### CB1
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: The solubility product of a sparingly soluble hydroxide \( \mathrm{M(OH)_2} \) is \( 4.0 \times 10^{-12} \) at 298 K. The pH of its saturated aqueous solution at 298 K is (log 2 = 0.30; \( K_w = 1.0 \times 10^{-14} \))
+A: 10.3
+B: 10.0
+C: 3.7
+D: 10.6
+ANS: A
+SOL: \( \mathrm{M(OH)_2 \rightleftharpoons M^{2+} + 2OH^-} \), so with solubility \( s \), \( K_{sp} = s(2s)^2 = 4s^3 \). Then \( 4s^3 = 4.0 \times 10^{-12} \) gives \( s = 1.0 \times 10^{-4} \) M, and \( [\mathrm{OH^-}] = 2s = 2.0 \times 10^{-4} \) M. pOH = \( 4 - \text{log } 2 = 3.7 \), so pH = \( 14 - 3.7 = 10.3 \). Option B forgets that each formula unit gives two \( \mathrm{OH^-} \) ions, and option C is the pOH, not the pH.
+
+### CB2
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: hard
+Q: A complex with the overall formula \( \mathrm{CrCl_3 \cdot 6H_2O} \) (molar mass 266.5 g/mol) is dissolved in water, and 2.665 g of it is treated with excess \( \mathrm{AgNO_3} \) solution. 2.87 g of AgCl is precipitated at once. The correct formula of the complex is (AgCl = 143.5 g/mol)
+A: \( \mathrm{[Cr(H_2O)_6]Cl_3} \)
+B: \( \mathrm{[Cr(H_2O)_4Cl_2]Cl \cdot 2H_2O} \)
+C: \( \mathrm{[Cr(H_2O)_3Cl_3] \cdot 3H_2O} \)
+D: \( \mathrm{[Cr(H_2O)_5Cl]Cl_2 \cdot H_2O} \)
+ANS: D
+SOL: Moles of complex = \( \frac{2.665}{266.5} = 0.010 \); moles of AgCl = \( \frac{2.87}{143.5} = 0.020 \). So each formula unit releases 2 free \( \mathrm{Cl^-} \) ions, and only these chloride ions, lying outside the coordination sphere, are precipitated by \( \mathrm{Ag^+} \). The third chlorine must be bonded to Cr, and to keep the coordination number 6, five water molecules are ligands and the sixth is water of crystallisation: \( \mathrm{[Cr(H_2O)_5Cl]Cl_2 \cdot H_2O} \). Option A would give 3 mol AgCl per mole (0.030 mol, 4.31 g), option B 1 mol (1.435 g) and option C none.
+
+### CB3
+TOPIC: Stereochemistry
+LEVEL: hard
+Q: 2,3-Dibromobutane, \( \mathrm{CH_3CHBrCHBrCH_3} \), has two chiral carbon atoms. How many stereoisomers does it have, and how many of them are optically active?
+A: 4 stereoisomers, all four optically active
+B: 4 stereoisomers, two of them optically active
+C: 3 stereoisomers, two of them optically active
+D: 3 stereoisomers, all three optically active
+ANS: C
+SOL: With two chiral centres the maximum is \( 2^2 = 4 \), but here the two centres carry identical sets of groups (H, Br, \( \mathrm{CH_3} \) and the other CHBr unit). The (R,R) and (S,S) forms are a pair of enantiomers and are optically active. The (R,S) form has an internal plane of symmetry, so it is a meso compound: it is superimposable on its mirror image (so (R,S) and (S,R) are the same molecule) and is optically inactive. Total = 3 stereoisomers, 2 optically active. The trap is to apply \( 2^n \) blindly and get 4.

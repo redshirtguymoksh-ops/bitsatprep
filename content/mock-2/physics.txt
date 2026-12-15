@@ -1,0 +1,362 @@
+### P01
+TOPIC: Units & Measurement
+LEVEL: easy
+Q: B is a magnetic field and \( \mu_0 \) is the permeability of free space. The quantity \( \frac{B^2}{2\mu_0} \) has the same dimensions as
+A: pressure
+B: energy
+C: force
+D: power
+ANS: A
+SOL: \( \frac{B^2}{2\mu_0} \) is the energy stored in a magnetic field per unit volume. Its dimensions are \( \frac{[\text{M}\text{L}^2\text{T}^{-2}]}{[\text{L}^3]} = [\text{M}\text{L}^{-1}\text{T}^{-2}] \), which are the dimensions of pressure (force per unit area). Choosing energy forgets the "per unit volume"; force and power have the dimensions \( [\text{M}\text{L}\text{T}^{-2}] \) and \( [\text{M}\text{L}^2\text{T}^{-3}] \).
+
+### P02
+TOPIC: Kinematics
+LEVEL: easy
+Q: A car is moving at 20 m/s when the driver sees an obstacle ahead. The driver's reaction time is 0.5 s, during which the car keeps its speed. The brakes then give a uniform deceleration of \( 5 \text{ m/s}^2 \). The distance the car covers from the moment the driver sees the obstacle until it stops is
+A: 10 m
+B: 30 m
+C: 40 m
+D: 50 m
+ANS: D
+SOL: During the reaction time the car covers \( 20 \times 0.5 = 10 \text{ m} \) at constant speed. The braking distance is \( \frac{v^2}{2a} = \frac{20^2}{2 \times 5} = 40 \text{ m} \). Total = \( 10 + 40 = 50 \text{ m} \). 40 m leaves out the reaction distance, 10 m is the reaction distance alone, and 30 m wrongly subtracts it.
+
+### P03
+TOPIC: Kinematics
+LEVEL: medium
+Q: A river 60 m wide flows at 3 m/s. A swimmer who can swim at 5 m/s in still water wants to reach the point on the far bank directly opposite her starting point. The time she takes to cross is
+A: 12 s
+B: 15 s
+C: 20 s
+D: 30 s
+ANS: B
+SOL: To land directly opposite she must head partly upstream so that the upstream part of her velocity cancels the current. Her velocity across the river is then \( \sqrt{5^2 - 3^2} = 4 \text{ m/s} \), so the time is \( \frac{60}{4} = 15 \text{ s} \). 12 s is the time if she heads straight across (but then she drifts downstream), 20 s divides by the river speed, and 30 s wrongly subtracts the speeds.
+
+### P04
+TOPIC: Newton's Laws of Motion
+LEVEL: easy
+Q: A 3 kg block lies on a smooth horizontal table. A light string tied to it passes over a light frictionless pulley at the edge of the table and carries a 2 kg block hanging freely. Taking \( g = 10 \text{ m/s}^2 \), the tension in the string after the system is released is
+A: 8 N
+B: 20 N
+C: 12 N
+D: 24 N
+ANS: C
+SOL: The only unbalanced force on the system is the weight of the hanging block, so \( a = \frac{2 \times 10}{3 + 2} = 4 \text{ m/s}^2 \). The string alone pulls the 3 kg block, so \( T = 3 \times 4 = 12 \text{ N} \). Check with the hanging block: \( 20 - T = 2 \times 4 \) gives \( T = 12 \text{ N} \). 20 N assumes the tension equals the hanging weight (true only at rest), 8 N is \( m_2a \), and 24 N comes from wrongly using the Atwood-machine formula \( \frac{2m_1m_2g}{m_1 + m_2} \).
+
+### P05
+TOPIC: Newton's Laws of Motion
+LEVEL: medium
+Q: A 2 kg block slides on a rough horizontal floor (coefficient of kinetic friction 0.25) while it is pulled by a 10 N force directed \( 37^\circ \) above the horizontal. Take \( g = 10 \text{ m/s}^2 \), \( \text{sin } 37^\circ = 0.6 \) and \( \text{cos } 37^\circ = 0.8 \). The acceleration of the block is
+A: \( 0.75 \text{ m/s}^2 \)
+B: \( 1.5 \text{ m/s}^2 \)
+C: \( 2.25 \text{ m/s}^2 \)
+D: \( 3.25 \text{ m/s}^2 \)
+ANS: C
+SOL: The upward part of the pull, \( 10 \times 0.6 = 6 \text{ N} \), reduces the normal force to \( N = 20 - 6 = 14 \text{ N} \), so friction is \( 0.25 \times 14 = 3.5 \text{ N} \). The forward part of the pull is \( 10 \times 0.8 = 8 \text{ N} \), so \( a = \frac{8 - 3.5}{2} = 2.25 \text{ m/s}^2 \). Taking friction on the full weight (5 N) gives 1.5; adding the 6 N to the weight, as if the force pushed down, gives 0.75; using the whole 10 N as the forward force gives 3.25.
+
+### P06
+TOPIC: Work & Energy
+LEVEL: medium
+Q: A small block is released from rest on a smooth track at a height 3R above the lowest point of a vertical circular loop of radius R, which is part of the same track. When the block passes the highest point of the loop, the normal force exerted on it by the track is (m is its mass)
+A: zero
+B: mg
+C: 2mg
+D: 5mg
+ANS: B
+SOL: The top of the loop is 2R above the bottom, so the block has fallen a net height \( 3R - 2R = R \): \( v^2 = 2gR \). At the top both the normal force and gravity point down towards the centre: \( N + mg = \frac{mv^2}{R} = 2mg \), so \( N = mg \). Forgetting the weight gives 2mg, using the full drop 3R gives \( v^2 = 6gR \) and 5mg, and zero is the value only for the minimum release height 2.5R.
+
+### P07
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A ball of mass m moving with speed u makes a head-on elastic collision with a ball of mass 3m that is at rest. The fraction of the first ball's kinetic energy that is transferred to the second ball is
+A: \( \frac{1}{4} \)
+B: \( \frac{1}{3} \)
+C: \( \frac{1}{2} \)
+D: \( \frac{3}{4} \)
+ANS: D
+SOL: In a head-on elastic collision with a ball at rest, the first ball's velocity becomes \( \frac{m - 3m}{m + 3m}u = -\frac{u}{2} \), so it keeps \( \left(\frac{1}{2}\right)^2 = \frac{1}{4} \) of its kinetic energy. No energy is lost, so the other \( \frac{3}{4} \) goes to the 3m ball. (Check: its velocity is \( \frac{2m}{4m}u = \frac{u}{2} \), and \( \frac{1}{2}(3m)\frac{u^2}{4} = \frac{3}{4} \times \frac{1}{2}mu^2 \).) \( \frac{1}{4} \) is the share the first ball keeps, not the share it gives away.
+
+### P08
+TOPIC: Rotational Motion
+LEVEL: easy
+Q: A skater spins on smooth ice at 3 revolutions per second with her arms stretched out. She pulls her arms in, which reduces her moment of inertia to 0.6 times its earlier value. Which statement is correct?
+A: She now spins at 5 rev/s and her rotational kinetic energy increases.
+B: She now spins at 5 rev/s and her rotational kinetic energy stays the same.
+C: She now spins at 1.8 rev/s and her rotational kinetic energy decreases.
+D: She now spins at 5 rev/s and her rotational kinetic energy decreases.
+ANS: A
+SOL: No external torque acts, so angular momentum is conserved: \( I \times 3 = 0.6I \times \omega \), giving \( \omega = 5 \text{ rev/s} \). The kinetic energy is \( \frac{L^2}{2I} \); with L fixed and I reduced to 0.6I, the energy becomes \( \frac{1}{0.6} = \frac{5}{3} \) times larger. The extra energy comes from the work her muscles do in pulling her arms in. Angular momentum is conserved here, not kinetic energy; 1.8 rev/s wrongly multiplies by 0.6.
+
+### P09
+TOPIC: Rotational Motion
+LEVEL: medium
+Q: A uniform solid cylinder starts from rest and rolls without slipping down an incline, descending a vertical height of 2.7 m. Taking \( g = 10 \text{ m/s}^2 \), its speed at the bottom is
+A: 5.2 m/s
+B: 6.0 m/s
+C: 6.2 m/s
+D: 7.3 m/s
+ANS: B
+SOL: For rolling, the kinetic energy is \( \frac{1}{2}mv^2 + \frac{1}{2}\left(\frac{1}{2}mr^2\right)\frac{v^2}{r^2} = \frac{3}{4}mv^2 \). Setting this equal to mgh gives \( v^2 = \frac{4gh}{3} = \frac{4 \times 10 \times 2.7}{3} = 36 \), so \( v = 6.0 \text{ m/s} \). 7.3 m/s is \( \sqrt{2gh} \), which ignores rotation; 5.2 m/s is the answer for a ring and 6.2 m/s for a solid sphere.
+
+### P10
+TOPIC: Gravitation
+LEVEL: easy
+Q: Take the radius of the Earth as 6400 km. At what height above the Earth's surface is the acceleration due to gravity 64% of its value at the surface?
+A: 1152 km
+B: 3600 km
+C: 1600 km
+D: 2304 km
+ANS: C
+SOL: \( g_h = g\left(\frac{R}{R + h}\right)^2 \), so \( \frac{R}{R + h} = \sqrt{0.64} = 0.8 \), giving \( R + h = 1.25R \) and \( h = 0.25 \times 6400 = 1600 \text{ km} \). The small-height formula \( g(1 - \frac{2h}{R}) \) gives 1152 km, but it is not valid when h is a sizeable fraction of R. Forgetting the square root gives 3600 km, and 2304 km just takes 36% of R.
+
+### P11
+TOPIC: Gravitation
+LEVEL: hard
+Q: A satellite of mass m moves in a circular orbit of radius 2R around the Earth, where R is the radius of the Earth and g is the acceleration due to gravity at its surface. The minimum energy that must be supplied to shift the satellite into a circular orbit of radius 3R is
+A: \( \frac{mgR}{12} \)
+B: \( \frac{mgR}{6} \)
+C: zero, because gravity does no work on a satellite in a circular orbit
+D: \( mgR \)
+ANS: A
+SOL: The total energy in a circular orbit of radius r is \( E = -\frac{GMm}{2r} \). So \( \Delta E = \frac{GMm}{2}\left(\frac{1}{2R} - \frac{1}{3R}\right) = \frac{GMm}{12R} \), and with \( GM = gR^2 \) this is \( \frac{mgR}{12} \). \( \frac{mgR}{6} \) is the gain in potential energy alone; it ignores the fact that the satellite moves more slowly (has less kinetic energy) in the higher orbit. mgR wrongly uses mgh with a constant g, and zero confuses motion within one orbit with a change of orbit.
+
+### P12
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: easy
+Q: A wooden block floats in water (density \( 1000 \text{ kg/m}^3 \)) with three-fifths of its volume under the surface. When it floats in an oil of density \( 800 \text{ kg/m}^3 \), the fraction of its volume under the surface is
+A: \( \frac{12}{25} \)
+B: \( \frac{3}{5} \)
+C: \( \frac{4}{5} \)
+D: \( \frac{3}{4} \)
+ANS: D
+SOL: For a floating body, (fraction submerged) = (density of body) / (density of liquid). In water this gives the wood a density of \( 0.6 \times 1000 = 600 \text{ kg/m}^3 \). In the oil the fraction is \( \frac{600}{800} = \frac{3}{4} \). The block sinks deeper in the lighter liquid, so it cannot stay at \( \frac{3}{5} \); \( \frac{12}{25} \) multiplies by 0.8 instead of dividing, and \( \frac{4}{5} \) is just the ratio of the two liquid densities.
+
+### P13
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: hard
+Q: Two identical small raindrops each fall through still air at the same terminal speed v, with the air drag given by Stokes' law. The two drops merge into one larger spherical drop. Ignoring the buoyancy of air, the terminal speed of the larger drop is
+A: v
+B: \( 2^{1/3}v \)
+C: \( 2^{2/3}v \)
+D: 2v
+ANS: C
+SOL: At terminal speed the weight balances the Stokes drag: \( \frac{4}{3}\pi r^3\rho g = 6\pi\eta rv \), so v is proportional to \( r^2 \). Merging doubles the volume, so the new radius is \( 2^{1/3}r \), and the new terminal speed is \( \left(2^{1/3}\right)^2v = 2^{2/3}v \approx 1.59v \). \( 2^{1/3}v \) wrongly takes v proportional to r, and 2v doubles the weight but forgets that the drag also grows with the radius.
+
+### P14
+TOPIC: Heat & Thermodynamics
+LEVEL: easy
+Q: An ideal gas is at \( 27^\circ\text{C} \). The temperature to which it must be heated so that the root-mean-square speed of its molecules doubles is
+A: \( 54^\circ\text{C} \)
+B: \( 927^\circ\text{C} \)
+C: \( 1200^\circ\text{C} \)
+D: \( 327^\circ\text{C} \)
+ANS: B
+SOL: \( v_{\text{rms}} = \sqrt{\frac{3RT}{M}} \) is proportional to \( \sqrt{T} \) with T in kelvin. Doubling the speed needs four times the absolute temperature: \( 4 \times 300 = 1200 \text{ K} = 927^\circ\text{C} \). \( 1200^\circ\text{C} \) forgets to convert back from kelvin, \( 327^\circ\text{C} \) (600 K) only doubles T, and \( 54^\circ\text{C} \) doubles the Celsius reading.
+
+### P15
+TOPIC: Heat & Thermodynamics
+LEVEL: medium
+Q: An ideal monatomic gas (\( \gamma = \frac{5}{3} \)) is compressed adiabatically to one-eighth of its original volume. Its pressure becomes
+A: 4 times the original
+B: 8 times the original
+C: 18.4 times the original
+D: 32 times the original
+ANS: D
+SOL: In an adiabatic process \( PV^{\gamma} \) is constant, so \( \frac{P_2}{P_1} = \left(\frac{V_1}{V_2}\right)^{\gamma} = 8^{5/3} = (8^{1/3})^5 = 2^5 = 32 \). 8 is the isothermal answer (Boyle's law), 4 is the rise in temperature \( 8^{2/3} \), and 18.4 uses \( \gamma = 1.4 \), which is for a diatomic gas.
+
+### P16
+TOPIC: Oscillations
+LEVEL: medium
+Q: A particle performs simple harmonic motion of amplitude A and period T. The shortest time it takes to go from its mean position to a point at a distance \( \frac{A}{2} \) from the mean position is
+A: \( \frac{T}{12} \)
+B: \( \frac{T}{8} \)
+C: \( \frac{T}{6} \)
+D: \( \frac{T}{4} \)
+ANS: A
+SOL: Starting from the mean position, \( x = A \text{ sin}\left(\frac{2\pi t}{T}\right) \). Setting \( x = \frac{A}{2} \) gives \( \frac{2\pi t}{T} = \frac{\pi}{6} \), so \( t = \frac{T}{12} \). \( \frac{T}{8} \) assumes the particle moves at a steady speed (half of the quarter-period \( \frac{T}{4} \)), but it is fastest near the mean position. \( \frac{T}{6} \) is the time for the remaining stretch from \( \frac{A}{2} \) to A.
+
+### P17
+TOPIC: Waves
+LEVEL: medium
+Q: Tuning fork P produces 4 beats per second when sounded with tuning fork Q of frequency 256 Hz. A small amount of wax is stuck to a prong of P, which lowers its frequency slightly, and the two forks now produce 6 beats per second. The original frequency of P was
+A: 250 Hz
+B: 252 Hz
+C: 260 Hz
+D: 262 Hz
+ANS: B
+SOL: 4 beats per second means P is either 260 Hz or 252 Hz. Wax lowers P's frequency. If P were 260 Hz, lowering it slightly would bring it closer to 256 Hz and reduce the beats. The beats increased, so P must have moved further from 256 Hz, which means it was below: 252 Hz. 260 Hz is the trap of ignoring which way the wax shifts the frequency; 250 Hz and 262 Hz differ from 256 Hz by 6, which is the beat count after loading, not before.
+
+### P18
+TOPIC: Electrostatics
+LEVEL: easy
+Q: Point charges of \( +4 \text{ } \mu\text{C} \) and \( +1 \text{ } \mu\text{C} \) are fixed 30 cm apart. The point on the line joining them where the electric field is zero is
+A: 10 cm from the \( +4 \text{ } \mu\text{C} \) charge
+B: 15 cm from the \( +4 \text{ } \mu\text{C} \) charge
+C: 20 cm from the \( +4 \text{ } \mu\text{C} \) charge
+D: 24 cm from the \( +4 \text{ } \mu\text{C} \) charge
+ANS: C
+SOL: Between two like charges the fields point in opposite directions, so the zero lies between them. At distance x from the larger charge, \( \frac{k(4)}{x^2} = \frac{k(1)}{(30 - x)^2} \), so \( \frac{2}{x} = \frac{1}{30 - x} \), giving \( x = 20 \text{ cm} \). The null point is nearer the smaller charge, so 10 cm is reversed; 15 cm is the midpoint, and 24 cm comes from using \( \frac{1}{r} \) (potential) in place of \( \frac{1}{r^2} \).
+
+### P19
+TOPIC: Electrostatics
+LEVEL: medium
+Q: A \( 2 \text{ } \mu\text{F} \) capacitor is charged to 100 V and disconnected from the battery. It is then connected across an uncharged \( 3 \text{ } \mu\text{F} \) capacitor. The energy lost in the process (as heat and radiation in the connecting wires) is
+A: 6 mJ
+B: 4 mJ
+C: 10 mJ
+D: zero
+ANS: A
+SOL: Initial charge \( Q = 2 \times 100 = 200 \text{ } \mu\text{C} \) and initial energy \( \frac{1}{2} \times 2 \times 10^{-6} \times 100^2 = 10 \text{ mJ} \). Charge is shared until both are at the common potential \( \frac{200}{2 + 3} = 40 \text{ V} \), when the energy is \( \frac{1}{2} \times 5 \times 10^{-6} \times 40^2 = 4 \text{ mJ} \). The loss is \( 10 - 4 = 6 \text{ mJ} \). 4 mJ is what remains, 10 mJ is the starting energy, and the loss is never zero when capacitors at different potentials are joined, even with ideal wires.
+
+### P20
+TOPIC: Current Electricity
+LEVEL: easy
+Q: Two bulbs, one rated 100 W, 220 V and the other rated 60 W, 220 V, are connected in series across a 220 V supply. Which statement is correct?
+A: The 100 W bulb glows brighter because its rated power is larger.
+B: Both bulbs glow equally brightly because the same current flows through them.
+C: The 100 W bulb glows brighter because its resistance is smaller.
+D: The 60 W bulb glows brighter.
+ANS: D
+SOL: From \( R = \frac{V^2}{P} \), the 100 W bulb has \( R = 484 \text{ } \Omega \) and the 60 W bulb has \( R \approx 807 \text{ } \Omega \). In series the current is the same, so the power \( I^2R \) is larger in the bulb with the larger resistance: the 60 W bulb. The rated power applies only at 220 V across each bulb. Equal current does not mean equal power when the resistances differ, and a smaller resistance means more power only in parallel, where the voltage is the same.
+
+### P21
+TOPIC: Current Electricity
+LEVEL: hard
+Q: A cell of emf 6 V and internal resistance \( 1 \text{ } \Omega \) is connected in parallel with a cell of emf 3 V and internal resistance \( 2 \text{ } \Omega \): positive terminal to positive terminal and negative to negative. Nothing else is connected. An ideal voltmeter placed across the combination reads
+A: 4 V
+B: 4.5 V
+C: 5 V
+D: 9 V
+ANS: C
+SOL: A current circulates round the loop formed by the two cells: \( I = \frac{6 - 3}{1 + 2} = 1 \text{ A} \). The terminal voltage is \( 6 - 1 \times 1 = 5 \text{ V} \) (check: the 3 V cell is being charged, so \( 3 + 1 \times 2 = 5 \text{ V} \)). The same comes from \( \frac{E_1/r_1 + E_2/r_2}{1/r_1 + 1/r_2} = \frac{6 + 1.5}{1.5} = 5 \text{ V} \). 4.5 V is the plain average, which would be right only for equal internal resistances; 4 V comes from swapping the two internal resistances; 9 V is the series value.
+
+### P22
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: Two long straight parallel wires 10 cm apart in air carry currents of 5 A and 10 A in opposite directions. Taking \( \mu_0 = 4\pi \times 10^{-7} \text{ T m/A} \), the force on each metre of either wire is
+A: \( 1 \times 10^{-4} \text{ N} \), attractive
+B: \( 1 \times 10^{-4} \text{ N} \), repulsive
+C: \( 1 \times 10^{-3} \text{ N} \), repulsive
+D: \( 5 \times 10^{-5} \text{ N} \), repulsive
+ANS: B
+SOL: \( \frac{F}{l} = \frac{\mu_0 I_1 I_2}{2\pi d} = \frac{2 \times 10^{-7} \times 5 \times 10}{0.10} = 1 \times 10^{-4} \text{ N/m} \). Currents in opposite directions repel; only parallel currents attract. \( 10^{-3} \) comes from using d = 0.01 m (a slip in converting cm), and \( 5 \times 10^{-5} \) from using \( 4\pi \) in place of \( 2\pi \) in the denominator.
+
+### P23
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: A paramagnetic salt obeys Curie's law. Its magnetic susceptibility is \( 3.0 \times 10^{-4} \) at \( 27^\circ\text{C} \). Its susceptibility at \( -73^\circ\text{C} \) is
+A: \( 4.5 \times 10^{-4} \)
+B: \( 2.0 \times 10^{-4} \)
+C: \( 3.0 \times 10^{-4} \)
+D: \( 6.75 \times 10^{-4} \)
+ANS: A
+SOL: Curie's law: the susceptibility is inversely proportional to the absolute temperature. The temperatures are 300 K and 200 K, so \( \chi = 3.0 \times 10^{-4} \times \frac{300}{200} = 4.5 \times 10^{-4} \). Cooling a paramagnet makes it easier to magnetise, so \( 2.0 \times 10^{-4} \) has the proportion upside down; \( 6.75 \times 10^{-4} \) wrongly uses the inverse square, and a temperature-independent susceptibility is the behaviour of a diamagnet.
+
+### P24
+TOPIC: Electromagnetic Induction
+LEVEL: medium
+Q: Two long smooth vertical conducting rails 0.5 m apart are joined at the top by a \( 2 \text{ } \Omega \) resistor. A uniform magnetic field of 1 T acts horizontally, perpendicular to the plane of the rails. A horizontal conducting rod of mass 0.1 kg slides down the rails without friction, always touching both. Ignore all resistance except the resistor and take \( g = 10 \text{ m/s}^2 \). The rod falls with
+A: a terminal speed of 2 m/s
+B: a terminal speed of 4 m/s
+C: an acceleration that never falls to zero, so it has no terminal speed
+D: a terminal speed of 8 m/s
+ANS: D
+SOL: At speed v the induced emf is Blv, the current is \( \frac{Blv}{R} \), and the upward magnetic force on the rod is \( \frac{B^2l^2v}{R} \). This force grows with v until it balances the weight: \( \frac{B^2l^2v}{R} = mg \), so \( v = \frac{mgR}{B^2l^2} = \frac{0.1 \times 10 \times 2}{1 \times 0.25} = 8 \text{ m/s} \). Forgetting to square l gives 4 m/s, putting R in the denominator gives 2 m/s, and the rod does reach a steady speed because the opposing force grows with its speed.
+
+### P25
+TOPIC: Electromagnetic Induction
+LEVEL: hard
+Q: A series LCR circuit is connected to an AC source of rms voltage 50 V. The resistance is \( 10 \text{ } \Omega \), and at the source frequency the inductive reactance and the capacitive reactance are both \( 30 \text{ } \Omega \). The rms voltage across the inductor alone is
+A: zero
+B: 21 V
+C: 150 V
+D: 50 V
+ANS: C
+SOL: With equal reactances the circuit is at resonance, so the impedance is just \( R = 10 \text{ } \Omega \) and the rms current is \( \frac{50}{10} = 5 \text{ A} \). The voltage across the inductor is \( IX_L = 5 \times 30 = 150 \text{ V} \), three times the source voltage. This is allowed because the inductor and capacitor voltages are exactly out of phase and cancel each other: zero is the reading across L and C together, not across L alone. 50 V assumes no part can exceed the supply, and 21 V comes from adding the reactances to R like resistors (\( \frac{50 \times 30}{70} \)).
+
+### P26
+TOPIC: Optics
+LEVEL: easy
+Q: A tank holds 12 cm of water (refractive index \( \frac{4}{3} \)), and a 6 cm layer of oil (refractive index \( \frac{3}{2} \)) floats on the water. A coin lies at the bottom of the tank. Seen from directly above, the coin appears to be at what depth below the top surface of the oil?
+A: 12 cm
+B: 13 cm
+C: 15 cm
+D: 18 cm
+ANS: B
+SOL: Seen from directly above, each layer appears shallower by its own refractive index, and the apparent depths add: \( \frac{12}{4/3} + \frac{6}{3/2} = 9 + 4 = 13 \text{ cm} \). 18 cm is the real depth, 15 cm forgets to reduce the oil layer, and 12 cm divides the whole 18 cm by the refractive index of oil alone.
+
+### P27
+TOPIC: Optics
+LEVEL: medium
+Q: In a Young's double-slit experiment in air, the fringe width is 0.40 mm. The separation between the slits is now halved, and the whole apparatus is immersed in water of refractive index \( \frac{4}{3} \). The new fringe width is
+A: 0.60 mm
+B: 0.15 mm
+C: 0.30 mm
+D: 1.07 mm
+ANS: A
+SOL: The fringe width is \( \beta = \frac{\lambda D}{d} \). In water the wavelength becomes \( \frac{\lambda}{n} = \frac{3\lambda}{4} \), and halving d doubles \( \beta \). So \( \beta' = 0.40 \times 2 \times \frac{3}{4} = 0.60 \text{ mm} \). 0.30 mm includes only the effect of the water, 0.15 mm halves instead of doubling for the slit change, and 1.07 mm multiplies by n when the wavelength should be divided by it.
+
+### P28
+TOPIC: Modern Physics
+LEVEL: easy
+Q: The activity of a radioactive sample falls from 1600 counts per second to 100 counts per second in 20 days. The half-life of the sample is
+A: 1.25 days
+B: 4 days
+C: 10 days
+D: 5 days
+ANS: D
+SOL: \( \frac{1600}{100} = 16 = 2^4 \), so 4 half-lives have passed: 1600, 800, 400, 200, 100. The half-life is \( \frac{20}{4} = 5 \text{ days} \). 4 days comes from counting the five numbers in the list instead of the four halvings between them, and 1.25 days divides 20 by 16, treating the decay as linear.
+
+### P29
+TOPIC: Modern Physics
+LEVEL: medium
+Q: A proton and an alpha particle, both starting from rest, are accelerated through the same potential difference. The ratio of their de Broglie wavelengths, \( \frac{\lambda_{\text{proton}}}{\lambda_{\text{alpha}}} \), is
+A: \( \frac{1}{2\sqrt{2}} \)
+B: 2
+C: \( 2\sqrt{2} \)
+D: \( \sqrt{2} \)
+ANS: C
+SOL: After acceleration through V the kinetic energy is qV, so the momentum is \( \sqrt{2mqV} \) and \( \lambda = \frac{h}{\sqrt{2mqV}} \). The alpha particle has 4 times the mass and 2 times the charge of the proton, so \( \frac{\lambda_p}{\lambda_\alpha} = \sqrt{\frac{4 \times 2}{1 \times 1}} = 2\sqrt{2} \). Forgetting the doubled charge gives 2, ignoring the mass gives \( \sqrt{2} \), and \( \frac{1}{2\sqrt{2}} \) is the ratio upside down: the lighter proton has the longer wavelength.
+
+### P30
+TOPIC: Electronic Devices
+LEVEL: medium
+Q: A Zener diode of breakdown voltage 6.0 V is connected in series with a \( 300 \text{ } \Omega \) resistor across a 15 V DC supply, in reverse bias. A load resistor of \( 1.2 \text{ k}\Omega \) is connected directly across the Zener diode. The current through the Zener diode is
+A: 5 mA
+B: 25 mA
+C: 30 mA
+D: 35 mA
+ANS: B
+SOL: The Zener holds the load at 6.0 V, so the load current is \( \frac{6}{1200} = 5 \text{ mA} \). The series resistor drops \( 15 - 6 = 9 \text{ V} \), so it carries \( \frac{9}{300} = 30 \text{ mA} \). The Zener takes the rest: \( 30 - 5 = 25 \text{ mA} \). (The Zener is indeed in breakdown: without it the load would get \( 15 \times \frac{1200}{1500} = 12 \text{ V} \), more than 6 V.) 30 mA is the total current, 5 mA is the load current, and 35 mA adds them instead of subtracting.
+
+### PB1
+TOPIC: Heat & Thermodynamics
+LEVEL: medium
+Q: Two rods of the same cross-section are joined end to end. Rod 1 has thermal conductivity K and length L; rod 2 has thermal conductivity 3K and length 2L. The free end of rod 1 is kept at \( 100^\circ\text{C} \) and the free end of rod 2 at \( 0^\circ\text{C} \). The sides are insulated. In the steady state the temperature of the junction is
+A: \( 40^\circ\text{C} \)
+B: \( 25^\circ\text{C} \)
+C: \( 60^\circ\text{C} \)
+D: \( 75^\circ\text{C} \)
+ANS: A
+SOL: In the steady state the same heat current flows through both rods: \( \frac{KA(100 - T)}{L} = \frac{3KA(T - 0)}{2L} \). So \( 100 - T = 1.5T \), giving \( T = 40^\circ\text{C} \). Ignoring the different lengths gives \( 100 - T = 3T \) and \( 25^\circ\text{C} \); 60 and 75 come from putting the factors on the wrong rod. Check: rod 1 has the larger thermal resistance (\( \frac{L}{K} \) against \( \frac{2L}{3K} \)), so it should take the larger share of the 100-degree drop, and it does (60 against 40).
+
+### PB2
+TOPIC: Modern Physics
+LEVEL: hard
+Q: The photon emitted when a singly ionised helium ion (\( \text{He}^+ \)) makes the transition from n = 2 to n = 1 falls on a hydrogen atom in its ground state. Take the ground-state energy of hydrogen as \( -13.6 \text{ eV} \). The kinetic energy of the electron knocked out of the hydrogen atom is
+A: 10.2 eV
+B: 13.6 eV
+C: 40.8 eV
+D: 27.2 eV
+ANS: D
+SOL: For a hydrogen-like ion \( E_n = -\frac{13.6Z^2}{n^2} \text{ eV} \). For \( \text{He}^+ \) (Z = 2), \( E_1 = -54.4 \text{ eV} \) and \( E_2 = -13.6 \text{ eV} \), so the photon carries \( 40.8 \text{ eV} \). Removing the electron from ground-state hydrogen takes 13.6 eV, so it leaves with \( 40.8 - 13.6 = 27.2 \text{ eV} \). 10.2 eV is the n = 2 to n = 1 energy of hydrogen (forgetting \( Z^2 \)), 40.8 eV forgets the ionisation energy, and 13.6 eV is the ionisation energy itself.
+
+### PB3
+TOPIC: Optics
+LEVEL: hard
+Q: A thin plano-convex lens has focal length 20 cm (measured as an ordinary lens, before silvering). Its plane face is then silvered. A point object is placed on the axis 30 cm in front of the curved face. Light enters through the curved face, reflects from the silvered face and comes out through the curved face again. The final image is formed
+A: 60 cm in front of the lens
+B: 7.5 cm in front of the lens
+C: 15 cm in front of the lens
+D: 15 cm behind the lens
+ANS: C
+SOL: The light passes through the lens twice and reflects once from a plane mirror (power zero), so the combination acts as a concave mirror of power \( 2 \times \frac{1}{20} + 0 = \frac{1}{10} \), i.e. focal length 10 cm. Mirror formula with u = -30 cm and f = -10 cm: \( \frac{1}{v} = -\frac{1}{10} + \frac{1}{30} = -\frac{1}{15} \), so v = -15 cm: a real image 15 cm in front of the lens. 60 cm comes from using the focal length of the lens alone (20 cm), 7.5 cm from a sign slip (\( \frac{1}{10} + \frac{1}{30} \)), and 15 cm behind the lens from treating the system as a lens instead of a mirror.

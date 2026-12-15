@@ -165,7 +165,8 @@
 
   // The list shown on the site. Add a line here when a new mock is ready.
   BMT.MOCK_LIST = [
-    { id: 'mock-1', title: 'BITSAT Mock Test 1' }
+    { id: 'mock-1', title: 'BITSAT Mock Test 1' },
+    { id: 'mock-2', title: 'BITSAT Mock Test 2' }
   ];
 
   // Loads data/<id>.js only when a page needs it.

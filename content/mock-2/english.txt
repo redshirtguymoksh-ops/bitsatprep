@@ -1,0 +1,112 @@
+### E01
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that correctly completes the sentence: My elder sister is senior _____ me by three years.
+A: than
+B: from
+C: to
+D: over
+ANS: C
+SOL: Adjectives that come from Latin comparatives, such as "senior", "junior", "superior", "inferior" and "prior", are followed by "to", not "than". So the correct phrase is "senior to me". "Than" is used only after ordinary comparatives like "older" ("older than me"), and "from" and "over" are not used with "senior" in this sense.
+
+### E02
+TOPIC: Grammar
+LEVEL: medium
+Q: The sentence below is divided into four parts, marked (A) to (D). Which part contains a grammatical error? No sooner had the train left the platform (A) / when we realised (B) / that one of our bags (C) / was still in the waiting room. (D)
+A: No sooner had the train left the platform
+B: when we realised
+C: that one of our bags
+D: was still in the waiting room.
+ANS: B
+SOL: "No sooner" is a comparative expression, so it is always paired with "than", never with "when": "No sooner had the train left the platform than we realised ...". Part (B) should therefore read "than we realised". (The pair "hardly ... when" or "scarcely ... when" would take "when", but not "no sooner".) Part (A) correctly uses the inverted order "had the train left" after "no sooner", and parts (C) and (D) are correct: "one of our bags" is singular, so "was" is right.
+
+### E03
+TOPIC: Grammar
+LEVEL: medium
+Q: Choose the option that best replaces the part in capital letters. If the sentence is correct as it is, choose "No improvement". The committee DISCUSSED ABOUT THE NEW PROPOSAL for over two hours.
+A: discussed the new proposal
+B: discussed on the new proposal
+C: had discussed about the new proposal
+D: No improvement
+ANS: A
+SOL: The verb "discuss" is transitive: it takes a direct object with no preposition, so we discuss something, not "discuss about" or "discuss on" it. That makes "discussed the new proposal" correct. Option B wrongly adds "on", option C keeps the wrong "about" and needlessly changes the tense, and D cannot be right because the original sentence has an error. (The noun is different: "a discussion about the proposal" is correct.)
+
+### E04
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the word closest in meaning to the word in capital letters: After years of neglect, the old haveli was in a DILAPIDATED condition, with cracked walls and a leaking roof.
+A: renovated
+B: spacious
+C: deserted
+D: run-down
+ANS: D
+SOL: "Dilapidated" describes a building or object that has fallen into a bad state through age or neglect, which is exactly what the cracked walls and leaking roof show. "Run-down" means the same. "Renovated" means repaired and made new, which is nearly the opposite. "Spacious" means having a lot of room, and "deserted" means empty of people; neither says anything about the building's state of repair.
+
+### E05
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the word opposite in meaning to the word in capital letters: The report was so VERBOSE that its main point was lost in pages of needless detail.
+A: wordy
+B: confusing
+C: concise
+D: accurate
+ANS: C
+SOL: "Verbose" means using more words than are needed, as the phrase "pages of needless detail" shows. Its opposite is "concise", which means saying a lot in few words. "Wordy" has the same meaning as verbose, so it is a synonym, not an antonym. "Confusing" and "accurate" describe how clear or correct a text is, not how many words it uses.
+
+### E06
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the option that best explains the idiom in capital letters: Ravi had planned a surprise party for his sister, but his younger brother LET THE CAT OUT OF THE BAG at breakfast.
+A: created a lot of confusion
+B: made a loud noise
+C: spoiled the food
+D: revealed the secret
+ANS: D
+SOL: "To let the cat out of the bag" means to reveal a secret, usually carelessly or by accident. Here the secret is the surprise party, and the younger brother gave it away at breakfast. The idiom has nothing to do with causing confusion, making noise or spoiling food.
+
+### E07
+TOPIC: Reading Comprehension
+LEVEL: easy
+CONTEXT: A honeybee that has found a rich patch of flowers cannot draw a map, yet within minutes of her return dozens of her sisters may be heading for the same spot. Beekeepers had long noticed that returning foragers move about excitedly on the comb, but it was the Austrian scientist Karl von Frisch who showed, in the middle of the twentieth century, that these movements carry precise information. The key is the so-called waggle dance. The forager runs a short straight line while shaking her body from side to side, then loops back and repeats the run, tracing something like a figure of eight. The direction of the straight run encodes direction: inside the dark hive the bee dances on a vertical comb, and the angle between her run and straight up matches the angle between the food and the sun. The length of the run encodes distance, with longer waggles signalling flowers farther away. Other bees crowd close behind the dancer and pick up the message through touch and vibration rather than sight. The system is not perfect, and recruits often search for some time before they find the flowers. Still, it lets a colony send its workers to where food is plentiful instead of leaving each bee to hunt alone. Von Frisch's claims were doubted at first, but later experiments confirmed them, and in 1973 he shared a Nobel Prize for his work on animal behaviour.
+Q: According to the passage, how does a dancing bee show how far away the food is?
+A: By the length of her straight waggling run
+B: By the angle between her run and straight up
+C: By the number of figure-of-eight loops she makes
+D: By the strength of the vibrations she gives off
+ANS: A
+SOL: The passage states it directly: "The length of the run encodes distance, with longer waggles signalling flowers farther away." The angle of the run (option B) is what shows direction, not distance. The passage never says that the number of loops or the strength of the vibrations carries any meaning, so C and D have no support.
+
+### E08
+TOPIC: Reading Comprehension
+LEVEL: medium
+CONTEXT: A honeybee that has found a rich patch of flowers cannot draw a map, yet within minutes of her return dozens of her sisters may be heading for the same spot. Beekeepers had long noticed that returning foragers move about excitedly on the comb, but it was the Austrian scientist Karl von Frisch who showed, in the middle of the twentieth century, that these movements carry precise information. The key is the so-called waggle dance. The forager runs a short straight line while shaking her body from side to side, then loops back and repeats the run, tracing something like a figure of eight. The direction of the straight run encodes direction: inside the dark hive the bee dances on a vertical comb, and the angle between her run and straight up matches the angle between the food and the sun. The length of the run encodes distance, with longer waggles signalling flowers farther away. Other bees crowd close behind the dancer and pick up the message through touch and vibration rather than sight. The system is not perfect, and recruits often search for some time before they find the flowers. Still, it lets a colony send its workers to where food is plentiful instead of leaving each bee to hunt alone. Von Frisch's claims were doubted at first, but later experiments confirmed them, and in 1973 he shared a Nobel Prize for his work on animal behaviour.
+Q: It can be inferred from the passage that the other bees pick up the dancer's message through touch and vibration rather than sight because
+A: the dancer moves too quickly to be watched
+B: the dance takes place in the darkness of the hive
+C: bees are unable to see the colours of flowers
+D: the dancer wants to hide the message from other colonies
+ANS: B
+SOL: The passage says the bee dances "inside the dark hive". In the dark, watching the dancer would be of little use, so the followers stay close and feel her movements instead; this is the reason the passage points to. It says nothing about the dance being too fast to watch, about bees' colour vision, or about hiding the message from rival colonies, so A, C and D are not supported.
+
+### E09
+TOPIC: Reading Comprehension
+LEVEL: hard
+CONTEXT: A honeybee that has found a rich patch of flowers cannot draw a map, yet within minutes of her return dozens of her sisters may be heading for the same spot. Beekeepers had long noticed that returning foragers move about excitedly on the comb, but it was the Austrian scientist Karl von Frisch who showed, in the middle of the twentieth century, that these movements carry precise information. The key is the so-called waggle dance. The forager runs a short straight line while shaking her body from side to side, then loops back and repeats the run, tracing something like a figure of eight. The direction of the straight run encodes direction: inside the dark hive the bee dances on a vertical comb, and the angle between her run and straight up matches the angle between the food and the sun. The length of the run encodes distance, with longer waggles signalling flowers farther away. Other bees crowd close behind the dancer and pick up the message through touch and vibration rather than sight. The system is not perfect, and recruits often search for some time before they find the flowers. Still, it lets a colony send its workers to where food is plentiful instead of leaving each bee to hunt alone. Von Frisch's claims were doubted at first, but later experiments confirmed them, and in 1973 he shared a Nobel Prize for his work on animal behaviour.
+Q: Which of the following statements is best supported by the passage?
+A: Bees that follow a dance fly straight to the flowers without needing to search.
+B: Before von Frisch, no one had noticed that returning bees behave differently on the comb.
+C: Other scientists accepted von Frisch's claims as soon as he made them.
+D: If the food lies in exactly the opposite direction from the sun, the dancer's straight run will point straight down the comb.
+ANS: D
+SOL: The angle between the run and "straight up" equals the angle between the food and the sun. Food exactly opposite the sun is 180 degrees away from it, so the run must be 180 degrees from straight up, which is straight down; this makes D a valid inference. A is contradicted because recruits "often search for some time" before finding the flowers. B is contradicted because beekeepers "had long noticed" the excited movements. C is contradicted because his claims "were doubted at first".
+
+### E10
+TOPIC: Composition
+LEVEL: medium
+Q: Choose the option that best combines the two sentences into one without changing their meaning: Arjun had a high fever. He appeared for the examination.
+A: Although Arjun had a high fever, he appeared for the examination.
+B: Although Arjun had a high fever, but he appeared for the examination.
+C: Despite Arjun had a high fever, he appeared for the examination.
+D: Because Arjun had a high fever, he appeared for the examination.
+ANS: A
+SOL: The two facts contrast with each other: a fever is a reason not to sit an exam, yet Arjun sat it. "Although" joins a contrasting clause correctly, so A is right. B is wrong because "although" and "but" both join contrasting ideas, and only one of them may be used in a sentence. C is wrong because "despite" is a preposition and must be followed by a noun or an -ing form ("Despite having a high fever"), not by a full clause. D changes the meaning, since the fever was not the reason he appeared for the exam.

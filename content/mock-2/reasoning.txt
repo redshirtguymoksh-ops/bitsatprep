@@ -1,0 +1,252 @@
+### L01
+TOPIC: Analogy
+LEVEL: easy
+Q: Bee is related to Apiary in the same way as Fish is related to
+A: Aviary
+B: Aquarium
+C: Kennel
+D: Stable
+ANS: B
+SOL: An apiary is the place where bees are kept, so the relationship is "creature : place where people keep it". Fish are kept in an aquarium. An aviary is for birds, a kennel is for dogs and a stable is for horses, so none of them fits fish.
+
+### L02
+TOPIC: Analogy
+LEVEL: medium
+Q: Pathology is related to Disease in the same way as Seismology is related to
+A: Volcanoes
+B: Weather
+C: Oceans
+D: Earthquakes
+ANS: D
+SOL: Pathology is the branch of science that studies disease, so the relationship is "branch of science : what it studies". Seismology studies earthquakes (the word comes from the Greek for "shaking"). Volcanoes are studied in volcanology, weather in meteorology and oceans in oceanography, so the other options belong to different branches.
+
+### L03
+TOPIC: Classification
+LEVEL: easy
+Q: Three of the following four numbers are alike in a certain way and one is different. Which is the odd one out?
+A: 121
+B: 144
+C: 186
+D: 169
+ANS: C
+SOL: 121, 144 and 169 are perfect squares: \( 11^2 = 121 \), \( 12^2 = 144 \) and \( 13^2 = 169 \). 186 lies between \( 13^2 = 169 \) and \( 14^2 = 196 \), so it is not a perfect square. It is the odd one out.
+
+### L04
+TOPIC: Classification
+LEVEL: medium
+Q: Three of the following four number pairs follow the same rule and one does not. Which pair is the odd one out?
+A: 9 : 81
+B: 3 : 10
+C: 5 : 26
+D: 7 : 50
+ANS: A
+SOL: In each of the pairs 3 : 10, 5 : 26 and 7 : 50, the second number is the square of the first number plus 1: \( 3^2 + 1 = 10 \), \( 5^2 + 1 = 26 \) and \( 7^2 + 1 = 50 \). For 9 the rule gives \( 9^2 + 1 = 82 \), but the pair shows 81, which is only the square. So 9 : 81 is the odd one out.
+
+### L05
+TOPIC: Series Completion
+LEVEL: easy
+Q: Find the next number in the series: 1, 2, 6, 24, 120, ?
+A: 240
+B: 600
+C: 144
+D: 720
+ANS: D
+SOL: Each term is the previous term multiplied by the next whole number: 1 times 2 is 2, 2 times 3 is 6, 6 times 4 is 24, and 24 times 5 is 120. The next multiplier is 6, so the next term is \( 120 \times 6 = 720 \). 600 repeats the multiplier 5, 240 multiplies by 2, and 144 adds the previous term instead of multiplying.
+
+### L06
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next letter in the series: B, E, J, Q, ?
+A: Y
+B: Z
+C: X
+D: W
+ANS: B
+SOL: Use letter positions (A = 1, B = 2, ..., Z = 26). The series is 2, 5, 10, 17. The jumps are +3, +5 and +7, consecutive odd numbers, so the next jump is +9 and \( 17 + 9 = 26 \), which is Z. The same answer comes from noticing that each position is a square plus 1: \( 1^2 + 1 \), \( 2^2 + 1 \), \( 3^2 + 1 \), \( 4^2 + 1 \), so the next is \( 5^2 + 1 = 26 \).
+
+### L07
+TOPIC: Series Completion
+LEVEL: hard
+Q: Find the next number in the series: 1, 2, 6, 30, 210, ?
+A: 2310
+B: 1890
+C: 2520
+D: 1680
+ANS: A
+SOL: Find what each term is multiplied by: 1 times 2 is 2, 2 times 3 is 6, 6 times 5 is 30, and 30 times 7 is 210. The multipliers 2, 3, 5, 7 are the prime numbers in order, so the next multiplier is the next prime, 11, and the next term is \( 210 \times 11 = 2310 \). 1890 multiplies by 9, which is not prime; 2520 multiplies by 12 and 1680 by 8, neither of which continues the pattern.
+
+### L08
+TOPIC: Coding–Decoding
+LEVEL: easy
+Q: In a certain code, GREEN is written as TIVVM. How is BLUE written in that code?
+A: YNFV
+B: ZOFV
+C: YOFV
+D: CMVF
+ANS: C
+SOL: Compare GREEN with TIVVM using positions: G (7) becomes T (20), R (18) becomes I (9), E (5) becomes V (22) and N (14) becomes M (13). In every case the two positions add up to 27, so each letter is replaced by its "mirror" letter counted from the other end of the alphabet (A with Z, B with Y, and so on). For BLUE: B becomes Y, L (12) becomes O (15), U (21) becomes F (6) and E becomes V. The code is YOFV.
+
+### L09
+TOPIC: Coding–Decoding
+LEVEL: medium
+Q: In a certain code language, "sky is blue" is written as "ka lo mi", "blue bird sings" is written as "pu mi ra", and "bird is free" is written as "ra ka te". The code words are not necessarily in the same order as the words. What is the code for "sky"?
+A: ka
+B: lo
+C: mi
+D: te
+ANS: B
+SOL: The word "blue" appears in the first and second sentences, and the only code word common to both is "mi", so blue = mi. The word "is" appears in the first and third sentences, and the only common code word there is "ka", so is = ka. The first sentence "sky is blue" is "ka lo mi"; removing ka (is) and mi (blue) leaves lo, so sky = lo. The code "te" belongs to the third sentence only and stands for "free".
+
+### L10
+TOPIC: Blood Relations
+LEVEL: easy
+Q: Pointing to a boy, Meera said, "He is the only son of the only son of my father's father." How is the boy related to Meera?
+A: Brother
+B: Cousin
+C: Uncle
+D: Nephew
+ANS: A
+SOL: Meera's father's father is her paternal grandfather. Meera's father is a son of this grandfather, and the grandfather has only one son, so that son is Meera's father. The boy is the only son of Meera's father, so he is Meera's brother. He cannot be a cousin or an uncle, because the grandfather has no other son.
+
+### L11
+TOPIC: Blood Relations
+LEVEL: medium
+Q: In a certain code, "A + B" means A is the mother of B, "A − B" means A is the brother of B, "A × B" means A is the father of B, and "A ÷ B" means A is the sister of B. If P × Q − R + S, how is P related to S?
+A: Father
+B: Uncle
+C: Great-grandfather
+D: Grandfather
+ANS: D
+SOL: Read the expression one link at a time. P × Q means P is the father of Q. Q − R means Q is the brother of R, so R is also P's child. R + S means R is the mother of S. So S is the child of P's daughter R, which makes P the grandfather (maternal grandfather) of S.
+
+### L12
+TOPIC: Direction Sense
+LEVEL: easy
+Q: Kabir is standing facing south. He turns 90 degrees clockwise, then turns 180 degrees, and then turns 45 degrees anticlockwise. Which direction is he facing now?
+A: South-East
+B: North-West
+C: North-East
+D: South-West
+ANS: C
+SOL: Facing south, a 90 degree clockwise turn makes him face west. A 180 degree turn reverses this, so he faces east. Turning 45 degrees anticlockwise from east moves him halfway towards north, so he ends up facing north-east.
+
+### L13
+TOPIC: Direction Sense
+LEVEL: medium
+Q: One morning, shortly after sunrise, Anil and Bharat stand on open ground facing each other. Anil's shadow falls exactly to his right. Which direction is Bharat facing?
+A: South
+B: North
+C: East
+D: West
+ANS: B
+SOL: Shortly after sunrise the sun is in the east, so shadows point to the west. Anil's shadow falls to his right, so his right-hand side points west, which means Anil is facing south. Bharat stands facing Anil, so Bharat must be facing the opposite way, that is, north.
+
+### L14
+TOPIC: Arrangement
+LEVEL: medium
+Q: Six friends, Pooja, Qasim, Ritu, Sameer, Tanvi and Uday, sit in a row of six chairs, all facing north. Ritu sits third from the left end. Tanvi sits immediately to the right of Ritu. Exactly two people sit between Qasim and Tanvi. Sameer sits at one of the two ends. Uday sits somewhere to the right of Pooja. Who sits second from the right end?
+A: Tanvi
+B: Pooja
+C: Uday
+D: Qasim
+ANS: C
+SOL: Number the chairs 1 to 6 from the left. Ritu is in chair 3, so Tanvi is in chair 4. Qasim must be three chairs away from Tanvi, which means chair 1 (chair 7 does not exist). Sameer is at an end, and chair 1 is taken, so Sameer is in chair 6. Chairs 2 and 5 are left for Pooja and Uday, and Uday is to the right of Pooja, so Pooja is in chair 2 and Uday in chair 5. The row is Qasim, Pooja, Ritu, Tanvi, Uday, Sameer, and the person second from the right end is Uday.
+
+### L15
+TOPIC: Arrangement
+LEVEL: hard
+Q: Eight people, Anil, Bhavna, Charu, Dev, Esha, Faiz, Gauri and Harsh, sit at equal distances around a circular table, all facing the centre. Charu sits second to the right of Anil. Esha sits directly opposite Anil. Bhavna sits between Charu and Esha, next to both. Faiz is an immediate neighbour of Charu. Harsh sits immediately to the left of Anil. Gauri is not an immediate neighbour of Esha. Who sits second to the left of Gauri?
+A: Esha
+B: Anil
+C: Dev
+D: Bhavna
+ANS: A
+SOL: Number the seats 1 to 8 going to the right of a person facing the centre, with Anil in seat 1. Charu is second to his right, in seat 3, and Esha is opposite him, in seat 5. Bhavna is next to both Charu and Esha, so she is in seat 4. Faiz must be next to Charu, and seat 4 is taken, so Faiz is in seat 2. Harsh is immediately to Anil's left, in seat 8. Dev and Gauri share seats 6 and 7; Gauri cannot be in seat 6 because it is next to Esha, so Gauri is in seat 7 and Dev in seat 6. Going around to the right the order is Anil, Faiz, Charu, Bhavna, Esha, Dev, Gauri, Harsh. Moving two seats to Gauri's left (towards lower seat numbers) passes Dev and reaches Esha. Anil is second to Gauri's right, which is the trap.
+
+### L16
+TOPIC: Arrangement
+LEVEL: easy
+Q: In a row of 40 students, Ravi is 14th from the left end and Neha is 9th from the right end. How many students stand between Ravi and Neha?
+A: 16
+B: 18
+C: 19
+D: 17
+ANS: D
+SOL: Neha is 9th from the right in a row of 40, so she is \( 40 - 9 + 1 = 32 \)nd from the left. Ravi is 14th from the left. The students between them are those in places 15 to 31, which is \( 32 - 14 - 1 = 17 \) students. Choosing 18 forgets to subtract 1, and 16 subtracts one place too many.
+
+### L17
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: 26 January 2026 is a Monday. On which day of the week will 26 January 2029 fall?
+A: Wednesday
+B: Thursday
+C: Friday
+D: Saturday
+ANS: C
+SOL: Count the odd days year by year. From 26 January 2026 to 26 January 2027 there are 365 days, which is 52 weeks and 1 day. The same is true from 2027 to 2028. From 26 January 2028 to 26 January 2029 the period includes 29 February 2028, so it has 366 days, which is 52 weeks and 2 days. In total there are \( 1 + 1 + 2 = 4 \) extra days, and four days after Monday is Friday. Thursday is the answer you get if you forget the leap day.
+
+### L18
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: What is the smaller angle between the hour hand and the minute hand of a clock at 4:36?
+A: 72 degrees
+B: 78 degrees
+C: 84 degrees
+D: 102 degrees
+ANS: B
+SOL: The minute hand moves 6 degrees per minute, so at 36 minutes it is at \( 36 \times 6 = 216 \) degrees from the 12. The hour hand moves 30 degrees per hour plus 0.5 degree per minute, so at 4:36 it is at \( 4 \times 30 + 36 \times 0.5 = 138 \) degrees. The angle between them is \( 216 - 138 = 78 \) degrees. The answer 72 degrees forgets that the hour hand keeps moving past the 4.
+
+### L19
+TOPIC: Cubes & Dice
+LEVEL: medium
+Q: The six faces of a die are numbered 1 to 6. In one position, 4 is on top, 2 faces the front and 1 is on the right side. In a second position, 4 is on top, 1 faces the front and 5 is on the right side. Which number is on the face opposite 2?
+A: 5
+B: 3
+C: 6
+D: 4
+ANS: A
+SOL: Both positions show the faces 4 and 1 together, so 4 and 1 are next to each other. On a cube, exactly two faces touch both of two neighbouring faces, and those two faces are opposite each other. The first position shows 2 touching both 4 and 1, and the second shows 5 touching both 4 and 1, so 2 and 5 are those two faces and they are opposite. You can also see it directly: turning the die a quarter turn so that the 1 comes to the front brings the old back face to the right, so 5 was behind the 2.
+
+### L20
+TOPIC: Statement & Conclusion
+LEVEL: easy
+Q: Statement: A notice in a library reads, "Members may borrow at most three books at a time. A fine of 5 rupees per day will be charged for every book returned late." Assumptions: I. Most members want to borrow more than three books at a time. II. A fine will encourage members to return books on time. Which of the assumptions is implicit in the statement?
+A: Only assumption I is implicit
+B: Only assumption II is implicit
+C: Both I and II are implicit
+D: Neither I nor II is implicit
+ANS: B
+SOL: An assumption is something the writer must take for granted for the notice to make sense. The library charges a late fine only because it expects the fine to push members to return books on time, so II is implicit. A limit of three books can make sense even if only a few members would ever want more (for example, to share books fairly), so the notice does not assume that most members want more than three; I is not implicit.
+
+### LB1
+TOPIC: Cubes & Dice
+LEVEL: hard
+Q: A standard die, whose opposite faces add up to 7, rests on a flat table with 1 on top, 2 facing north and 3 facing east. It is rolled over one quarter turn towards the north (tipping over its bottom north edge) and then one quarter turn towards the east (tipping over its bottom east edge). Which number is now on top?
+A: 5
+B: 2
+C: 6
+D: 4
+ANS: D
+SOL: Opposite faces add to 7, so at the start the bottom is 6, south is 5 and west is 4. When the die tips towards the north, the top face turns to face north and the south face comes up to the top, so the top becomes 5, north becomes 1, bottom becomes 2 and south becomes 6; east and west stay 3 and 4. When it then tips towards the east, the top face turns to face east and the west face comes up to the top, so the top becomes 4. The tempting answers 5 and 3 come from stopping after the first roll or from moving the east face up instead of the west face.
+
+### LB2
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Statements: No table is a chair. All chairs are stools. Conclusions: I. Some stools are not tables. II. Some tables are not stools. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: A
+SOL: Every chair is a stool, and no chair is a table. So the stools that are chairs are certainly not tables, and conclusion I follows. For conclusion II, it is possible that every table is also a stool: the group of stools could contain all the chairs and, separately, all the tables, without breaking either statement. Since all tables could be stools, "some tables are not stools" is not certain, and II does not follow.
+
+### LB3
+TOPIC: Calendar & Clock
+LEVEL: hard
+Q: How many times are the hour hand and the minute hand of a clock exactly at right angles to each other between 2 p.m. and 6 p.m. on the same day?
+A: 8
+B: 6
+C: 4
+D: 7
+ANS: D
+SOL: The minute hand gains 5.5 degrees per minute on the hour hand, so in an ordinary hour the hands are at right angles twice. List the times: once between 2 and 3 (at about 2:27), then exactly at 3:00, then about 3:33, 4:05, 4:38, 5:11 and 5:44. That is 7 times. The answer 8 comes from counting two per hour for four hours, but 3:00 is then counted twice, once as the second right angle of the 2-to-3 hour and once as the first of the 3-to-4 hour. At 6:00 the hands are 180 degrees apart, so there is nothing extra at the end.

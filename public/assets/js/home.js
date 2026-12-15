@@ -12,14 +12,16 @@
         el('a', { href: 'test.html', text: 'Resume it →' })
       ]));
     }
-    var last = BMT.$('#lastScore');
-    var done = BMT.store.getAttempts().filter(function (a) { return a.mockId === 'mock-1' && a.mode === 'full' && a.summary; })
-      .sort(function (a, b) { return b.submittedAt - a.submittedAt; })[0];
-    if (last && done) {
+    var attempts = BMT.store.getAttempts();
+    Array.prototype.forEach.call(document.querySelectorAll('.last-score[data-mock]'), function (last) {
+      var id = last.getAttribute('data-mock');
+      var done = attempts.filter(function (a) { return a.mockId === id && a.mode === 'full' && a.summary; })
+        .sort(function (a, b) { return b.submittedAt - a.submittedAt; })[0];
+      if (!done) return;
       last.appendChild(el('span', {}, [
         'Your last attempt: ', el('b', { text: done.summary.marks + ' / ' + done.summary.max }), ' · ',
         el('a', { href: 'analysis.html?attempt=' + encodeURIComponent(done.id), text: 'open the analysis' })
       ]));
-    }
+    });
   });
 })();
