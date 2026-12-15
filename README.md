@@ -118,14 +118,17 @@ git clone https://github.com/redshirtguymoksh-ops/bitsatprep.git
 
 Bought at GoDaddy. Set up on 15 Dec 2026:
 
-- GoDaddy DNS: **A** record `@` → `185.199.108.153` (GitHub Pages). The `www` record is a **CNAME** to `bitsatprep.com.`
-- GitHub: custom domain `bitsatprep.com`, HTTPS enforced. The file `public/CNAME` keeps that setting; never delete it.
+- GoDaddy DNS: four **A** records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (GitHub Pages). **CNAME** `www` → `redshirtguymoksh-ops.github.io`. Each DNS change in GoDaddy asks for a code emailed to the account.
+- GitHub: custom domain `bitsatprep.com`, HTTPS enforced. The file `public/CNAME` keeps that setting; never delete it. www.bitsatprep.com redirects to bitsatprep.com.
 - Google Search Console: property `https://bitsatprep.com/`, verified by the file `public/google28cfe229e81a3f2c.html` (never delete it). Sitemap submitted.
 
-Still to do in GoDaddy (each change asks for an emailed code):
+Still to check: GitHub's certificate should grow to cover `www.bitsatprep.com` once it re-checks DNS (the `www` record was fixed on 15 Dec 2026). Check with:
 
-1. Change the `www` CNAME to `redshirtguymoksh-ops.github.io`. Until then, https://www.bitsatprep.com shows a certificate warning (http://www works and redirects).
-2. Add three more **A** records for `@`: `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (backups, in case one GitHub address is down).
+```bash
+gh api repos/redshirtguymoksh-ops/bitsatprep/pages --jq .https_certificate.domains
+```
+
+If it still lists only `bitsatprep.com` after a day, remove and re-add the custom domain in the repository's Settings → Pages.
 
 ### Other hosts
 
