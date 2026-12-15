@@ -117,7 +117,7 @@
         class: 'btn btn-ghost btn-sm', type: 'button', text: 'Download backup',
         onclick: function () {
           var blob = new Blob([JSON.stringify(BMT.store.exportAll())], { type: 'application/json' });
-          var a = el('a', { href: URL.createObjectURL(blob), download: 'bitsatmocktest-backup.json' });
+          var a = el('a', { href: URL.createObjectURL(blob), download: 'bitsatprep-backup.json' });
           document.body.appendChild(a); a.click(); a.remove();
         }
       }), ' ',

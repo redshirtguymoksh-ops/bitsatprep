@@ -53,11 +53,11 @@
     getNotebook: function () { return read('notebook', {}); },
     setNotebook: function (nb) { return write('notebook', nb); },
     exportAll: function () {
-      return { app: 'bitsatmocktest', version: 1, exportedAt: new Date().toISOString(),
+      return { app: 'bitsatprep', version: 1, exportedAt: new Date().toISOString(),
         attempts: read('attempts', []), notebook: read('notebook', {}) };
     },
     importAll: function (data) {
-      if (!data || data.app !== 'bitsatmocktest') return false;
+      if (!data || (data.app !== 'bitsatprep' && data.app !== 'bitsatmocktest')) return false;
       if (Array.isArray(data.attempts)) write('attempts', data.attempts);
       if (data.notebook && typeof data.notebook === 'object') write('notebook', data.notebook);
       return true;
