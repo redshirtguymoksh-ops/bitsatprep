@@ -6,10 +6,10 @@
     var cur = BMT.store.getCurrent();
     var slot = BMT.$('#resumeSlot');
     if (slot && cur && cur.status === 'in_progress') {
-      slot.appendChild(el('p', { class: 'note', style: 'margin-bottom:18px' }, [
-        el('b', { text: 'You have a test in progress. ' }),
-        cur.mockTitle + ' — ' + cur.label + ', ' + BMT.fmtClock(cur.remainingSec) + ' left. ',
-        el('a', { href: 'test.html', text: 'Resume it →' })
+      slot.appendChild(el('p', { class: 'resume-pill' }, [
+        el('b', { text: 'Test in progress: ' }),
+        cur.mockTitle.replace('BITSAT ', '') + ', ' + BMT.fmtClock(cur.remainingSec) + ' left · ',
+        el('a', { href: 'test.html', text: 'Resume →' })
       ]));
     }
     var attempts = BMT.store.getAttempts();
