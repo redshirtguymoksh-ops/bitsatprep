@@ -1,0 +1,362 @@
+### C01
+TOPIC: Mole Concept & States of Matter
+LEVEL: medium
+Q: In an aqueous solution of urea, \( \mathrm{NH_2CONH_2} \), the mole fraction of urea is 0.10. The molality of the solution is (H = 1, C = 12, N = 14, O = 16)
+A: 5.56 m
+B: 6.17 m
+C: 0.111 m
+D: 1.85 m
+ANS: B
+SOL: Take 1 mol of solution in total: 0.10 mol of urea and 0.90 mol of water. The mass of water is \( 0.90 \times 18 = 16.2 \) g = 0.0162 kg. Molality = \( \frac{0.10}{0.0162} = 6.17 \text{ mol kg}^{-1} \). Option A divides by the mass of 1 mol of water instead of 0.90 mol. Option C is the mole ratio \( \frac{0.10}{0.90} \) with no conversion to a kilogram of solvent. Option D uses the molar mass of urea (60) in place of that of water, but molality is always per kilogram of the solvent.
+
+### C02
+TOPIC: Mole Concept & States of Matter
+LEVEL: easy
+Q: A gas has a density of 2.6 g/L at \( 27^\circ\text{C} \) and 2.0 atm. Assuming ideal behaviour, its molar mass is close to (\( R = 0.082 \text{ L atm K}^{-1} \text{ mol}^{-1} \))
+A: 2.9 g/mol
+B: 64 g/mol
+C: 128 g/mol
+D: 32 g/mol
+ANS: D
+SOL: From \( pV = \frac{m}{M}RT \), the density is \( d = \frac{pM}{RT} \), so \( M = \frac{dRT}{p} = \frac{2.6 \times 0.082 \times 300}{2.0} \approx 32 \) g/mol. Option A uses 27 instead of 300 K (the temperature must be in kelvin). Option B forgets to divide by the pressure, and option C multiplies by the pressure instead of dividing.
+
+### C03
+TOPIC: Atomic Structure
+LEVEL: easy
+Q: How many unpaired electrons are present in a chromium atom (Z = 24) in its ground state?
+A: 4
+B: 5
+C: 6
+D: 1
+ANS: C
+SOL: The ground-state configuration of chromium is \( [\mathrm{Ar}]\,3d^5 4s^1 \), not \( 3d^4 4s^2 \), because a half-filled d subshell is extra stable (symmetrical distribution and maximum exchange energy). Five 3d electrons each occupy a separate orbital and the single 4s electron is also unpaired, so there are 6 unpaired electrons. Option A comes from the expected \( 3d^4 4s^2 \) arrangement, option B forgets the 4s electron, and option D counts only the 4s electron.
+
+### C04
+TOPIC: Atomic Structure
+LEVEL: medium
+Q: The threshold wavelength of a metal for the photoelectric effect is 600 nm. Light of wavelength 300 nm falls on the metal. The maximum kinetic energy of the emitted electrons is (\( h = 6.6 \times 10^{-34} \text{ J s} \), \( c = 3.0 \times 10^{8} \text{ m s}^{-1} \))
+A: \( 3.3 \times 10^{-19} \text{ J} \)
+B: \( 6.6 \times 10^{-19} \text{ J} \)
+C: \( 9.9 \times 10^{-19} \text{ J} \)
+D: zero, because no electrons are emitted
+ANS: A
+SOL: Kinetic energy = energy of the photon minus the work function = \( hc\left(\frac{1}{\lambda} - \frac{1}{\lambda_0}\right) \). Here \( hc = 1.98 \times 10^{-25} \text{ J m} \), so the photon energy is \( \frac{1.98 \times 10^{-25}}{300 \times 10^{-9}} = 6.6 \times 10^{-19} \) J and the work function is \( \frac{1.98 \times 10^{-25}}{600 \times 10^{-9}} = 3.3 \times 10^{-19} \) J. The difference is \( 3.3 \times 10^{-19} \) J. Option B is the photon energy alone, and option C adds the work function instead of subtracting it. Option D is the trap of thinking a smaller wavelength is "below" the threshold: a shorter wavelength means a higher frequency, so 300 nm light has more than enough energy.
+
+### C05
+TOPIC: Thermodynamics
+LEVEL: easy
+Q: For which of the following processes is the entropy change of the system negative?
+A: \( \mathrm{CaCO_3(s) \to CaO(s) + CO_2(g)} \)
+B: \( \mathrm{H_2O(l) \to H_2O(g)} \)
+C: \( \mathrm{I_2(s) \to I_2(g)} \)
+D: \( \mathrm{2SO_2(g) + O_2(g) \to 2SO_3(g)} \)
+ANS: D
+SOL: Gases have far more disorder than liquids or solids, so the sign of \( \Delta S \) is usually decided by the change in the number of moles of gas. In D, 3 mol of gas become 2 mol of gas, so the system becomes more ordered and \( \Delta S < 0 \). In A a solid gives a gas, in B a liquid becomes a gas and in C a solid sublimes; each of these produces gas from a condensed phase, so \( \Delta S > 0 \).
+
+### C06
+TOPIC: Thermodynamics
+LEVEL: hard
+Q: The enthalpy of neutralisation of a strong acid by a strong base is \( -57.1 \text{ kJ} \) per mole of water formed. How much heat is released when 200 mL of 0.50 M \( \mathrm{H_2SO_4} \) is mixed with 300 mL of 1.0 M NaOH?
+A: 5.71 kJ
+B: 11.4 kJ
+C: 17.1 kJ
+D: 57.1 kJ
+ANS: B
+SOL: \( \mathrm{H_2SO_4} \) supplies two \( \mathrm{H^+} \) ions per formula unit: \( 0.200 \times 0.50 \times 2 = 0.20 \) mol of \( \mathrm{H^+} \). NaOH supplies \( 0.300 \times 1.0 = 0.30 \) mol of \( \mathrm{OH^-} \). So \( \mathrm{H^+} \) is the limiting ion and 0.20 mol of water forms, releasing \( 0.20 \times 57.1 = 11.4 \) kJ. Option A treats the acid as monobasic (0.10 mol \( \mathrm{H^+} \)), option C bases the answer on NaOH, which is in excess, and option D is just the value per mole of water.
+
+### C07
+TOPIC: Equilibrium & Solutions
+LEVEL: easy
+Q: At a certain temperature, the equilibrium constant \( K_c \) for \( \mathrm{A_2(g) + B_2(g) \rightleftharpoons 2AB(g)} \) is 64. At the same temperature, \( K_c \) for \( \mathrm{AB(g) \rightleftharpoons \frac{1}{2}A_2(g) + \frac{1}{2}B_2(g)} \) is
+A: 0.125
+B: 8
+C: 0.0156
+D: 32
+ANS: A
+SOL: Reversing a reaction inverts K, and halving all the coefficients takes the square root of K. So the new constant is \( \left(\frac{1}{64}\right)^{1/2} = \frac{1}{8} = 0.125 \). Option B halves the equation but forgets to reverse it, option C reverses it but forgets the square root, and option D divides K by 2 instead of taking its square root.
+
+### C08
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: What is the pH of a 0.10 M aqueous solution of sodium ethanoate, \( \mathrm{CH_3COONa} \), at 298 K? (\( \text{p}K_a \) of ethanoic acid = 4.74; \( \text{p}K_w = 14 \))
+A: 7.00
+B: 9.37
+C: 8.87
+D: 5.13
+ANS: C
+SOL: The ethanoate ion is the conjugate base of a weak acid, so it hydrolyses: \( \mathrm{CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-} \), and the solution is basic. For the salt of a weak acid and a strong base, pH = \( 7 + \frac{1}{2}\text{p}K_a + \frac{1}{2}\log C = 7 + 2.37 + \frac{1}{2}(-1) = 8.87 \). Option A treats the salt as neutral, option B leaves out the concentration term, and option D (= 14 − 8.87) is the pOH, not the pH.
+
+### C09
+TOPIC: Equilibrium & Solutions
+LEVEL: easy
+Q: Which of the following liquid mixtures shows a positive deviation from Raoult's law?
+A: Chloroform and acetone
+B: Ethanol and acetone
+C: Phenol and aniline
+D: Nitric acid and water
+ANS: B
+SOL: A positive deviation occurs when the attractions between unlike molecules are weaker than those in the pure liquids, so molecules escape more easily and the vapour pressure is higher than Raoult's law predicts. Acetone breaks up some of the hydrogen bonds between ethanol molecules, so ethanol + acetone deviates positively. In chloroform + acetone and in phenol + aniline, new hydrogen bonds form between the two components, giving negative deviations. Nitric acid + water forms a maximum-boiling azeotrope, which is also a negative deviation.
+
+### C10
+TOPIC: Electrochemistry
+LEVEL: medium
+Q: Given \( E^\circ(\mathrm{Ag^+/Ag}) = +0.80 \text{ V} \) and \( E^\circ(\mathrm{Cu^{2+}/Cu}) = +0.34 \text{ V} \), the standard Gibbs energy change for the cell reaction \( \mathrm{Cu(s) + 2Ag^+(aq) \to Cu^{2+}(aq) + 2Ag(s)} \) is (\( 1 \text{ F} = 96500 \text{ C mol}^{-1} \))
+A: \( -44.4 \text{ kJ mol}^{-1} \)
+B: \( +88.8 \text{ kJ mol}^{-1} \)
+C: \( -220.0 \text{ kJ mol}^{-1} \)
+D: \( -88.8 \text{ kJ mol}^{-1} \)
+ANS: D
+SOL: Silver is reduced (cathode) and copper is oxidised (anode), so \( E^\circ_{\text{cell}} = 0.80 - 0.34 = 0.46 \) V. Two electrons are transferred, so \( \Delta G^\circ = -nFE^\circ = -2 \times 96500 \times 0.46 = -88\,780 \) J, about \( -88.8 \) kJ/mol. Option A takes n = 1 (doubling the silver half-reaction does not change E°, but the reaction still moves 2 electrons). Option B has the wrong sign for a spontaneous cell, and option C adds the two electrode potentials instead of subtracting.
+
+### C11
+TOPIC: Chemical Kinetics
+LEVEL: medium
+Q: The rate constant of a first-order reaction is \( 4.606 \times 10^{-3} \text{ s}^{-1} \). How long will it take for the reaction to be 99% complete? (\( \ln x = 2.303 \log x \))
+A: 150 s
+B: 500 s
+C: 1000 s
+D: 1500 s
+ANS: C
+SOL: For a first-order reaction, \( t = \frac{2.303}{k}\log\frac{[\mathrm{A}]_0}{[\mathrm{A}]} \). At 99% completion only 1% is left, so \( \frac{[\mathrm{A}]_0}{[\mathrm{A}]} = 100 \) and \( \log 100 = 2 \). Then \( t = \frac{2.303}{4.606 \times 10^{-3}} \times 2 = 500 \times 2 = 1000 \) s. Option A is the half-life \( \left(\frac{0.693}{k}\right) \), option B is the time for 90% completion (log 10 = 1), and option D is the time for 99.9% completion (log 1000 = 3).
+
+### C12
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: Which of the following oxides is amphoteric, reacting with both acids and alkalis?
+A: \( \mathrm{Na_2O} \)
+B: \( \mathrm{Al_2O_3} \)
+C: \( \mathrm{P_4O_{10}} \)
+D: MgO
+ANS: B
+SOL: Across period 3 the oxides change from basic to acidic, and aluminium sits at the changeover. \( \mathrm{Al_2O_3} \) dissolves in acids (giving \( \mathrm{Al^{3+}} \) salts) and in alkalis (giving aluminates), so it is amphoteric. \( \mathrm{Na_2O} \) and MgO are basic oxides of metals, and \( \mathrm{P_4O_{10}} \) is an acidic oxide of a non-metal.
+
+### C13
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: medium
+Q: Which of the following pairs of species have the same shape (are isostructural)?
+A: \( \mathrm{NH_4^+} \) and \( \mathrm{BF_4^-} \)
+B: \( \mathrm{CO_3^{2-}} \) and \( \mathrm{SO_3^{2-}} \)
+C: \( \mathrm{BF_3} \) and \( \mathrm{NF_3} \)
+D: \( \mathrm{SF_4} \) and \( \mathrm{CCl_4} \)
+ANS: A
+SOL: Count bond pairs and lone pairs on the central atom. \( \mathrm{NH_4^+} \) and \( \mathrm{BF_4^-} \) each have 4 bond pairs and no lone pair, so both are tetrahedral. In B, \( \mathrm{CO_3^{2-}} \) is trigonal planar but \( \mathrm{SO_3^{2-}} \) has a lone pair on S and is pyramidal. In C, \( \mathrm{BF_3} \) is trigonal planar but \( \mathrm{NF_3} \) has a lone pair and is pyramidal. In D, \( \mathrm{SF_4} \) (4 bond pairs + 1 lone pair) is see-saw, while \( \mathrm{CCl_4} \) is tetrahedral. The trap is to match formulas that look alike (same number of attached atoms) without counting lone pairs.
+
+### C14
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: easy
+Q: Sodium dissolves in liquid ammonia to give a deep blue solution. The blue colour is due to
+A: the formation of sodium amide, \( \mathrm{NaNH_2} \)
+B: the ammoniated sodium ions
+C: sodium atoms dissolved without any change
+D: ammoniated electrons
+ANS: D
+SOL: In liquid ammonia sodium gives up its outer electron: \( \mathrm{Na + (x + y)NH_3 \to [Na(NH_3)_x]^+ + [e(NH_3)_y]^-} \). The electron surrounded by ammonia molecules (the ammoniated electron) absorbs light in the visible region and makes the solution blue; it also makes the solution conducting and paramagnetic. The ammoniated cation is colourless, and \( \mathrm{NaNH_2} \) forms only slowly, with loss of hydrogen, and does not cause the blue colour.
+
+### C15
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: medium
+Q: Molecular hydrides are classified as electron-deficient, electron-precise or electron-rich. Which of the following is an electron-rich hydride?
+A: \( \mathrm{B_2H_6} \)
+B: \( \mathrm{CH_4} \)
+C: \( \mathrm{NH_3} \)
+D: NaH
+ANS: C
+SOL: An electron-rich hydride has more electrons than are needed for its bonds, and the extra electrons are present as lone pairs. \( \mathrm{NH_3} \) has one lone pair on nitrogen, so it is electron-rich. \( \mathrm{B_2H_6} \) has too few electrons for normal two-electron bonds (electron-deficient), and \( \mathrm{CH_4} \) has exactly enough electrons for its bonds and no lone pair (electron-precise). NaH is not a molecular hydride at all; it is an ionic (saline) hydride containing \( \mathrm{H^-} \) ions.
+
+### C16
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: Which of the following oxoacids of chlorine is the strongest acid?
+A: HOCl
+B: \( \mathrm{HClO_2} \)
+C: \( \mathrm{HClO_3} \)
+D: \( \mathrm{HClO_4} \)
+ANS: D
+SOL: Acid strength depends on how stable the anion is after the \( \mathrm{H^+} \) leaves. In \( \mathrm{ClO_4^-} \) the negative charge is spread by resonance over four oxygen atoms, the most of the four anions, so it is the most stable and \( \mathrm{HClO_4} \) is the strongest acid. The order is \( \mathrm{HOCl < HClO_2 < HClO_3 < HClO_4} \). Choosing HOCl reverses the trend: its anion \( \mathrm{ClO^-} \) has the charge on a single oxygen atom.
+
+### C17
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: When copper turnings react with dilute nitric acid, the main gaseous product is
+A: \( \mathrm{NO_2} \)
+B: NO
+C: \( \mathrm{N_2O} \)
+D: \( \mathrm{H_2} \)
+ANS: B
+SOL: Nitric acid acts as an oxidising agent, and the reduction product depends on the concentration of the acid and on the metal. With dilute acid: \( \mathrm{3Cu + 8HNO_3 \to 3Cu(NO_3)_2 + 2NO + 4H_2O} \). Colourless NO turns brown in air as it forms \( \mathrm{NO_2} \). \( \mathrm{NO_2} \) is the product with concentrated acid (option A). \( \mathrm{N_2O} \) is formed when the more reactive zinc reacts with dilute acid (option C). Copper lies below hydrogen in the activity series and cannot set free \( \mathrm{H_2} \) from acids (option D).
+
+### C18
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: In a neutral or faintly alkaline solution, potassium permanganate oxidises iodide ions to iodate ions. The manganese-containing product and the oxidation state of manganese in it are
+A: \( \mathrm{MnO_2} \), +4
+B: \( \mathrm{Mn^{2+}} \), +2
+C: \( \mathrm{MnO_4^{2-}} \), +6
+D: \( \mathrm{Mn_2O_3} \), +3
+ANS: A
+SOL: The reaction is \( \mathrm{2MnO_4^- + H_2O + I^- \to 2MnO_2 + 2OH^- + IO_3^-} \). Manganese goes from +7 to +4, so each \( \mathrm{MnO_4^-} \) gains 3 electrons and a brown precipitate of \( \mathrm{MnO_2} \) forms. \( \mathrm{Mn^{2+}} \) is the product in acidic medium (option B), and manganate, \( \mathrm{MnO_4^{2-}} \), forms only in strongly alkaline conditions (option C).
+
+### C19
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: According to the spectrochemical series, which option arranges the ligands \( \mathrm{Cl^-} \), \( \mathrm{H_2O} \), \( \mathrm{NH_3} \) and \( \mathrm{CN^-} \) in increasing order of crystal field splitting?
+A: \( \mathrm{CN^- < NH_3 < H_2O < Cl^-} \)
+B: \( \mathrm{Cl^- < H_2O < NH_3 < CN^-} \)
+C: \( \mathrm{H_2O < Cl^- < NH_3 < CN^-} \)
+D: \( \mathrm{Cl^- < NH_3 < H_2O < CN^-} \)
+ANS: B
+SOL: The spectrochemical series is found from experiment: halide ions are weak-field ligands, water is in the middle, ammonia is stronger than water, and cyanide is a strong-field ligand. So the order is \( \mathrm{Cl^- < H_2O < NH_3 < CN^-} \). Option A is the reverse. Option C assumes a negative ligand must always split the d orbitals more than a neutral one, which the halide ions disprove. Option D swaps water and ammonia.
+
+### C20
+TOPIC: Metallurgy
+LEVEL: easy
+Q: Gold is leached from its ore with dilute sodium cyanide solution in the presence of air, giving \( \mathrm{[Au(CN)_2]^-} \) in solution. The metal is then recovered from this solution by adding
+A: coke
+B: sodium chloride
+C: zinc
+D: dilute sulphuric acid
+ANS: C
+SOL: Zinc is a more reactive metal than gold, so it displaces gold from the complex: \( \mathrm{2[Au(CN)_2]^- + Zn \to [Zn(CN)_4]^{2-} + 2Au} \). Coke is used to reduce oxides at high temperature in a furnace, not to treat a solution of a complex, and neither sodium chloride nor dilute sulphuric acid can reduce gold to the metal.
+
+### C21
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: easy
+Q: The IUPAC name of \( \mathrm{CH_3{-}CH(OH){-}CH_2{-}CO{-}CH_3} \) is
+A: 4-hydroxypentan-2-one
+B: 2-hydroxypentan-4-one
+C: 4-oxopentan-2-ol
+D: 1-methyl-3-oxobutan-1-ol
+ANS: A
+SOL: The ketone group ranks above the alcohol group, so the compound is named as a ketone ("-one") and –OH becomes the prefix "hydroxy". The longest chain has five carbons, and it is numbered from the end that gives the ketone carbon the lower number: C=O at C-2 and OH at C-4, giving 4-hydroxypentan-2-one. Option B numbers from the wrong end, option C treats the alcohol as the main group, and option D does not use the longest chain.
+
+### C22
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: medium
+Q: Propyne, \( \mathrm{CH_3{-}C{\equiv}CH} \), is warmed with dilute sulphuric acid in the presence of mercury(II) sulphate. The final product is
+A: propanal
+B: propan-2-ol
+C: propanoic acid
+D: propanone
+ANS: D
+SOL: Water adds across the triple bond according to Markovnikov's rule: the OH goes to the middle carbon, giving the enol \( \mathrm{CH_3{-}C(OH){=}CH_2} \). An enol is unstable and changes (tautomerises) into the ketone \( \mathrm{CH_3COCH_3} \), propanone. Propanal would need OH on the terminal carbon (anti-Markovnikov addition). Propan-2-ol would need the addition of hydrogen as well, and no step oxidises the product to an acid.
+
+### C23
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: easy
+Q: Chloroform is stored in closed, dark-coloured bottles filled to the brim because, in the presence of light, air oxidises it to a very poisonous gas. This gas is
+A: carbon tetrachloride, \( \mathrm{CCl_4} \)
+B: carbonyl chloride (phosgene), \( \mathrm{COCl_2} \)
+C: dichloromethane, \( \mathrm{CH_2Cl_2} \)
+D: methanal, HCHO
+ANS: B
+SOL: Light helps oxygen to oxidise chloroform: \( \mathrm{2CHCl_3 + O_2 \to 2COCl_2 + 2HCl} \). The product, carbonyl chloride (phosgene), is extremely poisonous. Dark bottles cut off the light and filling to the brim keeps air out. \( \mathrm{CCl_4} \) and \( \mathrm{CH_2Cl_2} \) are formed by further or less chlorination of methane, not by oxidation, and methanal contains no chlorine.
+
+### C24
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: medium
+Q: An optically active sample of 3-bromo-3-methylhexane is warmed with water, so that it reacts by the \( \mathrm{S_N1} \) mechanism. The substitution product, 3-methylhexan-3-ol, is obtained as
+A: only the enantiomer with the same configuration as the starting bromide
+B: only the enantiomer with the inverted configuration
+C: a racemic mixture of the two enantiomers
+D: nothing, because tertiary bromides do not undergo substitution
+ANS: C
+SOL: In an \( \mathrm{S_N1} \) reaction the bromide ion leaves first, giving a planar tertiary carbocation. Water can then attack this flat ion from either face with equal ease, so the two enantiomers of the alcohol form in equal amounts (racemisation), and the product is optically inactive. Complete inversion (option B) is the result of the one-step \( \mathrm{S_N2} \) backside attack. Option D is the trap: tertiary halides do not react by \( \mathrm{S_N2} \), but they react readily by \( \mathrm{S_N1} \) because the tertiary carbocation is relatively stable.
+
+### C25
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: easy
+Q: Butan-1-ol is oxidised with pyridinium chlorochromate (PCC) in dichloromethane. The product is
+A: butanal
+B: butanoic acid
+C: butan-2-one
+D: but-1-ene
+ANS: A
+SOL: PCC is a mild oxidising agent that converts a primary alcohol into an aldehyde and stops there, so butan-1-ol gives butanal, \( \mathrm{CH_3CH_2CH_2CHO} \). Strong oxidising agents such as acidified \( \mathrm{KMnO_4} \) carry the oxidation on to the carboxylic acid (option B). A ketone (option C) comes from a secondary alcohol such as butan-2-ol, and an alkene (option D) comes from dehydration, not oxidation.
+
+### C26
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Phenol is treated with bromine dissolved in carbon disulphide (\( \mathrm{CS_2} \)) at low temperature (about 273 K). The major product is
+A: 2,4,6-tribromophenol
+B: 4-bromophenol
+C: 3-bromophenol
+D: bromobenzene
+ANS: B
+SOL: The –OH group strongly activates the ring and directs the electrophile to the ortho and para positions. In a non-polar solvent such as \( \mathrm{CS_2} \) at low temperature the reaction is controlled, so only one bromine enters, giving a mixture of 4-bromophenol (major) and 2-bromophenol. With bromine water the ring is so strongly activated that all three positions are brominated, giving a white precipitate of 2,4,6-tribromophenol (option A). The meta product (option C) is not formed by an ortho/para director, and the –OH group is not replaced, so bromobenzene (option D) is wrong.
+
+### C27
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Which of the following compounds gives a silver mirror with Tollens' reagent but does NOT give a red precipitate with Fehling's solution?
+A: Ethanal
+B: Propanone
+C: Glucose
+D: Benzaldehyde
+ANS: D
+SOL: Tollens' reagent is reduced by all aldehydes, but Fehling's solution is reduced by aliphatic aldehydes and not by aromatic aldehydes. So benzaldehyde gives the silver mirror but no red \( \mathrm{Cu_2O} \) precipitate, and this pair of tests can tell it apart from an aliphatic aldehyde. Ethanal and glucose both reduce both reagents, while propanone, a ketone, reduces neither.
+
+### C28
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Propanoic acid is treated with chlorine in the presence of a small amount of red phosphorus, and the product is then treated with water. The final organic product is
+A: 3-chloropropanoic acid
+B: propanoyl chloride
+C: 2-chloropropanoic acid
+D: chloroethane
+ANS: C
+SOL: This is the Hell–Volhard–Zelinsky reaction: a carboxylic acid that has an α-hydrogen is halogenated at the α-carbon, the carbon next to –COOH. So \( \mathrm{CH_3CH_2COOH} \) gives \( \mathrm{CH_3CHClCOOH} \), 2-chloropropanoic acid. Option A puts chlorine on the wrong carbon. Propanoyl chloride (option B) is made with \( \mathrm{PCl_5} \) or \( \mathrm{SOCl_2} \), which replace the –OH group, and no step removes \( \mathrm{CO_2} \) to give chloroethane (option D).
+
+### C29
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: α-D-Glucose and β-D-glucose are anomers. They differ only in the configuration at
+A: C-1
+B: C-2
+C: C-4
+D: C-5
+ANS: A
+SOL: In the cyclic (pyranose) form of glucose, C-1 becomes a new chiral centre carrying an –OH group. The two forms that differ only in the position of this –OH group at C-1 are called anomers (α and β). Option D is the trap: C-5 is the carbon whose configuration decides the D or L label, and it is the same in both anomers. Sugars that differ only at C-2, such as glucose and mannose, are called epimers, not anomers.
+
+### C30
+TOPIC: Experimental Chemistry
+LEVEL: medium
+Q: In Kjeldahl's method, the ammonia obtained from 0.50 g of an organic compound exactly neutralised 10.0 mL of 0.50 M \( \mathrm{H_2SO_4} \). The percentage of nitrogen in the compound is (N = 14, H = 1)
+A: 14.0%
+B: 7.0%
+C: 34.0%
+D: 28.0%
+ANS: D
+SOL: Moles of \( \mathrm{H_2SO_4} \) = \( 0.0100 \times 0.50 = 0.0050 \). Since \( \mathrm{2NH_3 + H_2SO_4 \to (NH_4)_2SO_4} \), moles of \( \mathrm{NH_3} \) = \( 2 \times 0.0050 = 0.010 \), which contains 0.010 mol of N = 0.14 g. Percentage of N = \( \frac{0.14}{0.50} \times 100 = 28.0 \)%. Option A treats the acid as reacting 1 : 1 with ammonia, option B divides by 2 instead of multiplying, and option C reports the mass of \( \mathrm{NH_3} \) (0.17 g) instead of the mass of nitrogen.
+
+### CB1
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: Ethanoic acid partly forms dimers in benzene: \( \mathrm{2CH_3COOH \rightleftharpoons (CH_3COOH)_2} \). A solution of 3.0 g of ethanoic acid in 200 g of benzene freezes 0.80 K below the freezing point of pure benzene. What percentage of the ethanoic acid molecules are associated into dimers? (\( K_f \) for benzene = \( 5.12 \text{ K kg mol}^{-1} \); C = 12, H = 1, O = 16)
+A: 37.5%
+B: 62.5%
+C: 75%
+D: 25%
+ANS: C
+SOL: Moles of acid = \( \frac{3.0}{60} = 0.050 \), so the molality with no association would be \( \frac{0.050}{0.200} = 0.25 \text{ mol kg}^{-1} \) and \( \Delta T_f \) would be \( 5.12 \times 0.25 = 1.28 \) K. The van't Hoff factor is \( i = \frac{0.80}{1.28} = 0.625 \). If a fraction \( \alpha \) of the molecules pairs up, the particles are \( (1 - \alpha) + \frac{\alpha}{2} = 1 - \frac{\alpha}{2} \) per original molecule, so \( 1 - \frac{\alpha}{2} = 0.625 \) and \( \alpha = 0.75 \), that is 75%. Option A uses \( \alpha = 1 - i \), forgetting that two molecules make only one dimer. Option B is the value of \( i \) itself, and option D is the fraction that stays as single molecules.
+
+### CB2
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: hard
+Q: Xenon hexafluoride, \( \mathrm{XeF_6} \), is completely hydrolysed by water to give a xenon compound X and HF. Which option correctly gives X, its shape, and the oxidation state of xenon in it?
+A: \( \mathrm{XeO_4} \); tetrahedral; +8
+B: \( \mathrm{XeO_3} \); trigonal pyramidal; +6
+C: \( \mathrm{XeO_3} \); trigonal planar; +6
+D: \( \mathrm{XeOF_4} \); square pyramidal; +6
+ANS: B
+SOL: Complete hydrolysis is \( \mathrm{XeF_6 + 3H_2O \to XeO_3 + 6HF} \); it is not a redox reaction, so xenon stays at +6 (check: \( x + 3(-2) = 0 \)). Xenon has 8 valence electrons; 6 are used in bonding to the three oxygen atoms, leaving one lone pair. Three bonded atoms and one lone pair give a trigonal pyramidal shape. Option C ignores the lone pair. Option D is the product of partial hydrolysis (\( \mathrm{XeF_6 + H_2O \to XeOF_4 + 2HF} \)), not complete hydrolysis, and option A wrongly assumes xenon is oxidised to +8.
+
+### CB3
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: hard
+Q: Nitrobenzene is reduced with tin and hydrochloric acid, and the product is made alkaline to give P. P is treated with ethanoic anhydride to give Q. Q is treated with bromine in ethanoic acid to give R as the major product. R is then heated with aqueous acid and the solution is made alkaline to give S. S is
+A: 4-bromoaniline
+B: 2,4,6-tribromoaniline
+C: 3-bromoaniline
+D: N-(4-bromophenyl)ethanamide (4-bromoacetanilide)
+ANS: A
+SOL: Sn/HCl reduces \( \mathrm{-NO_2} \) to \( \mathrm{-NH_2} \), so P is aniline. Ethanoic anhydride acetylates it to Q, acetanilide, \( \mathrm{C_6H_5NHCOCH_3} \). The acetyl group makes the nitrogen lone pair less available to the ring, so bromination stops at one substitution, mainly at the para position (the bulky group hinders ortho attack): R is 4-bromoacetanilide. Hydrolysis removes the acetyl group to give S = 4-bromoaniline. Option B is what aniline itself gives with bromine water, which is exactly why the \( \mathrm{-NH_2} \) group is protected first. Option C wrongly uses the meta-directing nitro group, which has already been reduced, and option D stops before the hydrolysis step.

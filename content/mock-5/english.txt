@@ -1,0 +1,112 @@
+### E01
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that correctly completes the sentence: My grandfather has lived in the village all his life, so he is used to _____ up before sunrise.
+A: get
+B: got
+C: getting
+D: have got
+ANS: C
+SOL: "Be used to" means "be accustomed to", and here "to" is a preposition, not part of an infinitive. A preposition is followed by a noun or an -ing form, so the correct phrase is "is used to getting up". Trap: option A comes from mixing this up with "used to + base verb" (as in "he used to get up early"), which describes a past habit and has no "is" before it. "Got" and "have got" cannot follow a preposition at all.
+
+### E02
+TOPIC: Grammar
+LEVEL: medium
+Q: The sentence below is divided into four parts, marked (A) to (D). Which part contains a grammatical error? The coach asked (A) / my brother and I (B) / to stay behind (C) / after the practice session. (D)
+A: The coach asked
+B: my brother and I
+C: to stay behind
+D: after the practice session.
+ANS: B
+SOL: The words "my brother and I" are the object of the verb "asked", so the pronoun must be in the object form: "my brother and me". A quick test is to drop "my brother and": nobody would say "The coach asked I to stay behind". Trap: many people use "and I" everywhere because it sounds polite, but "I" is correct only when it is the subject. The other three parts are correct.
+
+### E03
+TOPIC: Grammar
+LEVEL: medium
+Q: Choose the option that best replaces the part in capital letters. If the sentence is correct as it is, choose "No improvement". UNLESS YOU DO NOT RETURN the book by Friday, the library will charge you a fine.
+A: Unless you return
+B: Unless you will return
+C: Until you do not return
+D: No improvement
+ANS: A
+SOL: "Unless" already means "if not", so adding "do not" creates a double negative: the sentence would mean "if you do not not return the book", which is the opposite of what is intended. The correct form is "Unless you return the book by Friday". B is wrong because a clause beginning with "unless" or "if" that refers to the future takes the simple present, not "will". C keeps the double negative and also changes "unless" to "until", which is about time, not condition. So "No improvement" is wrong too.
+
+### E04
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the word closest in meaning to the word in capital letters: After the heavy lunch, the whole class felt LETHARGIC and could barely keep their eyes open.
+A: energetic
+B: anxious
+C: hungry
+D: sluggish
+ANS: D
+SOL: "Lethargic" means drowsy, slow and lacking energy, which fits a class that can barely keep its eyes open after a heavy meal. "Sluggish" is closest. Trap: "energetic" is the opposite in meaning. "Anxious" describes worry, not tiredness, and "hungry" makes no sense straight after a heavy lunch.
+
+### E05
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the word opposite in meaning to the word in capital letters: Despite every argument his friends offered, Karan remained OBSTINATE and refused to change his plan.
+A: stubborn
+B: yielding
+C: clever
+D: silent
+ANS: B
+SOL: "Obstinate" means refusing to change one's mind however strong the reasons to do so, as the sentence shows. Its opposite is "yielding", which means ready to give way to others. Trap: "stubborn" is a synonym of obstinate, not an antonym. "Clever" and "silent" have nothing to do with whether a person gives way.
+
+### E06
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the option that best explains the idiom in capital letters: Stop BEATING ABOUT THE BUSH and tell me plainly whether you broke the vase.
+A: avoiding the main point instead of speaking directly
+B: searching for something very carefully
+C: blaming someone else for one's own mistake
+D: telling a deliberate lie
+ANS: A
+SOL: To "beat about the bush" is to talk around a subject without coming to the point. The sentence supports this: the speaker wants to be told "plainly". Trap: option B takes the words literally, as if someone were beating a bush to find something. C and D describe other kinds of bad behaviour, but the idiom is about delay and indirectness, not blame or lying.
+
+### E07
+TOPIC: Reading Comprehension
+LEVEL: easy
+CONTEXT: Despite its name, an ordinary pencil contains no lead at all. Its dark core is made of graphite, a soft form of carbon. When graphite was first dug up, people mistook it for a kind of lead, and the old name has stuck ever since. Graphite is useful for writing because of the way its atoms are arranged: they form flat sheets that are held to one another only weakly, so when the core is pressed against paper, thin layers slide off and are left behind as a grey line. For a long time, good pencils depended on rare deposits of graphite pure enough to be sawn into sticks, and powdered or broken graphite was of little use. The problem was solved when pencil makers learned to grind graphite into a fine powder, mix it with clay and water, press the paste into thin rods and bake them in a kiln. This method did more than rescue poor-quality graphite. By changing the proportions, makers could now control how a pencil wrote. A core with more clay is harder; it wears down slowly and leaves a fine, pale line, which suits technical drawing. A core with more graphite is softer and gives a dark, broad line that artists prefer for shading. Many manufacturers mark the difference with letters, H for hard and B for black, so that a 4H pencil is much harder than a 4B. Finally, the baked core is laid in a groove between two strips of wood, which are glued together and shaped into the familiar casing.
+Q: According to the passage, why is the core of a pencil commonly called "lead"?
+A: The core contains a small amount of lead mixed with the graphite.
+B: Lead was once added to the core to make its line darker.
+C: Graphite is a form of lead that has been baked in a kiln.
+D: When graphite was first found, people mistook it for a kind of lead.
+ANS: D
+SOL: The third sentence says that "when graphite was first dug up, people mistook it for a kind of lead, and the old name has stuck". This is D. Option A contradicts the very first sentence, which says a pencil "contains no lead at all". Nothing in the passage says lead was ever added (B), and C is wrong because graphite is described as a form of carbon, not of lead.
+
+### E08
+TOPIC: Reading Comprehension
+LEVEL: medium
+CONTEXT: Despite its name, an ordinary pencil contains no lead at all. Its dark core is made of graphite, a soft form of carbon. When graphite was first dug up, people mistook it for a kind of lead, and the old name has stuck ever since. Graphite is useful for writing because of the way its atoms are arranged: they form flat sheets that are held to one another only weakly, so when the core is pressed against paper, thin layers slide off and are left behind as a grey line. For a long time, good pencils depended on rare deposits of graphite pure enough to be sawn into sticks, and powdered or broken graphite was of little use. The problem was solved when pencil makers learned to grind graphite into a fine powder, mix it with clay and water, press the paste into thin rods and bake them in a kiln. This method did more than rescue poor-quality graphite. By changing the proportions, makers could now control how a pencil wrote. A core with more clay is harder; it wears down slowly and leaves a fine, pale line, which suits technical drawing. A core with more graphite is softer and gives a dark, broad line that artists prefer for shading. Many manufacturers mark the difference with letters, H for hard and B for black, so that a 4H pencil is much harder than a 4B. Finally, the baked core is laid in a groove between two strips of wood, which are glued together and shaped into the familiar casing.
+Q: The passage says that the clay method "did more than rescue poor-quality graphite". What further advantage does it go on to describe?
+A: It made pencils much cheaper to produce.
+B: It made the graphite in the core purer than before.
+C: It let makers decide how hard or dark a pencil would be by changing the share of clay and graphite.
+D: It allowed the core to be glued between two strips of wood.
+ANS: C
+SOL: The sentence right after the quoted words explains the extra benefit: "By changing the proportions, makers could now control how a pencil wrote", and the passage then shows that more clay gives a harder, paler pencil and more graphite a softer, darker one. This is C. The passage never mentions cost (A). B is wrong because the method mixes clay into the graphite, so the core is not purer. D is a trap: gluing the core into wood is mentioned, but as a separate final step, not as the advantage of the clay method.
+
+### E09
+TOPIC: Reading Comprehension
+LEVEL: hard
+CONTEXT: Despite its name, an ordinary pencil contains no lead at all. Its dark core is made of graphite, a soft form of carbon. When graphite was first dug up, people mistook it for a kind of lead, and the old name has stuck ever since. Graphite is useful for writing because of the way its atoms are arranged: they form flat sheets that are held to one another only weakly, so when the core is pressed against paper, thin layers slide off and are left behind as a grey line. For a long time, good pencils depended on rare deposits of graphite pure enough to be sawn into sticks, and powdered or broken graphite was of little use. The problem was solved when pencil makers learned to grind graphite into a fine powder, mix it with clay and water, press the paste into thin rods and bake them in a kiln. This method did more than rescue poor-quality graphite. By changing the proportions, makers could now control how a pencil wrote. A core with more clay is harder; it wears down slowly and leaves a fine, pale line, which suits technical drawing. A core with more graphite is softer and gives a dark, broad line that artists prefer for shading. Many manufacturers mark the difference with letters, H for hard and B for black, so that a 4H pencil is much harder than a 4B. Finally, the baked core is laid in a groove between two strips of wood, which are glued together and shaped into the familiar casing.
+Q: Which of the following statements is best supported by the passage?
+A: A pencil that wears down quickly probably has a core with a high share of graphite.
+B: Technical drawings are usually made with B pencils.
+C: The clay method was developed because the deposits of pure graphite had run out.
+D: Pencils made by the clay method write more darkly than sticks of pure graphite.
+ANS: A
+SOL: The passage says a core with more clay is harder and "wears down slowly", while a core with more graphite is softer. So a pencil that wears down quickly is a soft one, and a soft core is one with more graphite: A follows from the passage. B reverses the facts: the fine, pale line that suits technical drawing comes from a harder core, marked H, not B. C overstates the passage, which says pure deposits were rare, not that they had run out. D has no support; if anything, mixing in clay gives a paler line, not a darker one.
+
+### E10
+TOPIC: Composition
+LEVEL: medium
+Q: The four sentences below, labelled P, Q, R and S, form a coherent paragraph when placed in the correct order. Choose that order. P: When food is packed in plenty of salt, however, the salt draws this water out of them, and they dry up and die. Q: Food goes bad mainly because tiny organisms such as bacteria and moulds grow in it. R: This is why salted fish and pickles can be kept for months without a refrigerator. S: Like all living things, these organisms need water to grow.
+A: QPSR
+B: SQPR
+C: QSRP
+D: QSPR
+ANS: D
+SOL: Q must open the paragraph, because it is the only sentence that does not point back to something said earlier. S comes next, since "these organisms" refers to the bacteria and moulds named in Q. P follows S: "this water" can only mean the water that S says the organisms need, and "however" sets the salt against that need. R ends the paragraph, because "This is why" draws a conclusion from P. Trap: in A (QPSR), P comes before any water has been mentioned, so "this water" has nothing to refer to. C puts the conclusion R before the reason P that it depends on. The order is QSPR.

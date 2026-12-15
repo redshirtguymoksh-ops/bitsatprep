@@ -1,0 +1,362 @@
+### P01
+TOPIC: Units & Measurement
+LEVEL: easy
+Q: A student finds g with a simple pendulum using \( g = \frac{4\pi^2 L}{T^2} \). The length is measured as 100.0 cm on a scale of least count 0.1 cm. The time for 25 oscillations is measured as 50 s on a stopwatch of least count 1 s. Taking the error in each reading equal to the least count, the maximum percentage error in g is
+A: 1.1%
+B: 4.0%
+C: 4.1%
+D: 2.1%
+ANS: C
+SOL: Relative errors add, each multiplied by its power. Length: \( \frac{0.1}{100.0} = 0.1\% \). Time: \( \frac{1}{50} = 2\% \), and the period has the same relative error as the total time (dividing by 25 changes nothing). T appears squared, so \( \frac{\Delta g}{g} = 0.1\% + 2 \times 2\% = 4.1\% \). Trap: 2.1% forgets the power 2 on T; 4.0% drops the length error; 1.1% halves the time error as if g depended on \( \sqrt{T} \).
+
+### P02
+TOPIC: Kinematics
+LEVEL: easy
+Q: Rain falls vertically at 8 m/s in still air. A girl cycles due east at 6 m/s along a level road. To keep the rain off, she should hold her umbrella tilted
+A: towards the east, at \( \text{tan}^{-1}\left(\frac{3}{4}\right) \) to the vertical
+B: towards the east, at \( \text{tan}^{-1}\left(\frac{4}{3}\right) \) to the vertical
+C: towards the west, at \( \text{tan}^{-1}\left(\frac{3}{4}\right) \) to the vertical
+D: straight up, because the rain falls vertically
+ANS: A
+SOL: What matters is the rain's velocity relative to her: \( \vec{v}_{\text{rain}} - \vec{v}_{\text{girl}} \), which is 8 m/s down plus 6 m/s towards the west. So the rain comes at her from the front (east side), slanting at \( \text{tan } \theta = \frac{6}{8} = \frac{3}{4} \) to the vertical, and the umbrella must lean forward, towards the east, by that angle. Trap: \( \text{tan}^{-1}\left(\frac{4}{3}\right) \) measures the angle from the horizontal; tilting west forgets that the relative velocity reverses her own velocity; holding it upright ignores her motion.
+
+### P03
+TOPIC: Kinematics
+LEVEL: medium
+Q: A particle moves along the positive x-axis so that its velocity is always \( v = 2\sqrt{x} \), with v in m/s and x in metres. At t = 0 it is at x = 1 m. Its velocity at t = 3 s is
+A: 3.5 m/s
+B: 6 m/s
+C: 14 m/s
+D: 8 m/s
+ANS: D
+SOL: Square it: \( v^2 = 4x \). Since \( a = v\frac{dv}{dx} = \frac{1}{2}\frac{d(v^2)}{dx} = \frac{1}{2} \times 4 = 2 \text{ m/s}^2 \), the acceleration is constant. At t = 0, \( v = 2\sqrt{1} = 2 \text{ m/s} \), so at t = 3 s, \( v = 2 + 2 \times 3 = 8 \text{ m/s} \). (Check: \( x = (t + 1)^2 \) gives \( v = 2(t + 1) \).) Trap: 3.5 m/s puts t = 3 in place of x in \( 2\sqrt{x} \); 6 m/s forgets the starting velocity of 2 m/s; 14 m/s takes \( a = \frac{d(v^2)}{dx} = 4 \), missing the factor \( \frac{1}{2} \).
+
+### P04
+TOPIC: Newton's Laws of Motion
+LEVEL: easy
+Q: A monkey of mass 40 kg climbs a light vertical rope that hangs from a fixed support. The rope breaks if its tension exceeds 600 N. Taking \( g = 10 \text{ m/s}^2 \), the greatest upward acceleration with which the monkey can climb is
+A: \( 15 \text{ m/s}^2 \)
+B: \( 5 \text{ m/s}^2 \)
+C: \( 25 \text{ m/s}^2 \)
+D: \( 0.5 \text{ m/s}^2 \)
+ANS: B
+SOL: The rope pulls the monkey up with force T and gravity pulls it down: \( T - mg = ma \). At the limit \( 600 - 400 = 40a \), so \( a = 5 \text{ m/s}^2 \). Trap: 15 m/s² is \( \frac{T}{m} \) and forgets the weight; 25 m/s² adds the weight instead of subtracting it; 0.5 m/s² divides the net force by the weight (400 N) instead of the mass (40 kg).
+
+### P05
+TOPIC: Newton's Laws of Motion
+LEVEL: hard
+Q: A small block is projected up a rough plane inclined at \( 37^\circ \) to the horizontal with a speed of 10 m/s. The coefficient of friction (static and kinetic) between the block and the plane is 0.5. Take \( g = 10 \text{ m/s}^2 \), \( \text{sin } 37^\circ = 0.6 \) and \( \text{cos } 37^\circ = 0.8 \). What happens after it stops?
+A: It slides back and returns to the starting point at 10 m/s
+B: It slides back and returns to the starting point at about 7.7 m/s
+C: It slides back and returns to the starting point at about 4.5 m/s
+D: It stays at rest at its highest point
+ANS: C
+SOL: Going up, gravity and friction both act down the slope: \( a = g(\text{sin } \theta + \mu\,\text{cos } \theta) = 10(0.6 + 0.4) = 10 \text{ m/s}^2 \), so it travels \( \frac{10^2}{2 \times 10} = 5 \text{ m} \). At the top, \( \text{tan } 37^\circ = 0.75 \) is more than \( \mu = 0.5 \), so it cannot stay. Coming down, friction acts up the slope: \( a = g(\text{sin } \theta - \mu\,\text{cos } \theta) = 2 \text{ m/s}^2 \), and \( v = \sqrt{2 \times 2 \times 5} = \sqrt{20} \approx 4.5 \text{ m/s} \). Trap: 10 m/s ignores the energy lost to friction; 7.7 m/s leaves out friction on the way down; staying at rest would need \( \mu \ge \text{tan } \theta \).
+
+### P06
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A bullet of mass 20 g is fired horizontally into a wooden block of mass 1.98 kg that hangs at rest from a long light string. The bullet stays inside the block, and the block swings up until it is 20 cm higher than its starting level. Taking \( g = 10 \text{ m/s}^2 \), the speed of the bullet just before it hit the block was
+A: 2 m/s
+B: 20 m/s
+C: 198 m/s
+D: 200 m/s
+ANS: D
+SOL: Treat the two stages separately. After the impact, mechanical energy is conserved during the swing: \( V = \sqrt{2gh} = \sqrt{2 \times 10 \times 0.20} = 2 \text{ m/s} \). During the impact only momentum is conserved: \( 0.020\,v = (0.020 + 1.98) \times 2 \), so \( v = 200 \text{ m/s} \). Trap: 2 m/s is the speed of block plus bullet after the impact; 20 m/s equates the bullet's kinetic energy to the final potential energy, but much of the kinetic energy turns into heat in the inelastic impact; 198 m/s uses the block's mass alone after the impact.
+
+### P07
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A circular hole of radius \( \frac{R}{2} \) is cut out of a uniform flat disc of radius R. The edge of the hole passes through the centre of the disc, and the hole touches the rim. The centre of mass of the remaining piece is at a distance from the centre of the disc of
+A: \( \frac{R}{6} \), on the side away from the hole
+B: \( \frac{R}{6} \), on the same side as the hole
+C: \( \frac{R}{8} \), on the side away from the hole
+D: \( \frac{R}{2} \), on the side away from the hole
+ANS: A
+SOL: Mass is proportional to area, so the cut-out piece has \( \frac{1}{4} \) of the disc's mass M, with its centre \( \frac{R}{2} \) from O. Treat the remaining piece as the full disc minus the hole: \( x = \frac{M \times 0 - \frac{M}{4} \times \frac{R}{2}}{M - \frac{M}{4}} = -\frac{R}{6} \). The minus sign means the centre of mass moves away from the hole, towards the heavier side. Trap: the same side as the hole gets the sign wrong; \( \frac{R}{8} \) divides by the whole mass M instead of the remaining \( \frac{3M}{4} \); \( \frac{R}{2} \) takes the hole's mass as \( \frac{M}{2} \), proportional to its radius instead of its area.
+
+### P08
+TOPIC: Work & Energy
+LEVEL: medium
+Q: A car of mass 1200 kg goes up a straight road that rises 1 m for every 20 m travelled along it, at a constant speed of 15 m/s. Air and road resistance together amount to 600 N. Taking \( g = 10 \text{ m/s}^2 \), the power delivered by the engine to the wheels is
+A: 9 kW
+B: 18 kW
+C: 189 kW
+D: zero, because the car is not accelerating
+ANS: B
+SOL: At constant speed the driving force balances the component of weight along the slope plus the resistance: \( F = mg\,\text{sin } \theta + f = 1200 \times 10 \times \frac{1}{20} + 600 = 600 + 600 = 1200 \text{ N} \). Power \( = Fv = 1200 \times 15 = 18\,000 \text{ W} = 18 \text{ kW} \). Trap: 9 kW counts only one of the two opposing forces; 189 kW uses the full weight mg instead of its component along the slope; zero acceleration means zero net force, not zero engine force.
+
+### P09
+TOPIC: Rotational Motion
+LEVEL: easy
+Q: A thin uniform circular ring has mass M and radius R. Its moment of inertia about a tangent to the ring that lies in the plane of the ring is
+A: \( \frac{1}{2}MR^2 \)
+B: \( MR^2 \)
+C: \( 2MR^2 \)
+D: \( \frac{3}{2}MR^2 \)
+ANS: D
+SOL: About the axis through the centre perpendicular to the plane, \( I = MR^2 \). By the perpendicular-axis theorem, each diameter gets half of this: \( \frac{1}{2}MR^2 \). The tangent in the plane is parallel to a diameter at distance R, so by the parallel-axis theorem \( I = \frac{1}{2}MR^2 + MR^2 = \frac{3}{2}MR^2 \). Trap: \( \frac{1}{2}MR^2 \) is about a diameter; \( MR^2 \) is about the central perpendicular axis; \( 2MR^2 \) is about a tangent perpendicular to the plane.
+
+### P10
+TOPIC: Rotational Motion
+LEVEL: hard
+Q: A uniform solid sphere rolls without slipping along a rough horizontal floor at 7 m/s. It then runs onto a perfectly smooth (frictionless) incline and moves up it. Taking \( g = 10 \text{ m/s}^2 \), the greatest height it reaches above the floor is
+A: 2.45 m
+B: 3.43 m
+C: 0.98 m
+D: 4.9 m
+ANS: A
+SOL: On a frictionless incline there is no friction, and neither gravity (acting at the centre) nor the normal force (whose line passes through the centre) has a torque about the centre, so the spin stays the same and its rotational kinetic energy cannot be turned into height. Only the translational part rises: \( \frac{1}{2}mv^2 = mgh \), so \( h = \frac{49}{20} = 2.45 \text{ m} \). Trap: 3.43 m \( \left(\frac{7v^2}{10g}\right) \) is the answer for a rough incline where it keeps rolling; 0.98 m uses only the rotational energy; 4.9 m drops the \( \frac{1}{2} \) in kinetic energy.
+
+### P11
+TOPIC: Gravitation
+LEVEL: easy
+Q: Take the Earth as a uniform sphere of radius 6400 km. At what depth below the surface is the acceleration due to gravity 75% of its value at the surface?
+A: 800 km
+B: 990 km
+C: 1600 km
+D: 4800 km
+ANS: C
+SOL: Inside a uniform Earth, \( g_d = g\left(1 - \frac{d}{R}\right) \). Setting this equal to \( 0.75g \) gives \( \frac{d}{R} = 0.25 \), so \( d = 1600 \text{ km} \). Trap: 800 km and 990 km are the heights above the surface (from \( 1 - \frac{2h}{R} \) and from the exact inverse-square law); 4800 km sets \( \frac{d}{R} \) equal to the 75% that remains instead of the 25% lost.
+
+### P12
+TOPIC: Gravitation
+LEVEL: medium
+Q: A satellite moves in a circular orbit round the Earth with kinetic energy K. The least extra energy that must be given to it so that it escapes completely from the Earth's gravity is
+A: \( 2K \)
+B: \( K \)
+C: \( \frac{K}{2} \)
+D: \( (\sqrt{2} - 1)K \)
+ANS: B
+SOL: In a circular orbit the potential energy is \( U = -2K \), so the total energy is \( E = K - 2K = -K \). To escape, the total energy must be raised to at least zero, so the extra energy needed is K. (Equivalently, the escape speed from the orbit is \( \sqrt{2} \) times the orbital speed, so the kinetic energy must double from K to 2K.) Trap: 2K supplies the whole size of the potential energy, forgetting the K it already has; \( (\sqrt{2} - 1)K \) applies the speed ratio to the energy; \( \frac{K}{2} \) is only enough to lift it to an orbit of twice the radius (total energy from \( -K \) to \( -\frac{K}{2} \)).
+
+### P13
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: easy
+Q: A load of 100 N, applied gradually, stretches a wire by 2 mm, within its elastic limit. The elastic potential energy stored in the stretched wire is
+A: 0.1 J
+B: 0.2 J
+C: 100 J
+D: 200 J
+ANS: A
+SOL: The stretching force grows from 0 to 100 N as the extension grows from 0 to 2 mm, so the work done (the energy stored) is the average force times the extension: \( \frac{1}{2}Fx = \frac{1}{2} \times 100 \times 0.002 = 0.1 \text{ J} \). Trap: 0.2 J forgets the \( \frac{1}{2} \) (as if the full load acted from the start); 100 J and 200 J leave the extension in millimetres.
+
+### P14
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: hard
+Q: Two soap bubbles of radii 3 cm and 4 cm are in a vacuum. They touch and merge into a single bubble, with no change in temperature and no air escaping. The radius of the new bubble is
+A: 7 cm
+B: 4.5 cm
+C: 3.5 cm
+D: 5 cm
+ANS: D
+SOL: In a vacuum the pressure of the air inside a bubble comes only from surface tension: \( P = \frac{4T}{r} \). At constant temperature the total amount of air is conserved, so \( PV \) adds up: \( \frac{4T}{r_1} \times \frac{4}{3}\pi r_1^3 + \frac{4T}{r_2} \times \frac{4}{3}\pi r_2^3 = \frac{4T}{r} \times \frac{4}{3}\pi r^3 \), which gives \( r^2 = r_1^2 + r_2^2 = 9 + 16 \), so r = 5 cm. Trap: 4.5 cm conserves volume, but the air expands because the larger bubble has lower pressure; 7 cm adds the radii; 3.5 cm is their average.
+
+### P15
+TOPIC: Oscillations
+LEVEL: easy
+Q: A particle performs simple harmonic motion of amplitude 10 cm. At what distance from the mean position is its kinetic energy three times its potential energy?
+A: 7.1 cm
+B: 5.0 cm
+C: 8.7 cm
+D: 2.5 cm
+ANS: B
+SOL: The total energy is \( \frac{1}{2}kA^2 \) and the potential energy is \( \frac{1}{2}kx^2 \). If KE = 3 PE, then PE is one quarter of the total: \( x^2 = \frac{A^2}{4} \), so \( x = \frac{A}{2} = 5.0 \text{ cm} \). Trap: 7.1 cm is where KE = PE; 8.7 cm is where PE is three times KE (the ratio reversed); 2.5 cm treats the potential energy as proportional to x instead of \( x^2 \).
+
+### P16
+TOPIC: Waves
+LEVEL: medium
+Q: An air column in a pipe resonates at 450 Hz and at 750 Hz, and at no frequency in between. Ignoring end corrections, which statement is correct?
+A: The pipe is open at both ends, with fundamental frequency 300 Hz
+B: The pipe is open at both ends, with fundamental frequency 150 Hz
+C: The pipe is closed at one end, with fundamental frequency 150 Hz
+D: The pipe is closed at one end, with fundamental frequency 300 Hz
+ANS: C
+SOL: An open pipe resonates at all multiples nf, so neighbouring resonances differ by f; a closed pipe resonates only at odd multiples (f, 3f, 5f, ...), so neighbours differ by 2f. If the pipe were open, f = 300 Hz, but 450 Hz is not a multiple of 300 Hz, so that fails. For a closed pipe, 2f = 300 Hz gives f = 150 Hz, and 450 = 3 × 150 and 750 = 5 × 150 fit. Trap: option A uses the open-pipe rule without checking it; B would also give a resonance at 600 Hz, between the two; D takes the difference itself as the closed-pipe fundamental.
+
+### P17
+TOPIC: Waves
+LEVEL: easy
+Q: The sound level at a point rises by 20 dB. The intensity of the sound at that point has been multiplied by
+A: 4
+B: 10
+C: 20
+D: 100
+ANS: D
+SOL: Sound level is \( \beta = 10\,\text{log}_{10}\frac{I}{I_0} \) dB. An increase of 20 dB means \( 10\,\text{log}_{10}\frac{I_2}{I_1} = 20 \), so \( \frac{I_2}{I_1} = 10^2 = 100 \). Trap: 20 treats decibels as a linear scale; 10 is the factor for the pressure amplitude, since intensity goes as amplitude squared; 4 assumes each 10 dB doubles the intensity (it multiplies it by 10).
+
+### P18
+TOPIC: Heat & Thermodynamics
+LEVEL: easy
+Q: A black body is at \( 727^\circ\text{C} \). Its temperature is raised to \( 1727^\circ\text{C} \). The power it radiates becomes about
+A: 2 times as large
+B: 4 times as large
+C: 16 times as large
+D: 32 times as large
+ANS: C
+SOL: By Stefan's law, \( P \propto T^4 \) with T in kelvin. The temperatures are 1000 K and 2000 K, so the power grows by \( 2^4 = 16 \). Trap: 32 comes from using Celsius temperatures \( \left(\frac{1727}{727}\right)^4 \approx 32 \); 4 uses \( T^2 \); 2 assumes the power is proportional to T.
+
+### P19
+TOPIC: Heat & Thermodynamics
+LEVEL: medium
+Q: A Carnot engine has an efficiency of 40% when its sink is at \( 27^\circ\text{C} \). Keeping the sink temperature the same, by how much must the temperature of the source be raised to make the efficiency 50%?
+A: 100 K
+B: 50 K
+C: 125 K
+D: 600 K
+ANS: A
+SOL: \( \eta = 1 - \frac{T_2}{T_1} \) with temperatures in kelvin; \( T_2 = 300 \text{ K} \). At 40%: \( T_1 = \frac{300}{0.6} = 500 \text{ K} \). At 50%: \( T_1 = \frac{300}{0.5} = 600 \text{ K} \). The source must be raised by 100 K. Trap: 600 K is the new source temperature, not the increase; 50 K is the drop in sink temperature that would do the same job with a fixed source; 125 K assumes the source temperature must rise by the same 25% as the efficiency.
+
+### P20
+TOPIC: Electrostatics
+LEVEL: easy
+Q: Charges +q, +q, -q and -q are placed at the corners of a square, so that the two positive charges are at neighbouring corners. At the centre of the square,
+A: the potential and the electric field are both zero
+B: the potential is zero but the electric field is not zero
+C: the potential is not zero but the electric field is zero
+D: neither the potential nor the electric field is zero
+ANS: B
+SOL: All four charges are the same distance from the centre, so the potentials \( \frac{kq}{r} \) add to \( k\frac{q + q - q - q}{r} = 0 \). The field is a vector: put the positive charges along the top side and the negative charges along the bottom. The positive charges push a test charge downward and the negative charges pull it downward, while the sideways parts cancel in pairs. The field is not zero. Trap: a zero potential does not mean a zero field (potential is a scalar sum; field is a vector sum).
+
+### P21
+TOPIC: Electrostatics
+LEVEL: hard
+Q: An isolated parallel-plate capacitor in air has plates of area A a distance d apart, and carries charges +Q and -Q on its plates. The magnitude of the force with which the plates attract each other is
+A: \( \frac{Q^2}{\epsilon_0 A} \)
+B: \( \frac{Q^2 d}{2\epsilon_0 A} \)
+C: \( \frac{Q^2}{4\pi\epsilon_0 d^2} \)
+D: \( \frac{Q^2}{2\epsilon_0 A} \)
+ANS: D
+SOL: The force on one plate comes only from the field of the other plate, which is \( \frac{\sigma}{2\epsilon_0} = \frac{Q}{2\epsilon_0 A} \) (a plate cannot push on itself). So \( F = Q \times \frac{Q}{2\epsilon_0 A} = \frac{Q^2}{2\epsilon_0 A} \), independent of d. Check: with separation x the stored energy is \( U = \frac{Q^2 x}{2\epsilon_0 A} \), and \( F = \frac{dU}{dx} \) gives the same result. Trap: \( \frac{Q^2}{\epsilon_0 A} \) uses the full field between the plates, \( \frac{\sigma}{\epsilon_0} \); \( \frac{Q^2 d}{2\epsilon_0 A} \) is the stored energy, not a force; Coulomb's law for point charges does not apply to wide plates close together.
+
+### P22
+TOPIC: Current Electricity
+LEVEL: medium
+Q: A uniform wire of resistance \( 12 \text{ } \Omega \) is bent into a circle. The resistance between two points on the circle that are one quarter of the circumference apart is
+A: \( 2.25 \text{ } \Omega \)
+B: \( 3 \text{ } \Omega \)
+C: \( 9 \text{ } \Omega \)
+D: \( 12 \text{ } \Omega \)
+ANS: A
+SOL: The two points split the wire into a quarter arc of \( 3 \text{ } \Omega \) and a three-quarter arc of \( 9 \text{ } \Omega \), and these two arcs are in parallel between the points: \( R = \frac{3 \times 9}{3 + 9} = 2.25 \text{ } \Omega \). Trap: \( 3 \text{ } \Omega \) and \( 9 \text{ } \Omega \) each count only one arc; \( 12 \text{ } \Omega \) adds the arcs as if in series.
+
+### P23
+TOPIC: Current Electricity
+LEVEL: medium
+Q: In a potentiometer experiment, a cell gives a balance length of 75.0 cm when nothing else is connected to it. When an \( 8 \text{ } \Omega \) resistor is connected across the cell's terminals, the balance length becomes 60.0 cm. The internal resistance of the cell is
+A: \( 1.6 \text{ } \Omega \)
+B: \( 6.4 \text{ } \Omega \)
+C: \( 2.0 \text{ } \Omega \)
+D: \( 10 \text{ } \Omega \)
+ANS: C
+SOL: At balance the potentiometer draws no current, so the first length measures the emf E and the second measures the terminal voltage V. With the resistor across it, \( \frac{E}{V} = \frac{R + r}{R} = \frac{75}{60} \), so \( r = R\left(\frac{l_1}{l_2} - 1\right) = 8 \times 0.25 = 2.0 \text{ } \Omega \). Trap: \( 1.6 \text{ } \Omega \) uses \( R\left(1 - \frac{l_2}{l_1}\right) \), dividing by the wrong length; \( 10 \text{ } \Omega \) and \( 6.4 \text{ } \Omega \) are just \( R\frac{l_1}{l_2} \) and \( R\frac{l_2}{l_1} \).
+
+### P24
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: A proton and an alpha particle enter the same uniform magnetic field with the same speed, both moving perpendicular to the field. The ratio of the radii of their circular paths, \( r_{\text{proton}} : r_{\text{alpha}} \), is
+A: 1 : 1
+B: 1 : 2
+C: 2 : 1
+D: 1 : 4
+ANS: B
+SOL: The magnetic force supplies the centripetal force: \( qvB = \frac{mv^2}{r} \), so \( r = \frac{mv}{qB} \propto \frac{m}{q} \) at the same speed. The proton has \( \frac{m}{e} \); the alpha particle has four times the mass and twice the charge, \( \frac{4m}{2e} = \frac{2m}{e} \). So the ratio is 1 : 2. Trap: 1 : 4 forgets the alpha particle's double charge; 2 : 1 inverts the ratio; 1 : 1 is the answer for equal kinetic energies, not equal speeds.
+
+### P25
+TOPIC: Magnetic Effect of Current
+LEVEL: medium
+Q: A rectangular coil of 50 turns, each 4 cm by 5 cm, carries a current of 2 A. It is placed in a uniform magnetic field of 0.2 T with the plane of the coil parallel to the field. The torque on the coil is
+A: zero
+B: \( 8 \times 10^{-4} \text{ N m} \)
+C: \( 0.04 \text{ N m} \)
+D: \( 0.4 \text{ N m} \)
+ANS: C
+SOL: The torque is \( \tau = NIAB\,\text{sin } \theta \), where \( \theta \) is the angle between the field and the normal to the coil. With the plane parallel to the field, the normal is perpendicular to it, so \( \text{sin } \theta = 1 \). Area \( = 0.04 \times 0.05 = 2 \times 10^{-3} \text{ m}^2 \), so \( \tau = 50 \times 2 \times 2 \times 10^{-3} \times 0.2 = 0.04 \text{ N m} \). Trap: zero takes the angle between the plane (instead of the normal) and the field; \( 8 \times 10^{-4} \text{ N m} \) leaves out the 50 turns; 0.4 N m converts 20 cm² to 0.02 m² instead of 0.002 m².
+
+### P26
+TOPIC: Electromagnetic Induction
+LEVEL: medium
+Q: A step-up transformer raises an alternating voltage of 220 V to 4400 V. The current in the primary coil is 10 A, and the transformer is 90% efficient. The current in the secondary coil is
+A: 0.45 A
+B: 0.50 A
+C: 0.56 A
+D: 200 A
+ANS: A
+SOL: Input power \( = 220 \times 10 = 2200 \text{ W} \). Output power \( = 0.9 \times 2200 = 1980 \text{ W} \). So \( I_s = \frac{1980}{4400} = 0.45 \text{ A} \). Trap: 0.50 A is the ideal-transformer answer, ignoring the efficiency; 0.56 A divides by 0.9 instead of multiplying, giving out more power than goes in; 200 A multiplies by the turns ratio, but stepping the voltage up steps the current down.
+
+### P27
+TOPIC: Optics
+LEVEL: easy
+Q: Two thin lenses of power +5 D and -2 D are placed in contact. The combination behaves as a
+A: diverging lens of focal length 30 cm
+B: converging lens of focal length 14.3 cm
+C: diverging lens of focal length 33.3 cm
+D: converging lens of focal length 33.3 cm
+ANS: D
+SOL: Powers of thin lenses in contact add: \( P = 5 - 2 = +3 \text{ D} \). Positive power means converging, and \( f = \frac{1}{3} \text{ m} \approx 33.3 \text{ cm} \). Trap: 14.3 cm adds the magnitudes (7 D); "diverging" gets the sign wrong; 30 cm diverging adds the focal lengths (20 cm and -50 cm) instead of their reciprocals.
+
+### P28
+TOPIC: Optics
+LEVEL: medium
+Q: Light of wavelength 600 nm falls normally on a single slit of width 0.20 mm. The diffraction pattern is seen on a screen 1.0 m away. The width of the central bright band (from the first dark band on one side to the first dark band on the other) is
+A: 3.0 mm
+B: 6.0 mm
+C: 4.5 mm
+D: 12 mm
+ANS: B
+SOL: The first dark band is where \( a\,\text{sin } \theta = \lambda \), at a distance \( \frac{\lambda D}{a} = \frac{600 \times 10^{-9} \times 1.0}{0.20 \times 10^{-3}} = 3.0 \text{ mm} \) from the centre. The central band stretches to the first dark band on each side: width \( \frac{2\lambda D}{a} = 6.0 \text{ mm} \). Trap: 3.0 mm is only the half-width (it also equals the fringe width of a double slit with this spacing); 4.5 mm is the distance to the first secondary maximum; 12 mm uses half the slit width as a.
+
+### P29
+TOPIC: Modern Physics
+LEVEL: medium
+Q: The binding energy per nucleon is 1.1 MeV for the deuteron \( ^{2}_{1}\text{H} \) and 7.0 MeV for \( ^{4}_{2}\text{He} \). The energy released when two deuterons fuse to form one \( ^{4}_{2}\text{He} \) nucleus is
+A: 5.9 MeV
+B: 32.4 MeV
+C: 23.6 MeV
+D: 25.8 MeV
+ANS: C
+SOL: Energy released = binding energy of the products minus that of the reactants. Helium: \( 4 \times 7.0 = 28.0 \text{ MeV} \). Two deuterons: \( 2 \times (2 \times 1.1) = 4.4 \text{ MeV} \). Released: \( 28.0 - 4.4 = 23.6 \text{ MeV} \). Trap: 5.9 MeV subtracts the per-nucleon values without multiplying by the numbers of nucleons; 25.8 MeV takes 1.1 MeV as the whole binding energy of each deuteron; 32.4 MeV adds the binding energies instead of subtracting.
+
+### P30
+TOPIC: Electronic Devices
+LEVEL: easy
+Q: An alternating voltage of frequency 50 Hz is fed to a full-wave rectifier. The fundamental frequency of the ripple in the output voltage is
+A: 100 Hz
+B: 50 Hz
+C: 25 Hz
+D: 200 Hz
+ANS: A
+SOL: A full-wave rectifier passes both halves of each input cycle, turning the negative half into a second positive hump. So there are two output pulses per input cycle, and the ripple frequency is \( 2 \times 50 = 100 \text{ Hz} \). Trap: 50 Hz is the ripple of a half-wave rectifier, which passes only one half of each cycle; 25 Hz halves instead of doubling; 200 Hz counts four pulses per cycle.
+
+### PB1
+TOPIC: Impulse & Momentum
+LEVEL: hard
+Q: A ball is dropped from rest from a height of 5 m onto a hard horizontal floor. The coefficient of restitution between the ball and the floor is 0.5. Ignoring air resistance, the total distance the ball travels before it comes to rest is
+A: 6.67 m
+B: 10 m
+C: 15 m
+D: 8.33 m
+ANS: D
+SOL: Each bounce multiplies the speed by e, so it multiplies the height reached by \( e^2 = 0.25 \). The ball falls 5 m, then goes up and down \( 5e^2 \), then \( 5e^4 \), and so on: total \( = 5 + 2 \times 5\left(e^2 + e^4 + \dots\right) = 5 + 10 \times \frac{0.25}{0.75} = 5 + \frac{10}{3} \approx 8.33 \text{ m} \). In general this is \( h\frac{1 + e^2}{1 - e^2} \). Trap: 6.67 m is \( \frac{h}{1 - e^2} \), counting each rebound height only once instead of up and down; 15 m and 10 m let the height shrink by e instead of \( e^2 \) (with and without the up-and-down factor).
+
+### PB2
+TOPIC: Electromagnetic Induction
+LEVEL: hard
+Q: A \( 4 \text{ } \mu\text{F} \) capacitor is charged to 100 V and then connected across an ideal inductor of 10 mH (no resistance anywhere). At the instant when the voltage across the capacitor has fallen to 50 V, the current in the circuit is
+A: 1.0 A
+B: 1.73 A
+C: 1.41 A
+D: 2.0 A
+ANS: B
+SOL: With no resistance, energy only moves between the capacitor and the inductor: \( \frac{1}{2}CV_0^2 = \frac{1}{2}CV^2 + \frac{1}{2}Li^2 \). So \( i = \sqrt{\frac{C(V_0^2 - V^2)}{L}} = \sqrt{\frac{4 \times 10^{-6} \times (10\,000 - 2500)}{0.01}} = \sqrt{3} \approx 1.73 \text{ A} \). Half the voltage leaves only a quarter of the energy in the capacitor, so three quarters is in the inductor and \( i = \frac{\sqrt{3}}{2}I_{\text{max}} \). Trap: 2.0 A is the maximum current \( V_0\sqrt{\frac{C}{L}} \), reached only when the capacitor is fully discharged; 1.0 A assumes the current is half the maximum when the voltage is half; 1.41 A assumes half the energy has moved.
+
+### PB3
+TOPIC: Modern Physics
+LEVEL: hard
+Q: A hydrogen atom in its ground state absorbs a single photon. As it later returns to the ground state, possibly in steps, it can emit lines of exactly three different wavelengths. Taking the ground-state energy as -13.6 eV and \( hc = 1240 \text{ eV nm} \), the wavelength of the absorbed photon is about
+A: 102.6 nm
+B: 121.6 nm
+C: 97.3 nm
+D: 656 nm
+ANS: A
+SOL: From level n, the number of possible lines is \( \frac{n(n - 1)}{2} \); three lines means n = 3 (lines 3 to 2, 3 to 1 and 2 to 1). The photon must supply \( 13.6\left(1 - \frac{1}{9}\right) = 12.09 \text{ eV} \), so \( \lambda = \frac{1240}{12.09} \approx 102.6 \text{ nm} \). Trap: 121.6 nm excites only to n = 2 (one line); 97.3 nm excites to n = 4 (six lines); 656 nm is the 3 to 2 Balmer line, which cannot be absorbed by an atom in its ground state.

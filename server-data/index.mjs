@@ -3,4 +3,5 @@ import m0 from "./mock-1.mjs";
 import m1 from "./mock-2.mjs";
 import m2 from "./mock-3.mjs";
 import m3 from "./mock-4.mjs";
-export default { "mock-1": m0, "mock-2": m1, "mock-3": m2, "mock-4": m3 };
+import m4 from "./mock-5.mjs";
+export default { "mock-1": m0, "mock-2": m1, "mock-3": m2, "mock-4": m3, "mock-5": m4 };

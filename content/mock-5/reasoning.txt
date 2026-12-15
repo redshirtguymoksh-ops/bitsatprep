@@ -1,0 +1,252 @@
+### L01
+TOPIC: Analogy
+LEVEL: easy
+Q: Carpenter is related to Wood in the same way as Potter is related to
+A: Wheel
+B: Kiln
+C: Clay
+D: Pot
+ANS: C
+SOL: A carpenter shapes wood into furniture, so the relationship is "worker : raw material the worker shapes". A potter shapes clay. The wheel is the potter's tool, the kiln is the oven in which the pots are baked, and the pot is the finished product; none of them is the raw material.
+
+### L02
+TOPIC: Analogy
+LEVEL: medium
+Q: Hepatitis is related to Liver in the same way as Nephritis is related to
+A: Kidney
+B: Nerves
+C: Lungs
+D: Heart
+ANS: A
+SOL: The ending "-itis" means inflammation, and the first part of the word names the organ. Hepatitis is inflammation of the liver ("hepat" means liver), so the relationship is "disease : organ it inflames". "Nephr" means kidney (as in nephron), so nephritis is inflammation of the kidney. Trap: "Nerves" comes from mixing up "nephr" with "neur"; inflammation of a nerve is neuritis. Inflammation of the lungs is pneumonia and of the heart muscle is carditis.
+
+### L03
+TOPIC: Classification
+LEVEL: easy
+Q: Three of the following four are alike in a certain way and one is different. Which is the odd one out?
+A: Circle
+B: Square
+C: Triangle
+D: Cylinder
+ANS: D
+SOL: A circle, a square and a triangle are flat (two-dimensional) figures that can be drawn completely on a sheet of paper. A cylinder is a solid (three-dimensional) shape, so it is the odd one out. Other features do not single out a different option: the circle and the cylinder both have curved boundaries, while the square and the triangle both have straight sides, so those features split the four into two pairs.
+
+### L04
+TOPIC: Classification
+LEVEL: medium
+Q: Three of the following four words are alike in a certain way and one is different. Which is the odd one out?
+A: STOP
+B: SHIP
+C: STEP
+D: SNAP
+ANS: B
+SOL: Read each word backwards. STOP becomes POTS, STEP becomes PETS and SNAP becomes PANS, all meaningful English words. SHIP becomes PIHS, which is not a word, so SHIP is the odd one out. The obvious features do not help: all four words have four letters, begin with S, end with P and contain exactly one vowel, so the reversal is the only feature that separates one word from the rest.
+
+### L05
+TOPIC: Series Completion
+LEVEL: easy
+Q: Find the next number in the series: 4, 9, 25, 49, 121, ?
+A: 144
+B: 169
+C: 196
+D: 289
+ANS: B
+SOL: Each term is a perfect square: \( 2^2, 3^2, 5^2, 7^2, 11^2 \). The numbers being squared are 2, 3, 5, 7, 11, the prime numbers in order. The next prime is 13, so the next term is \( 13^2 = 169 \). Trap: 144 is \( 12^2 \), the next square after 121, but 12 is not prime. 196 is \( 14^2 \) and 289 is \( 17^2 \), which skips the prime 13.
+
+### L06
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next number in the series: 3, 4, 8, 17, 33, 58, ?
+A: 83
+B: 92
+C: 94
+D: 107
+ANS: C
+SOL: Find the differences between neighbouring terms: 1, 4, 9, 16, 25. These are the squares \( 1^2, 2^2, 3^2, 4^2, 5^2 \), so the next difference is \( 6^2 = 36 \) and the next term is \( 58 + 36 = 94 \). Trap: 83 repeats the difference 25. 92 adds 34, which comes from wrongly repeating the last gap of 9 between the differences. 107 adds \( 7^2 = 49 \) and skips \( 6^2 \).
+
+### L07
+TOPIC: Coding–Decoding
+LEVEL: medium
+Q: In a certain code, MANGO is written as KYLEM. How is PEACH written in that code?
+A: NCYAF
+B: RGCEJ
+C: NCZAF
+D: ODZBG
+ANS: A
+SOL: Compare MANGO with KYLEM letter by letter: M goes back 2 places to K, N goes back 2 places to L, G to E and O to M. A also goes back 2 places, but there is nothing before A, so the count wraps round to the end of the alphabet: one step back from A is Z, and two steps back is Y. So every letter moves 2 places backward. For PEACH: P becomes N, E becomes C, A becomes Y, C becomes A and H becomes F, giving NCYAF. Trap: RGCEJ moves every letter forward instead of backward, NCZAF counts only one step when wrapping from A, and ODZBG moves every letter back by only 1.
+
+### L08
+TOPIC: Coding–Decoding
+LEVEL: easy
+Q: In a certain code, CASTLE is written as SACELT. How is FOREST written in that code?
+A: TSEROF
+B: ROFEST
+C: FORTSE
+D: ROFTSE
+ANS: D
+SOL: Split CASTLE into two halves, CAS and TLE. Each half is written backwards: CAS becomes SAC and TLE becomes ELT, giving SACELT. Split FOREST the same way into FOR and EST. Reversing each half gives ROF and TSE, so the code is ROFTSE. Trap: TSEROF reverses the whole word, ROFEST reverses only the first half, and FORTSE reverses only the second half.
+
+### L09
+TOPIC: Blood Relations
+LEVEL: easy
+Q: Introducing a man, Pooja said, "His wife is the only daughter of my father." How is the man related to Pooja?
+A: Brother-in-law
+B: Brother
+C: Husband
+D: Father-in-law
+ANS: C
+SOL: Pooja is herself a daughter of her father. If her father has only one daughter, that daughter must be Pooja. So the man's wife is Pooja, and the man is Pooja's husband. Trap: brother-in-law comes from assuming that "the only daughter of my father" is Pooja's sister, but Pooja would then be a second daughter, which the word "only" rules out.
+
+### L10
+TOPIC: Blood Relations
+LEVEL: medium
+Q: Deepak said to Farah, "Your mother's husband's only sister is my mother." Farah's mother is married to Farah's father. How is Deepak related to Farah?
+A: Brother
+B: Cousin
+C: Nephew
+D: Uncle
+ANS: B
+SOL: Work from Farah outwards. Farah's mother's husband is Farah's father. His only sister is Farah's aunt (her father's sister). This aunt is Deepak's mother, so Deepak is the son of Farah's aunt, that is, Farah's cousin. Trap: "brother" would need Deepak's mother to be Farah's mother, but she is the sister of Farah's father. "Uncle" would make Deepak the brother of Farah's father, and "nephew" would make Deepak's mother Farah's sister.
+
+### L11
+TOPIC: Direction Sense
+LEVEL: easy
+Q: Village X is 5 km to the north of village Y. Village Z is 5 km to the west of village Y. In which direction is village X from village Z?
+A: North-East
+B: South-West
+C: North-West
+D: South-East
+ANS: A
+SOL: Put Y at the centre. X is 5 km above Y (north), and Z is 5 km to the left of Y (west). To go from Z to X you must move 5 km east and 5 km north, so X is to the north-east of Z. Trap: south-west answers the reverse question, the direction of Z from X. North-west mixes up which village the direction is measured from.
+
+### L12
+TOPIC: Direction Sense
+LEVEL: medium
+Q: Ayesha and Bilal start from the same point. Ayesha walks 5 km towards the north and then 4 km towards the east. Bilal walks 4 km towards the south and then 8 km towards the west. How far and in which direction is Bilal from Ayesha now?
+A: 15 km to the north-east
+B: 21 km to the south-west
+C: 15 km to the south-west
+D: 12 km to the west
+ANS: C
+SOL: Take the starting point as the origin. Ayesha ends 4 km east and 5 km north of it. Bilal ends 8 km west and 4 km south of it. So from Ayesha, Bilal is \( 4 + 8 = 12 \) km to the west and \( 5 + 4 = 9 \) km to the south. These are the two shorter sides of a right-angled triangle, so the distance is \( \sqrt{12^2 + 9^2} = \sqrt{225} = 15 \) km, towards the south-west. Trap: north-east is Ayesha's direction from Bilal, 21 km simply adds 12 and 9, and 12 km to the west ignores the north-south gap.
+
+### L13
+TOPIC: Logical Deduction
+LEVEL: easy
+Q: Statements: \( P \geq Q > R \), \( R = S \), \( S \leq T \). Conclusions: I. \( P > T \) II. \( Q > S \). Taking the statements to be true, which of the conclusions definitely follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: B
+SOL: Join the statements into one chain: \( P \geq Q > R = S \leq T \). For conclusion II, go from Q to S: \( Q > R \) and \( R = S \), so \( Q > S \); II follows. For conclusion I, the path from P to T passes through \( S \leq T \), where the sign points the other way. A chain gives a definite result only when all the signs point the same way, so P and T cannot be compared. For example, \( P = 3, Q = 2, R = S = 1, T = 5 \) fits every statement but has \( P < T \). So only II follows. Trap: reading the chain from left to right and carrying the "greater than" all the way to T.
+
+### L14
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Statements: No pencil is an eraser. Some erasers are sharpeners. All sharpeners are rulers. Conclusions: I. Some rulers are not pencils. II. No ruler is a pencil. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: A
+SOL: Take the erasers that are sharpeners; the second statement says there is at least one. Every sharpener is a ruler, so these objects are rulers. They are also erasers, and no eraser is a pencil, so they are not pencils. Hence some rulers are not pencils, and conclusion I follows. For conclusion II, nothing stops the group of rulers from also containing some pencils that are not erasers: a pencil that is a ruler breaks none of the three statements. So "no ruler is a pencil" is not certain, and II does not follow. Trap: carrying "no pencil is an eraser" over to rulers, as if every ruler were an eraser.
+
+### L15
+TOPIC: Arrangement
+LEVEL: medium
+Q: In a queue, Ritika is 7th from the front and Sohan is 10th from the back. Exactly 3 people stand between Ritika and Sohan. What is the smallest possible number of people in the queue?
+A: 20
+B: 17
+C: 16
+D: 12
+ANS: D
+SOL: There are two cases. If Sohan is behind Ritika, he is in position \( 7 + 3 + 1 = 11 \) from the front, and since he is 10th from the back the queue has \( 11 + 10 - 1 = 20 \) people. If Sohan is ahead of Ritika, he is in position \( 7 - 3 - 1 = 3 \) from the front, and the queue has \( 3 + 10 - 1 = 12 \) people. Check: with 12 people, Sohan in position 3 is 10th from the back, and positions 4, 5 and 6 lie between him and Ritika. The smaller total is 12. Trap: 20 is the case most people try first and is the largest, not the smallest, total; 17 simply adds 7 and 10; and 16 is \( 7 + 10 - 1 \), which treats Ritika and Sohan as the same person.
+
+### L16
+TOPIC: Arrangement
+LEVEL: hard
+Q: Six friends, Ishan, Jyoti, Kartik, Lavanya, Manav and Nidhi, sit at equal distances around a circular table. Some of them face the centre and the others face away from it. Ishan faces the centre, and Kartik sits second to the right of Ishan. Jyoti sits directly opposite Kartik and faces the centre. Manav sits immediately to the left of Jyoti. Both immediate neighbours of Nidhi face away from the centre. Lavanya faces away from the centre. Who sits immediately to the right of Lavanya?
+A: Kartik
+B: Nidhi
+C: Jyoti
+D: Ishan
+ANS: D
+SOL: Seen from above, a person facing the centre has the right hand pointing anticlockwise, while a person facing away has it pointing clockwise. Number the seats 0 to 5 clockwise with Ishan in seat 0. Ishan faces the centre, so two seats to his right means two seats anticlockwise: Kartik is in seat 4. Jyoti is opposite Kartik, in seat 1. She faces the centre, so her left is clockwise and Manav is in seat 2. Seats 3 and 5 are left for Lavanya and Nidhi. Seat 5 is next to Ishan, who faces the centre, so Nidhi cannot be there; Nidhi is in seat 3 and Lavanya in seat 5. Lavanya faces away from the centre, so her right is clockwise, which leads from seat 5 to seat 0: Ishan. Trap: Kartik, in seat 4, is the answer if you assume Lavanya faces the centre like the others; he is actually on her left.
+
+### L17
+TOPIC: Calendar & Clock
+LEVEL: easy
+Q: If the day after tomorrow is a Sunday, which day of the week was it three days before yesterday?
+A: Tuesday
+B: Monday
+C: Thursday
+D: Wednesday
+ANS: B
+SOL: The day after tomorrow is two days after today, so today is two days before Sunday, which is Friday. Yesterday was Thursday, and three days before Thursday is Monday. Trap: Tuesday counts three days back from today instead of from yesterday, Thursday stops at yesterday, and Wednesday counts two days back from today.
+
+### L18
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: 2027 is not a leap year. In which year will the calendar of 2027 next be repeated exactly, with every date falling on the same day of the week?
+A: 2033
+B: 2034
+C: 2038
+D: 2032
+ANS: C
+SOL: Two calendars match when the years start on the same day and are both leap or both ordinary. An ordinary year moves the starting day forward by 1, a leap year by 2. Starting from 2027, add up these shifts year by year: 2027 gives 1, 2028 (leap) gives 2, then 2029, 2030 and 2031 give 1 each, 2032 (leap) gives 2, 2033, 2034 and 2035 give 1 each, 2036 (leap) gives 2 and 2037 gives 1. The total is \( 1 + 2 + 1 + 1 + 1 + 2 + 1 + 1 + 1 + 2 + 1 = 14 \), a whole number of weeks, so 2038 starts on the same day as 2027 and is also an ordinary year. Trap: 2033 uses the "add 6" rule, which works only for a year right after a leap year; 2034 assumes the calendar repeats every 7 years; 2032 is a leap year, so its calendar can never match an ordinary year.
+
+### L19
+TOPIC: Cubes & Dice
+LEVEL: medium
+Q: The net of a cube is drawn on paper as a straight row of four squares numbered 1, 2, 3 and 4 from left to right. A square numbered 5 is attached above square 1, and a square numbered 6 is attached below square 3. When the net is folded into a cube, which number is on the face opposite 6?
+A: 1
+B: 5
+C: 2
+D: 4
+ANS: B
+SOL: When a straight row of four squares is folded, it wraps round to form four side faces of the cube, so squares that are one apart in the row become opposite faces: 1 is opposite 3 and 2 is opposite 4. The two extra squares, one above the row and one below it, become the top and the bottom of the cube. It does not matter which square of the row each one is attached to, so 5 and 6 are opposite each other. Trap: 1 looks far away from 6 on paper, but squares that are far apart in a flat net are not necessarily opposite; 1 is opposite 3. 2 and 4 are opposite each other, so neither can be opposite 6.
+
+### L20
+TOPIC: Statement & Conclusion
+LEVEL: easy
+Q: Statement: Several residents of a colony fell ill with stomach infections after drinking tap water supplied by the municipality. Courses of action: I. The municipality should test the water supplied to the colony at once and advise residents to boil their drinking water until it is declared safe. II. The municipality should permanently stop supplying water to the colony. Which of the courses of action logically follows?
+A: Only I follows
+B: Only II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: A
+SOL: A course of action follows if it is practical and tackles the problem in the statement. Testing the water finds the cause, and boiling protects residents in the meantime, so I follows. Cutting off the water supply for good would leave the colony without water and is far too extreme; the sensible step is to fix the supply, not end it. So II does not follow, and only I follows.
+
+### LB1
+TOPIC: Logical Deduction
+LEVEL: hard
+Q: Four friends, Gaurav, Hina, Imran and Juhi, live in four houses painted red, blue, green and yellow, one house each, and each keeps a different pet: a cat, a dog, a parrot or a rabbit. The parrot is kept in the green house. Imran lives in the blue house, and Hina lives neither in the red house nor in the yellow house. The dog is kept in the red house. The cat is not kept in the yellow house. Gaurav does not keep the rabbit. Who keeps the rabbit, and what colour is that person's house?
+A: Gaurav, yellow
+B: Imran, blue
+C: Juhi, yellow
+D: Juhi, red
+ANS: C
+SOL: Imran has the blue house, and Hina cannot have red or yellow, so Hina has the green house and therefore keeps the parrot. Gaurav and Juhi share the red and yellow houses. Now place the cat: it is not in the green house (parrot), not in the red house (dog) and not in the yellow house, so it is in the blue house, with Imran. The dog and the rabbit are left for Gaurav and Juhi. Gaurav does not keep the rabbit, so he keeps the dog and lives in the red house, and Juhi keeps the rabbit in the yellow house. Trap: Gaurav, yellow assumes the rabbit can go to Gaurav, which the last clue forbids; Juhi, red puts the rabbit in the house that holds the dog.
+
+### LB2
+TOPIC: Coding–Decoding
+LEVEL: hard
+Q: In a certain code, SUN is written as VRQ and MOON is written as QKSJ. How is EARTH written in that code?
+A: JFWYM
+B: IWVPL
+C: JWWOM
+D: JVWOM
+ANS: D
+SOL: In SUN to VRQ, S moves 3 places forward to V, U moves 3 places back to R and N moves 3 places forward to Q. In MOON to QKSJ, M moves 4 forward, O 4 back, O 4 forward and N 4 back. So the size of the shift equals the number of letters in the word, and the letters in odd places move forward while those in even places move backward. EARTH has 5 letters: E moves 5 forward to J; A moves 5 back, wrapping past the start of the alphabet (Z, Y, X, W, V) to V; R moves 5 forward to W; T moves 5 back to O; H moves 5 forward to M. The code is JVWOM. Trap: JFWYM moves every letter forward, IWVPL keeps a shift of 4 from MOON, and JWWOM miscounts the wrap from A by one place.
+
+### LB3
+TOPIC: Cubes & Dice
+LEVEL: hard
+Q: A solid cuboid measuring \( 5 \text{ cm} \times 4 \text{ cm} \times 3 \text{ cm} \) rests on its \( 5 \text{ cm} \times 4 \text{ cm} \) face. All its faces except this bottom face are painted. It is then cut into 60 cubes of side 1 cm. How many of the small cubes have exactly one painted face?
+A: 26
+B: 22
+C: 18
+D: 12
+ANS: A
+SOL: A small cube has exactly one painted face when it lies on one painted face but not along an edge it shares with another painted face. The top face (\( 5 \times 4 \)) touches the four painted side faces all round, so only its inner \( 3 \times 2 = 6 \) cubes count. Each \( 5 \times 3 \) side face loses its two end columns and its top row, but keeps its bottom row because the bottom is unpainted: \( 3 \times 2 = 6 \) cubes, so 12 for the pair. Each \( 4 \times 3 \) side face likewise gives \( 2 \times 2 = 4 \), so 8 for the pair. The total is \( 6 + 12 + 8 = 26 \). Trap: 22 is the answer when all six faces are painted, which wrongly removes the bottom rows; 18 is the number of cubes with exactly two painted faces here; and 12 is the number of cubes with no paint at all.
