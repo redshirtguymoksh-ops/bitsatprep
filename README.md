@@ -86,7 +86,7 @@ Search for `bitsatprep.com`, `BitsatPrep` and `Bitsat<em>Prep</em>` in `public/*
 The site is hosted free on **GitHub Pages**.
 
 - Project on GitHub: https://github.com/redshirtguymoksh-ops/bitsatprep
-- Live site: https://redshirtguymoksh-ops.github.io/bitsatprep/
+- Live site: https://bitsatprep.com (the old github.io address redirects here)
 
 How it is set up: the `main` branch holds the whole project. The `gh-pages` branch holds only the contents of `public/`, and that is what GitHub Pages shows.
 
@@ -114,13 +114,18 @@ Ask Claude to download the project:
 git clone https://github.com/redshirtguymoksh-ops/bitsatprep.git
 ```
 
-### Connect the domain
+### The domain (bitsatprep.com)
 
-1. Buy the domain.
-2. In the repository's Settings → Pages, set the custom domain. This adds a `CNAME` file to `gh-pages`. Also add the same `CNAME` file to `public/`, or the next publish removes it.
-3. In the domain's DNS settings, add four **A** records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a **CNAME** for `www` pointing to `redshirtguymoksh-ops.github.io`.
-4. When GitHub shows the domain is working, tick **Enforce HTTPS**.
-5. Add the site to Google Search Console and submit `/sitemap.xml`.
+Bought at GoDaddy. Set up on 15 Dec 2026:
+
+- GoDaddy DNS: **A** record `@` → `185.199.108.153` (GitHub Pages). The `www` record is a **CNAME** to `bitsatprep.com.`
+- GitHub: custom domain `bitsatprep.com`, HTTPS enforced. The file `public/CNAME` keeps that setting; never delete it.
+- Google Search Console: property `https://bitsatprep.com/`, verified by the file `public/google28cfe229e81a3f2c.html` (never delete it). Sitemap submitted.
+
+Still to do in GoDaddy (each change asks for an emailed code):
+
+1. Change the `www` CNAME to `redshirtguymoksh-ops.github.io`. Until then, https://www.bitsatprep.com shows a certificate warning (http://www works and redirects).
+2. Add three more **A** records for `@`: `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (backups, in case one GitHub address is down).
 
 ### Other hosts
 
