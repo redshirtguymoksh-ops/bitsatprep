@@ -167,7 +167,8 @@
   BMT.MOCK_LIST = [
     { id: 'mock-1', title: 'BITSAT Mock Test 1' },
     { id: 'mock-2', title: 'BITSAT Mock Test 2' },
-    { id: 'mock-3', title: 'BITSAT Mock Test 3' }
+    { id: 'mock-3', title: 'BITSAT Mock Test 3' },
+    { id: 'mock-4', title: 'BITSAT Mock Test 4' }
   ];
 
   // Loads data/<id>.js only when a page needs it.
