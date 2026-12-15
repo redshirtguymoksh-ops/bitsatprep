@@ -210,6 +210,8 @@ table.data tfoot td { font-weight: 800; border-top: 2px solid var(--ink); }
 .article li { margin-bottom: .35em; }
 .crumbs { font-size: .85rem; color: var(--muted); margin-bottom: 14px; }
 .crumbs a { color: var(--muted); }
+.byline { font-size: .88rem; color: var(--muted); margin: -2px 0 16px; }
+.byline a { color: var(--muted); }
 .cta-band { background: var(--ink); color: #fff; border-radius: 18px; padding: 30px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; margin: 34px 0; }
 .cta-band h2, .cta-band h3 { color: #fff; margin: 0 0 4px; }
 .cta-band p { margin: 0; color: #c9cfdd; }
