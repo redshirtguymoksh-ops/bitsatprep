@@ -1,0 +1,252 @@
+### L01
+TOPIC: Analogy
+LEVEL: easy
+Q: Sculptor is related to Chisel in the same way as Surgeon is related to
+A: Hospital
+B: Patient
+C: Scalpel
+D: Operation
+ANS: C
+SOL: A sculptor uses a chisel to cut and shape stone, so the relationship is "worker : cutting tool the worker uses". A surgeon cuts with a scalpel. A hospital is where the surgeon works, a patient is the person treated and an operation is the task itself; none of them is a tool.
+
+### L02
+TOPIC: Analogy
+LEVEL: medium
+Q: Cygnet is related to Swan in the same way as Foal is related to
+A: Horse
+B: Cow
+C: Goat
+D: Sheep
+ANS: A
+SOL: A cygnet is a young swan, so the relationship is "young one : adult animal". A foal is a young horse. The young of a cow is a calf, of a goat a kid and of a sheep a lamb, so none of the other options fits foal.
+
+### L03
+TOPIC: Classification
+LEVEL: easy
+Q: Three of the following four are alike in a certain way and one is different. Which is the odd one out?
+A: Lion
+B: Tiger
+C: Leopard
+D: Wolf
+ANS: D
+SOL: The lion, the tiger and the leopard are all big cats, members of the cat family. The wolf belongs to the dog family, so it is the odd one out. All four are wild meat-eating mammals, so that feature does not separate any of them.
+
+### L04
+TOPIC: Classification
+LEVEL: medium
+Q: Three of the following four numbers are alike in a certain way and one is different. Which is the odd one out?
+A: 28
+B: 1330
+C: 344
+D: 730
+ANS: B
+SOL: Compare each number with the nearest perfect cube. \( 28 = 3^3 + 1 \), \( 344 = 7^3 + 1 \) and \( 730 = 9^3 + 1 \), so each is one more than a cube. But \( 1330 = 11^3 - 1 \), one less than a cube (\( 11^3 = 1331 \)), so 1330 is the odd one out. Simpler features do not single out any other number: all four are even, none is a multiple of 3 or 11, none is a perfect square, and the multiples of 5 (730 and 1330) and of 4 (28 and 344) come in twos.
+
+### L05
+TOPIC: Series Completion
+LEVEL: easy
+Q: Find the next number in the series: 6, 11, 21, 36, 56, ?
+A: 76
+B: 81
+C: 86
+D: 91
+ANS: B
+SOL: Look at the differences between neighbouring terms: 11 minus 6 is 5, 21 minus 11 is 10, 36 minus 21 is 15, and 56 minus 36 is 20. The differences are the multiples of 5 in order, so the next difference is 25 and the next term is \( 56 + 25 = 81 \). 76 repeats the difference 20, and 86 and 91 jump too far.
+
+### L06
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next number in the series: 3, 20, 6, 17, 12, 14, 24, 11, ?
+A: 48
+B: 8
+C: 36
+D: 27
+ANS: A
+SOL: Two separate series are woven together. The terms in the 1st, 3rd, 5th and 7th places are 3, 6, 12, 24, each double the one before. The terms in the 2nd, 4th, 6th and 8th places are 20, 17, 14, 11, each 3 less than the one before. The missing term is the 9th, which belongs to the doubling series, so it is \( 24 \times 2 = 48 \). 8 is the next term of the other series (it would be the 10th term), 36 adds 12 instead of doubling, and 27 adds 3 to 24.
+
+### L07
+TOPIC: Coding–Decoding
+LEVEL: easy
+Q: In a certain code, MOTHER is written as 835172 and FATHER is written as 645172. How is FOAM written in that code?
+A: 6438
+B: 3648
+C: 6348
+D: 6384
+ANS: C
+SOL: Each letter stands for one digit, in the same position. The common ending THER is 5172 in both words, which confirms this: T = 5, H = 1, E = 7 and R = 2. From MOTHER, M = 8 and O = 3; from FATHER, F = 6 and A = 4. So FOAM is F, O, A, M = 6, 3, 4, 8, that is, 6348. 6438 swaps the codes of O and A, and 6384 swaps those of A and M.
+
+### L08
+TOPIC: Coding–Decoding
+LEVEL: medium
+Q: In a certain code, BRAIN is written as CQBHO. How is SMILE written in that code?
+A: TNJMF
+B: RNHMD
+C: RLHKD
+D: TLJKF
+ANS: D
+SOL: Compare BRAIN with CQBHO letter by letter: B moves 1 step forward to C, R moves 1 step back to Q, A moves forward to B, I moves back to H and N moves forward to O. So the letters in the 1st, 3rd and 5th places move one step forward and those in the 2nd and 4th places move one step back. For SMILE: S becomes T, M becomes L, I becomes J, L becomes K and E becomes F, giving TLJKF. TNJMF moves every letter forward, RLHKD moves every letter back, and RNHMD starts the alternation the wrong way round.
+
+### L09
+TOPIC: Blood Relations
+LEVEL: easy
+Q: Kavya's mother, Lata, has exactly one brother, Suresh. Suresh is married to Rina. How is Rina related to Kavya?
+A: Aunt
+B: Sister
+C: Cousin
+D: Grandmother
+ANS: A
+SOL: Suresh is the brother of Kavya's mother, so he is Kavya's uncle (her maternal uncle). Rina is Suresh's wife, and the wife of one's uncle is one's aunt. So Rina is Kavya's aunt. A cousin would be a child of Suresh and Rina, not Rina herself.
+
+### L10
+TOPIC: Blood Relations
+LEVEL: medium
+Q: Pointing to a man in a photograph, Nisha said, "The sister of this man's son is my mother-in-law." How is Nisha's husband related to the man in the photograph?
+A: Son
+B: Grandson
+C: Nephew
+D: Son-in-law
+ANS: B
+SOL: The sister of the man's son is the man's daughter. So Nisha's mother-in-law is the man's daughter. A woman's mother-in-law is her husband's mother, so Nisha's husband is the son of the man's daughter. The son of one's daughter is one's grandson, so Nisha's husband is the man's grandson. Option D describes how Nisha's husband's father is related to the man, not her husband.
+
+### L11
+TOPIC: Direction Sense
+LEVEL: medium
+Q: Priya walks 4 km towards the west. She turns right and walks 3 km, turns right again and walks 8 km, and then turns right once more and walks 6 km. How far and in which direction is she now from her starting point?
+A: 5 km to the north-east
+B: 7 km to the south-east
+C: 5 km to the south-east
+D: 5 km to the south-west
+ANS: C
+SOL: Facing west, a right turn makes her face north; the next right turn makes her face east, and the next makes her face south. So she walks 4 km west, 3 km north, 8 km east and 6 km south. Overall she is \( 8 - 4 = 4 \) km east and \( 6 - 3 = 3 \) km south of the start. These are the two shorter sides of a right-angled triangle, and \( 4^2 + 3^2 = 25 = 5^2 \), so she is 5 km away, towards the south-east. 7 km simply adds 4 and 3 instead of using the right-angled triangle.
+
+### L12
+TOPIC: Direction Sense
+LEVEL: medium
+Q: In a certain code, the directions are renamed in a fixed pattern: south-east is called north, and north-east is called west. Following the same pattern, what is west called?
+A: South-East
+B: North-West
+C: South
+D: North-East
+ANS: A
+SOL: Going clockwise round the compass, the eight directions are N, NE, E, SE, S, SW, W, NW, each 45 degrees apart. South-east to north is a turn of 135 degrees anticlockwise (SE, E, NE, N). North-east to west is also 135 degrees anticlockwise (NE, N, NW, W), so every direction is renamed by turning it 135 degrees anticlockwise. Turning west 135 degrees anticlockwise passes SW and S and reaches south-east. A mirror-image renaming does not fit both given pairs, so the turn is the only pattern, and west is called south-east.
+
+### L13
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Statements: Some cups are plates. All plates are bowls. No bowl is a spoon. Conclusions: I. Some cups are not spoons. II. All cups being bowls is a possibility. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: C
+SOL: Take the cups that are plates; the first statement says there is at least one. Every plate is a bowl, so these cups are bowls, and no bowl is a spoon, so these cups are not spoons. Hence some cups are not spoons, and conclusion I follows. For conclusion II, picture every cup lying inside the group of bowls, with the plates also inside the bowls and the spoons completely outside. None of the three statements is broken by this picture, so "all cups are bowls" is possible, and conclusion II also follows. Both follow.
+
+### L14
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Three closed boxes are labelled "Apples", "Oranges" and "Apples and Oranges". One box holds only apples, one holds only oranges and one holds a mixture of both, but every label is on the wrong box. A fruit is taken out of the box labelled "Apples and Oranges", and it is an apple. What does the box labelled "Oranges" contain?
+A: Only apples
+B: Only oranges
+C: Both apples and oranges
+D: Cannot be determined
+ANS: C
+SOL: The box labelled "Apples and Oranges" cannot hold the mixture, because its label is wrong. It gave an apple, so it must hold only apples. The box labelled "Oranges" cannot hold only oranges (wrong label) and cannot hold only apples (that box has already been found), so it holds the mixture of apples and oranges. The last box, labelled "Apples", must then hold only oranges. Everything is fixed by the one fruit, so "cannot be determined" is wrong.
+
+### L15
+TOPIC: Arrangement
+LEVEL: easy
+Q: In a class, Tanya's rank is 12th from the top and 28th from the bottom. No two students share a rank. How many students are in the class?
+A: 38
+B: 39
+C: 40
+D: 41
+ANS: B
+SOL: There are 11 students above Tanya and 27 students below her. Adding Tanya herself, the class has \( 11 + 27 + 1 = 39 \) students. The shortcut is \( 12 + 28 - 1 = 39 \): Tanya is counted in both ranks, so one is subtracted. Choosing 40 forgets to subtract her extra count.
+
+### L16
+TOPIC: Arrangement
+LEVEL: medium
+Q: Seven friends, Farid, Gita, Harish, Ishita, Jatin, Komal and Lalit, sit in a row of seven chairs, all facing north. Gita sits exactly in the middle of the row. Jatin sits third to the right of Farid. Komal sits at one of the two ends. Harish sits immediately to the left of Ishita. Lalit sits next to Farid. Who sits second from the right end?
+A: Jatin
+B: Ishita
+C: Komal
+D: Harish
+ANS: D
+SOL: Number the chairs 1 to 7 from the left; facing north, a person's right is towards the higher numbers. Gita is in chair 4. Jatin is three chairs to the right of Farid, so Farid is in chair 1, 2, 3 or 4. Chair 4 is Gita's, and Farid in chair 1 would put Jatin on Gita's chair, so Farid and Jatin are in chairs 2 and 5 or in chairs 3 and 6. Case 1, Farid 2 and Jatin 5: the only two free neighbouring chairs for Harish and Ishita are 6 and 7, so Komal takes the end chair 1 and Lalit gets chair 3, which is next to Farid; this works. Case 2, Farid 3 and Jatin 6: Harish and Ishita must take chairs 1 and 2, Komal takes the end chair 7, and Lalit gets chair 5, which is not next to Farid; this fails. So the row is Komal, Farid, Lalit, Gita, Jatin, Harish, Ishita, and Harish is second from the right end. Ishita is at the right end itself.
+
+### L17
+TOPIC: Arrangement
+LEVEL: hard
+Q: Eight friends, Pari, Qamar, Rohit, Simran, Tushar, Usha, Varun and Wahida, sit at equal distances around a circular table, all facing the centre. Qamar sits second to the right of Pari. Usha sits directly opposite Qamar. Simran is an immediate neighbour of both Pari and Usha. Wahida sits third to the left of Simran. Varun is not an immediate neighbour of Qamar. Rohit is not an immediate neighbour of Pari. Who sits second to the right of Varun?
+A: Simran
+B: Rohit
+C: Wahida
+D: Pari
+ANS: A
+SOL: Number the seats 0 to 7 going round in the direction of each person's right hand, with Pari in seat 0. Qamar is second to Pari's right, in seat 2, and Usha is opposite Qamar, in seat 6. Pari's neighbours are seats 1 and 7 and Usha's are seats 5 and 7, so Simran, who is next to both, is in seat 7. Wahida is three seats to Simran's left, in seat 4. Rohit, Tushar and Varun share seats 1, 3 and 5. Seats 1 and 3 are next to Qamar, so Varun is in seat 5. Seat 1 is next to Pari, so Rohit is in seat 3 and Tushar in seat 1. Going round to the right the order is Pari, Tushar, Qamar, Rohit, Wahida, Varun, Usha, Simran. Two seats to Varun's right is Simran. Rohit is second to Varun's left, which is the trap.
+
+### L18
+TOPIC: Calendar & Clock
+LEVEL: easy
+Q: Through how many degrees does the hour hand of a clock turn between 3:15 and 7:45 on the same afternoon?
+A: 120 degrees
+B: 135 degrees
+C: 150 degrees
+D: 1620 degrees
+ANS: B
+SOL: The hour hand turns through a full circle of 360 degrees in 12 hours, that is, 30 degrees every hour. From 3:15 to 7:45 is 4 hours 30 minutes, or 4.5 hours, so it turns through \( 4.5 \times 30 = 135 \) degrees. 120 degrees counts only the 4 whole hours from 3 to 7, and 1620 degrees is how far the minute hand turns (4.5 full circles).
+
+### L19
+TOPIC: Cubes & Dice
+LEVEL: medium
+Q: Three standard dice, on each of which opposite faces add up to 7, are stacked in a single column on a table. The top face of the uppermost die shows 4. What is the total of the numbers on all the faces that are hidden because they touch the table or another die?
+A: 21
+B: 14
+C: 18
+D: 17
+ANS: D
+SOL: The hidden faces are the bottom face of the top die, the top and bottom faces of the middle die, and the top and bottom faces of the lowest die (its bottom face rests on the table). The bottom of the top die is opposite the 4, so it shows \( 7 - 4 = 3 \). The top and bottom of the middle die are opposite faces, so they add up to 7, and the same is true for the lowest die. The total is \( 3 + 7 + 7 = 17 \). 21 wrongly counts the visible 4 as hidden, and 14 forgets the bottom face of the top die.
+
+### L20
+TOPIC: Statement & Conclusion
+LEVEL: easy
+Q: Statement: The principal of a school announced, "During the winter months, classes will begin at 9:30 a.m. instead of 8:30 a.m." Assumptions: I. Early winter mornings can make it harder for students to get to school. II. All the students of the school live far away from it. Which of the assumptions is implicit in the statement?
+A: Only assumption I is implicit
+B: Only assumption II is implicit
+C: Both I and II are implicit
+D: Neither I nor II is implicit
+ANS: A
+SOL: The change applies only in winter, so the principal must believe that something about early winter mornings, such as cold, fog or darkness, makes the 8:30 start a problem; I is implicit. Nothing in the notice depends on where the students live, and the word "all" makes II far too strong, so II is not implicit.
+
+### LB1
+TOPIC: Series Completion
+LEVEL: hard
+Q: Find the next number in the series: 2, 3, 10, 15, 26, 35, ?
+A: 48
+B: 49
+C: 50
+D: 51
+ANS: C
+SOL: Compare each term with the square of its position: \( 1^2 + 1 = 2 \), \( 2^2 - 1 = 3 \), \( 3^2 + 1 = 10 \), \( 4^2 - 1 = 15 \), \( 5^2 + 1 = 26 \), \( 6^2 - 1 = 35 \). Odd positions add 1 to the square and even positions subtract 1. The 7th term is \( 7^2 + 1 = 50 \). Check with differences: 1, 7, 5, 11, 9 go up by 6 and down by 2 in turn, so the next difference is 15 and \( 35 + 15 = 50 \). 49 is the plain square, and 48 uses the even-position rule by mistake.
+
+### LB2
+TOPIC: Calendar & Clock
+LEVEL: hard
+Q: On which day of the week did 26 January 1950 fall?
+A: Wednesday
+B: Thursday
+C: Friday
+D: Sunday
+ANS: B
+SOL: Count "odd days", the days left over after removing whole weeks, from the start of the calendar. 1600 years give 0 odd days. The next 300 years (1601 to 1900) give 1 odd day, since each century has 5 odd days and \( 3 \times 5 = 15 = 2 \times 7 + 1 \). The years 1901 to 1949 are 49 years, 12 of them leap years (1904, 1908, ..., 1948), giving \( 49 + 12 = 61 \) odd days, and 61 leaves 5 after removing 8 weeks. The 26 days of January 1950 leave 5 more. The total is \( 1 + 5 + 5 = 11 \), which leaves 4 after one week. Counting 0 as Sunday, 4 is Thursday. Forgetting the leap years or 1900 (which was not a leap year) gives a wrong day.
+
+### LB3
+TOPIC: Cubes & Dice
+LEVEL: hard
+Q: A solid cube of side 4 cm has one pair of opposite faces painted red, another pair of opposite faces painted blue and the remaining pair painted green. It is then cut into 64 small cubes of side 1 cm. How many small cubes have at least one red face but no blue face?
+A: 32
+B: 8
+C: 24
+D: 16
+ANS: D
+SOL: Each red face shows \( 4 \times 4 = 16 \) small cubes, and the two red faces are opposite, so they share no cube: 32 small cubes carry some red. Each red face meets the two blue faces along two of its opposite edges, and the 4 small cubes on each of those edges also carry blue. That is 8 cubes per red face with blue, leaving \( 16 - 8 = 8 \) per red face with red but no blue. For two red faces the answer is \( 2 \times 8 = 16 \). Green does not matter. 32 forgets to remove the cubes with blue, and 24 removes only the 8 corner cubes instead of every cube along the red-blue edges.

@@ -1,0 +1,362 @@
+### C01
+TOPIC: Mole Concept & States of Matter
+LEVEL: medium
+Q: A sample of a hydrocarbon is burnt completely in excess oxygen, giving 8.8 g of \( \mathrm{CO_2} \) and 4.5 g of \( \mathrm{H_2O} \). The empirical formula of the hydrocarbon is (C = 12, H = 1, O = 16)
+A: \( \mathrm{CH_2} \)
+B: \( \mathrm{CH_3} \)
+C: \( \mathrm{C_2H_5} \)
+D: \( \mathrm{C_4H_5} \)
+ANS: C
+SOL: Moles of C = moles of \( \mathrm{CO_2} \) = \( \frac{8.8}{44} = 0.20 \). Moles of \( \mathrm{H_2O} \) = \( \frac{4.5}{18} = 0.25 \), and each water molecule carries 2 H atoms, so moles of H = 0.50. C : H = 0.20 : 0.50 = 2 : 5, giving \( \mathrm{C_2H_5} \) (butane, \( \mathrm{C_4H_{10}} \), has this empirical formula). The trap is \( \mathrm{C_4H_5} \), which comes from forgetting that one \( \mathrm{H_2O} \) contains two H atoms (0.20 : 0.25 = 4 : 5).
+
+### C02
+TOPIC: Mole Concept & States of Matter
+LEVEL: easy
+Q: A closed vessel contains 0.80 g of methane (\( \mathrm{CH_4} \)) and 4.4 g of carbon dioxide (\( \mathrm{CO_2} \)), which do not react with each other. If the total pressure of the mixture is 1.5 atm, the partial pressure of methane is (C = 12, H = 1, O = 16)
+A: 0.23 atm
+B: 0.50 atm
+C: 1.00 atm
+D: 0.75 atm
+ANS: B
+SOL: Moles of \( \mathrm{CH_4} \) = \( \frac{0.80}{16} = 0.050 \); moles of \( \mathrm{CO_2} \) = \( \frac{4.4}{44} = 0.10 \). Mole fraction of \( \mathrm{CH_4} \) = \( \frac{0.050}{0.150} = \frac{1}{3} \). By Dalton's law, \( p_{\mathrm{CH_4}} = \frac{1}{3} \times 1.5 = 0.50 \) atm. The trap 0.23 atm uses the mass fraction \( \left( \frac{0.80}{5.2} \right) \) instead of the mole fraction; 1.00 atm is the partial pressure of \( \mathrm{CO_2} \).
+
+### C03
+TOPIC: Atomic Structure
+LEVEL: easy
+Q: Which of the following sets of quantum numbers \( (n, l, m_l, m_s) \) is NOT allowed for an electron in an atom?
+A: \( \left( 3, 2, -2, +\frac{1}{2} \right) \)
+B: \( \left( 4, 0, 0, -\frac{1}{2} \right) \)
+C: \( \left( 4, 3, -3, +\frac{1}{2} \right) \)
+D: \( \left( 2, 2, 1, -\frac{1}{2} \right) \)
+ANS: D
+SOL: The rules are: \( l \) can be 0 to \( n - 1 \), \( m_l \) can be \( -l \) to \( +l \), and \( m_s = \pm\frac{1}{2} \). In D, \( n = 2 \) allows only \( l = 0 \) or 1, so \( l = 2 \) is impossible (there is no 2d subshell). A is a 3d electron, B a 4s electron and C a 4f electron, all with \( m_l \) inside the allowed range.
+
+### C04
+TOPIC: Atomic Structure
+LEVEL: medium
+Q: According to Bohr's model, what is the ratio of the radius of the third orbit of \( \mathrm{Li^{2+}} \) (Z = 3) to the radius of the second orbit of \( \mathrm{He^+} \) (Z = 2)?
+A: 3 : 2
+B: 2 : 3
+C: 9 : 4
+D: 27 : 8
+ANS: A
+SOL: For a hydrogen-like species, \( r_n = 0.529 \times \frac{n^2}{Z} \) Å, so \( r \propto \frac{n^2}{Z} \). For \( \mathrm{Li^{2+}} \), n = 3: \( \frac{9}{3} = 3 \). For \( \mathrm{He^+} \), n = 2: \( \frac{4}{2} = 2 \). Ratio = 3 : 2. Option C (9 : 4) ignores the nuclear charge, and B inverts the correct ratio.
+
+### C05
+TOPIC: Thermodynamics
+LEVEL: medium
+Q: The equilibrium constant of a reaction at 300 K is 100. The standard Gibbs energy change of the reaction at this temperature is approximately (\( R = 8.314 \text{ J K}^{-1} \text{ mol}^{-1} \); \( \ln x = 2.303 \log x \))
+A: \( -5.0 \text{ kJ mol}^{-1} \)
+B: \( -11.5 \text{ kJ mol}^{-1} \)
+C: \( +11.5 \text{ kJ mol}^{-1} \)
+D: \( -26.5 \text{ kJ mol}^{-1} \)
+ANS: B
+SOL: \( \Delta G^\circ = -2.303RT \log K = -2.303 \times 8.314 \times 300 \times \log 100 = -2.303 \times 8.314 \times 300 \times 2 \approx -11\,490 \) J/mol, i.e. about \( -11.5 \) kJ/mol. The sign is negative because K > 1 (products are favoured), which rules out C. Option A forgets the factor 2.303 (uses \( \log \) in place of \( \ln \)), and D applies 2.303 twice.
+
+### C06
+TOPIC: Equilibrium & Solutions
+LEVEL: easy
+Q: For the equilibrium \( \mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)} \), \( \Delta H = -92 \text{ kJ mol}^{-1} \). Which change will increase the amount of ammonia present at equilibrium?
+A: Raising the temperature at constant pressure
+B: Adding a finely divided iron catalyst
+C: Reducing the volume of the vessel at constant temperature
+D: Adding argon gas at constant volume
+ANS: C
+SOL: Reducing the volume raises the pressure, and by Le Chatelier's principle the equilibrium shifts to the side with fewer gas molecules (4 mol of gas on the left, 2 mol on the right), so more \( \mathrm{NH_3} \) forms. The forward reaction is exothermic, so raising the temperature shifts it backwards (A). A catalyst only helps equilibrium be reached faster without changing its position (B). Argon at constant volume does not change any partial pressure, so the equilibrium does not shift (D).
+
+### C07
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: What is the pH of a \( 1.0 \times 10^{-8} \) M aqueous solution of HCl at 298 K? (\( K_w = 1.0 \times 10^{-14} \); \( \log 1.05 = 0.02 \))
+A: 8.00
+B: 7.00
+C: 6.98
+D: 6.00
+ANS: C
+SOL: The acid is so dilute that the \( \mathrm{H^+} \) from water cannot be ignored. Let water supply x M of \( \mathrm{H^+} \) (and x M of \( \mathrm{OH^-} \)). Then \( (10^{-8} + x)x = 10^{-14} \), so \( x^2 + 10^{-8}x - 10^{-14} = 0 \), giving \( x \approx 0.95 \times 10^{-7} \). Total \( [\mathrm{H^+}] = 10^{-8} + 0.95 \times 10^{-7} = 1.05 \times 10^{-7} \) M, and pH = \( 7 - \log 1.05 = 6.98 \). The trap, pH 8, would make an acid solution basic, which is impossible. pH 7.00 ignores the acid altogether.
+
+### C08
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: Which of the following aqueous solutions has the highest boiling point? (Assume the electrolytes are completely dissociated.)
+A: 0.10 m glucose
+B: 0.08 m KCl
+C: 0.06 m \( \mathrm{CaCl_2} \)
+D: 0.05 m \( \mathrm{Al_2(SO_4)_3} \)
+ANS: D
+SOL: Boiling-point elevation is proportional to \( i \times m \), the molality of all dissolved particles. Glucose: \( 1 \times 0.10 = 0.10 \); KCl: \( 2 \times 0.08 = 0.16 \); \( \mathrm{CaCl_2} \): \( 3 \times 0.06 = 0.18 \); \( \mathrm{Al_2(SO_4)_3} \) gives \( 2\mathrm{Al^{3+}} + 3\mathrm{SO_4^{2-}} \), so \( i = 5 \) and \( 5 \times 0.05 = 0.25 \). The largest particle concentration gives the highest boiling point. Glucose is tempting because its molality is the largest, but it does not dissociate.
+
+### C09
+TOPIC: Electrochemistry
+LEVEL: medium
+Q: At 298 K, the limiting molar conductivities (in \( \text{S cm}^2 \text{ mol}^{-1} \)) of \( \mathrm{NH_4Cl} \), NaOH and NaCl are 150, 248 and 126 respectively. Using Kohlrausch's law, the limiting molar conductivity of \( \mathrm{NH_4OH} \) is
+A: \( 272 \text{ S cm}^2 \text{ mol}^{-1} \)
+B: \( 524 \text{ S cm}^2 \text{ mol}^{-1} \)
+C: \( 224 \text{ S cm}^2 \text{ mol}^{-1} \)
+D: \( 398 \text{ S cm}^2 \text{ mol}^{-1} \)
+ANS: A
+SOL: \( \Lambda^\circ(\mathrm{NH_4OH}) = \lambda^\circ(\mathrm{NH_4^+}) + \lambda^\circ(\mathrm{OH^-}) = \Lambda^\circ(\mathrm{NH_4Cl}) + \Lambda^\circ(\mathrm{NaOH}) - \Lambda^\circ(\mathrm{NaCl}) = 150 + 248 - 126 = 272 \). Subtracting NaCl removes the unwanted \( \mathrm{Na^+} \) and \( \mathrm{Cl^-} \) contributions. Option D adds only the first two and forgets to subtract NaCl; B adds all three.
+
+### C10
+TOPIC: Chemical Kinetics
+LEVEL: easy
+Q: For the reaction \( \mathrm{2N_2O_5(g) \to 4NO_2(g) + O_2(g)} \), at a certain instant \( \mathrm{N_2O_5} \) is disappearing at the rate of \( 0.02 \text{ mol L}^{-1} \text{ s}^{-1} \). At that instant, the rate of formation of \( \mathrm{NO_2} \) is
+A: \( 0.01 \text{ mol L}^{-1} \text{ s}^{-1} \)
+B: \( 0.02 \text{ mol L}^{-1} \text{ s}^{-1} \)
+C: \( 0.04 \text{ mol L}^{-1} \text{ s}^{-1} \)
+D: \( 0.08 \text{ mol L}^{-1} \text{ s}^{-1} \)
+ANS: C
+SOL: Rate = \( -\frac{1}{2}\frac{d[\mathrm{N_2O_5}]}{dt} = \frac{1}{4}\frac{d[\mathrm{NO_2}]}{dt} = \frac{d[\mathrm{O_2}]}{dt} \). So \( \frac{d[\mathrm{NO_2}]}{dt} = \frac{4}{2} \times 0.02 = 0.04 \text{ mol L}^{-1} \text{ s}^{-1} \): for every 2 molecules of \( \mathrm{N_2O_5} \) used, 4 molecules of \( \mathrm{NO_2} \) form. Option A is the rate of formation of \( \mathrm{O_2} \), and D multiplies by 4 instead of by \( \frac{4}{2} \).
+
+### C11
+TOPIC: Surface Chemistry
+LEVEL: easy
+Q: Which of the following is a characteristic of chemisorption but NOT of physisorption?
+A: It is reversible and is favoured by low temperature.
+B: Its enthalpy of adsorption is low, about 20–40 kJ/mol.
+C: It is highly specific and results in a unimolecular layer.
+D: It forms multimolecular layers at high pressure.
+ANS: C
+SOL: In chemisorption the adsorbate forms chemical bonds with the surface, so it happens only between particular pairs of substances (highly specific) and stops once one layer of molecules is bonded to the surface. Options A, B and D all describe physisorption, which is held by weak van der Waals forces: it is reversible, has a low enthalpy of adsorption and can build up multimolecular layers.
+
+### C12
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: Which of the following molecules has zero dipole moment?
+A: \( \mathrm{NH_3} \)
+B: \( \mathrm{BF_3} \)
+C: \( \mathrm{H_2O} \)
+D: \( \mathrm{CHCl_3} \)
+ANS: B
+SOL: \( \mathrm{BF_3} \) is trigonal planar with three identical B–F bonds at 120°, so the three bond dipoles cancel and the net dipole moment is zero, even though each B–F bond is polar. \( \mathrm{NH_3} \) (pyramidal) and \( \mathrm{H_2O} \) (bent) have lone pairs that make the shapes unsymmetrical, and in \( \mathrm{CHCl_3} \) the C–H bond differs from the three C–Cl bonds, so their dipoles do not cancel.
+
+### C13
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: medium
+Q: According to Fajans' rules, which of the following chlorides has the greatest covalent character?
+A: KCl
+B: NaCl
+C: \( \mathrm{MgCl_2} \)
+D: \( \mathrm{AlCl_3} \)
+ANS: D
+SOL: Covalent character increases as the cation becomes smaller and more highly charged, because such a cation distorts (polarises) the electron cloud of the anion more strongly. \( \mathrm{Al^{3+}} \) has the highest charge and the smallest size among \( \mathrm{K^+} \), \( \mathrm{Na^+} \), \( \mathrm{Mg^{2+}} \) and \( \mathrm{Al^{3+}} \), so \( \mathrm{AlCl_3} \) is the most covalent. KCl, with the largest singly charged cation, is the most ionic.
+
+### C14
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: easy
+Q: When gypsum, \( \mathrm{CaSO_4 \cdot 2H_2O} \), is heated to about 393 K, the main product is
+A: \( \mathrm{CaSO_4 \cdot \frac{1}{2}H_2O} \)
+B: anhydrous \( \mathrm{CaSO_4} \)
+C: CaO
+D: \( \mathrm{CaS} \)
+ANS: A
+SOL: At about 393 K gypsum loses three-quarters of its water: \( \mathrm{2(CaSO_4 \cdot 2H_2O) \to 2(CaSO_4 \cdot \frac{1}{2}H_2O) + 3H_2O} \). The hemihydrate is plaster of Paris, which sets hard when mixed with water. Heating above about 393 K gives anhydrous \( \mathrm{CaSO_4} \) ("dead burnt plaster"), which does not set; CaO and CaS are not formed under these conditions.
+
+### C15
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Which of the following dioxides of group 14 elements is the strongest oxidising agent?
+A: \( \mathrm{CO_2} \)
+B: \( \mathrm{SiO_2} \)
+C: \( \mathrm{SnO_2} \)
+D: \( \mathrm{PbO_2} \)
+ANS: D
+SOL: Going down group 14, the +2 oxidation state becomes more stable than +4 because of the inert pair effect (the \( ns^2 \) electrons are reluctant to take part in bonding). For lead, +2 is clearly the more stable state, so Pb(+4) in \( \mathrm{PbO_2} \) readily gains electrons to become Pb(+2): \( \mathrm{PbO_2} \) is a strong oxidising agent. For C, Si and Sn the +4 state is the stable one, so their dioxides are not good oxidising agents.
+
+### C16
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Both moist chlorine and moist sulphur dioxide bleach coloured substances. Which statement about their bleaching action is correct?
+A: Both bleach by oxidation, and both bleaching effects are permanent.
+B: Chlorine bleaches by oxidation and the effect is permanent; sulphur dioxide bleaches by reduction and the effect is temporary.
+C: Chlorine bleaches by reduction and the effect is temporary; sulphur dioxide bleaches by oxidation and the effect is permanent.
+D: Both bleach by reduction, and both bleaching effects are temporary.
+ANS: B
+SOL: Moist chlorine forms HOCl, which releases nascent oxygen: \( \mathrm{Cl_2 + H_2O \to HCl + HOCl} \), \( \mathrm{HOCl \to HCl + [O]} \). The colouring matter is oxidised to a colourless product, so the effect is permanent. Moist \( \mathrm{SO_2} \) releases nascent hydrogen, \( \mathrm{SO_2 + 2H_2O \to H_2SO_4 + 2[H]} \), and reduces the colouring matter; on standing in air the reduced product is slowly oxidised back, so the colour returns and the bleaching is temporary.
+
+### C17
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: Which of the following ions is colourless in aqueous solution? (Atomic numbers: Sc = 21, Ti = 22, Co = 27, Cu = 29)
+A: \( \mathrm{Ti^{3+}} \)
+B: \( \mathrm{Sc^{3+}} \)
+C: \( \mathrm{Cu^{2+}} \)
+D: \( \mathrm{Co^{2+}} \)
+ANS: B
+SOL: The colour of transition metal ions comes from d–d transitions, which need a partly filled d subshell. \( \mathrm{Sc^{3+}} \) is \( 3d^0 \), so no d–d transition is possible and it is colourless. \( \mathrm{Ti^{3+}} \) (\( 3d^1 \), violet), \( \mathrm{Co^{2+}} \) (\( 3d^7 \), pink) and \( \mathrm{Cu^{2+}} \) (\( 3d^9 \), blue) all have partly filled d subshells and are coloured.
+
+### C18
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: The correct IUPAC name of \( \mathrm{[Co(NH_3)_5Cl]Cl_2} \) is
+A: pentaamminechloridocobalt(III) chloride
+B: pentaamminechloridocobalt(II) chloride
+C: chloridopentaamminecobalt(III) chloride
+D: pentaamminechloridocobaltate(III) chloride
+ANS: A
+SOL: The complex ion is \( \mathrm{[Co(NH_3)_5Cl]^{2+}} \) because two \( \mathrm{Cl^-} \) ions balance it outside the bracket. With five neutral \( \mathrm{NH_3} \) and one \( \mathrm{Cl^-} \): \( x - 1 = +2 \), so Co is +3, not +2 (B). Ligands are named in alphabetical order ignoring prefixes, so "ammine" (a) comes before "chlorido" (c), which rules out C. The ending "-ate" is used only when the complex ion is an anion, so D is wrong.
+
+### C19
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: The complexes \( \mathrm{[Co(NH_3)_5(SO_4)]Br} \) and \( \mathrm{[Co(NH_3)_5Br]SO_4} \) are an example of
+A: linkage isomerism
+B: coordination isomerism
+C: geometrical isomerism
+D: ionisation isomerism
+ANS: D
+SOL: The two compounds have the same formula but exchange an ion between the coordination sphere and the outside: one gives \( \mathrm{Br^-} \) ions in solution and the other gives \( \mathrm{SO_4^{2-}} \) ions. This is ionisation isomerism. Linkage isomerism needs one ligand bonding through different atoms (such as \( \mathrm{NO_2^-} \) / \( \mathrm{ONO^-} \)), coordination isomerism needs both cation and anion to be complex ions, and geometrical isomerism needs different spatial arrangements of the same ligands.
+
+### C20
+TOPIC: Metallurgy
+LEVEL: medium
+Q: In the Hall–Héroult process for extracting aluminium, purified alumina is mixed with cryolite, \( \mathrm{Na_3AlF_6} \), before electrolysis. The purpose of the cryolite is to
+A: lower the melting point of the mixture and increase its electrical conductivity
+B: act as the reducing agent that converts \( \mathrm{Al_2O_3} \) to Al
+C: remove silica present as an impurity in the alumina
+D: stop the carbon anode from being oxidised
+ANS: A
+SOL: Pure alumina melts above 2000°C and is a poor conductor. Mixing it with cryolite (and some \( \mathrm{CaF_2} \)) lowers the melting point of the mixture and makes the melt a better conductor, so electrolysis needs less energy. Aluminium is produced by electrolytic reduction at the cathode, not by cryolite (B). Silica is removed earlier, when bauxite is purified by leaching with NaOH (C), and the carbon anode is in fact burnt away by the oxygen formed, so it has to be replaced from time to time (D).
+
+### C21
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: medium
+Q: Ethoxyethane, \( \mathrm{CH_3CH_2{-}O{-}CH_2CH_3} \), and 1-methoxypropane, \( \mathrm{CH_3{-}O{-}CH_2CH_2CH_3} \), are both \( \mathrm{C_4H_{10}O} \). They are related as
+A: chain isomers
+B: functional group isomers
+C: metamers
+D: geometrical isomers
+ANS: C
+SOL: Both compounds are ethers, so the functional group is the same (not B). They differ only in the alkyl groups attached on either side of the oxygen atom (ethyl + ethyl versus methyl + propyl); this kind of structural isomerism is called metamerism. Chain isomers differ in the branching of the carbon skeleton within the same arrangement around the functional group, and geometrical isomerism needs restricted rotation, such as a C=C bond, which neither ether has.
+
+### C22
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: medium
+Q: A mixture of bromomethane and bromoethane is treated with sodium metal in dry ether (Wurtz reaction). The alkanes formed are
+A: propane only
+B: ethane, propane and butane
+C: ethane and butane only
+D: propane and butane only
+ANS: B
+SOL: In the Wurtz reaction two alkyl groups join. With two different alkyl halides, any two of the alkyl groups can couple: methyl + methyl gives ethane, methyl + ethyl gives propane and ethyl + ethyl gives butane. So all three alkanes form, which is why the Wurtz reaction is not a good way to make an alkane with an odd number of carbon atoms. Option A assumes only the "cross" product forms.
+
+### C23
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: easy
+Q: 2-Bromobutane is heated with alcoholic KOH. The major organic product is
+A: but-1-ene
+B: but-2-ene
+C: butan-2-ol
+D: butane
+ANS: B
+SOL: Alcoholic KOH causes dehydrohalogenation (β-elimination). A β-hydrogen can be removed from C-1 or from C-3. By Saytzeff's (Zaitsev's) rule, the more substituted alkene is the major product, so but-2-ene is favoured over but-1-ene. Butan-2-ol would be the substitution product with aqueous KOH, and butane would need reduction, not elimination.
+
+### C24
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: easy
+Q: Which of the following alcohols produces turbidity immediately at room temperature with Lucas reagent (concentrated HCl and anhydrous \( \mathrm{ZnCl_2} \))?
+A: Butan-1-ol
+B: Butan-2-ol
+C: 2-Methylpropan-1-ol
+D: 2-Methylpropan-2-ol
+ANS: D
+SOL: Lucas reagent converts the alcohol into an alkyl chloride, which is insoluble and makes the solution cloudy. The reaction goes through a carbocation, so tertiary alcohols react fastest. 2-Methylpropan-2-ol is the only tertiary alcohol here and gives turbidity at once. Butan-2-ol (secondary) takes a few minutes, while the primary alcohols, butan-1-ol and 2-methylpropan-1-ol, do not give turbidity at room temperature.
+
+### C25
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Methoxybenzene (anisole), \( \mathrm{C_6H_5{-}O{-}CH_3} \), is heated with concentrated HI. The products are
+A: phenol and iodomethane
+B: iodobenzene and methanol
+C: iodobenzene and iodomethane
+D: phenol and methanol
+ANS: A
+SOL: The ether oxygen is first protonated, and then \( \mathrm{I^-} \) attacks a carbon attached to oxygen. The \( \mathrm{O{-}CH_3} \) bond breaks because the \( \mathrm{C_6H_5{-}O} \) bond has partial double-bond character (the oxygen lone pair is in resonance with the ring) and \( \mathrm{I^-} \) cannot attack an \( \mathrm{sp^2} \) ring carbon. So the products are \( \mathrm{C_6H_5OH} \) and \( \mathrm{CH_3I} \). Phenol does not react further with HI to give iodobenzene, which rules out B and C.
+
+### C26
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: hard
+Q: Ethanoyl chloride, \( \mathrm{CH_3COCl} \), is hydrogenated over palladium on barium sulphate to give X. X is treated with dilute NaOH to give Y, and Y is heated to give Z. Z is
+A: butanal
+B: 3-hydroxybutanal
+C: but-2-enoic acid
+D: but-2-enal
+ANS: D
+SOL: Step 1 is the Rosenmund reduction: \( \mathrm{CH_3COCl + H_2 \to CH_3CHO + HCl} \), so X is ethanal. Step 2: ethanal has α-hydrogens, so dilute NaOH causes aldol addition, giving Y = \( \mathrm{CH_3CH(OH)CH_2CHO} \) (3-hydroxybutanal). Step 3: on heating, the aldol loses water to give the conjugated aldehyde Z = \( \mathrm{CH_3CH{=}CHCHO} \), but-2-enal. Option B stops one step too early; no step oxidises the aldehyde to an acid (C) or reduces the C=C bond (A).
+
+### C27
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Gabriel phthalimide synthesis CANNOT be used to prepare which of the following amines?
+A: Ethanamine
+B: Phenylmethanamine (benzylamine)
+C: Aniline
+D: Propan-1-amine
+ANS: C
+SOL: In the Gabriel synthesis, the phthalimide anion displaces a halide from an alkyl halide by nucleophilic substitution, and the product is then hydrolysed to a primary amine. Aniline would need bromobenzene as the halide, but aryl halides do not undergo this nucleophilic substitution, so aniline cannot be made this way. Benzylamine is tempting because it contains a benzene ring, but it is made from benzyl chloride, \( \mathrm{C_6H_5CH_2Cl} \), whose halogen is on an \( \mathrm{sp^3} \) carbon and reacts easily.
+
+### C28
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: On prolonged heating with HI, glucose forms
+A: n-hexane
+B: gluconic acid
+C: sorbitol
+D: saccharic acid
+ANS: A
+SOL: Prolonged heating with HI reduces all the oxygen-containing groups of glucose and gives n-hexane. This shows that the six carbon atoms of glucose are joined in a straight chain. Gluconic acid is formed by mild oxidation with bromine water, saccharic acid by oxidation with nitric acid, and sorbitol by reduction of the aldehyde group only.
+
+### C29
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: The monomer of neoprene, a synthetic rubber, is
+A: isoprene (2-methylbuta-1,3-diene)
+B: vinyl chloride (chloroethene)
+C: buta-1,3-diene and styrene
+D: chloroprene (2-chlorobuta-1,3-diene)
+ANS: D
+SOL: Neoprene is formed by the free-radical polymerisation of chloroprene, 2-chlorobuta-1,3-diene. Isoprene is the monomer of natural rubber, vinyl chloride gives PVC, and buta-1,3-diene with styrene gives Buna-S.
+
+### C30
+TOPIC: Experimental Chemistry
+LEVEL: medium
+Q: In the Carius method, 0.25 g of an organic compound gave 0.47 g of silver bromide (AgBr). The percentage of bromine in the compound is (Ag = 108, Br = 80)
+A: 42.6%
+B: 80.0%
+C: 60.0%
+D: 53.2%
+ANS: B
+SOL: Molar mass of AgBr = 108 + 80 = 188 g/mol, and 188 g of AgBr contains 80 g of Br. Mass of Br = \( \frac{80}{188} \times 0.47 = 0.20 \) g. Percentage of Br = \( \frac{0.20}{0.25} \times 100 = 80.0 \)%. The trap 42.6% is just \( \frac{80}{188} \times 100 \), the bromine content of AgBr itself, not of the organic compound.
+
+### CB1
+TOPIC: Mole Concept & States of Matter
+LEVEL: hard
+Q: 20 mL of a mixture of methane (\( \mathrm{CH_4} \)) and ethene (\( \mathrm{C_2H_4} \)) needs exactly 45 mL of oxygen for complete combustion. What volume of \( \mathrm{CO_2} \) is formed? (All volumes are measured at the same temperature and pressure.)
+A: 20 mL
+B: 25 mL
+C: 30 mL
+D: 35 mL
+ANS: B
+SOL: \( \mathrm{CH_4 + 2O_2 \to CO_2 + 2H_2O} \) and \( \mathrm{C_2H_4 + 3O_2 \to 2CO_2 + 2H_2O} \). By Avogadro's law, gas volumes are in the mole ratio. Let the volumes be x mL of \( \mathrm{CH_4} \) and y mL of \( \mathrm{C_2H_4} \): \( x + y = 20 \) and \( 2x + 3y = 45 \), giving y = 5 and x = 15. Volume of \( \mathrm{CO_2} \) = \( x + 2y = 15 + 10 = 25 \) mL. The trap 20 mL assumes each hydrocarbon gives one \( \mathrm{CO_2} \); ethene has two carbon atoms and gives two.
+
+### CB2
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: hard
+Q: Using valence bond theory, which option correctly describes the complex ions \( \mathrm{[NiCl_4]^{2-}} \) and \( \mathrm{[Ni(CN)_4]^{2-}} \)? (Ni: Z = 28)
+A: \( \mathrm{[NiCl_4]^{2-}} \): \( \mathrm{sp^3} \), tetrahedral, 2 unpaired electrons; \( \mathrm{[Ni(CN)_4]^{2-}} \): \( \mathrm{dsp^2} \), square planar, 0 unpaired electrons
+B: Both \( \mathrm{sp^3} \), tetrahedral, with 2 unpaired electrons each
+C: \( \mathrm{[NiCl_4]^{2-}} \): \( \mathrm{dsp^2} \), square planar, 0 unpaired electrons; \( \mathrm{[Ni(CN)_4]^{2-}} \): \( \mathrm{sp^3} \), tetrahedral, 2 unpaired electrons
+D: Both \( \mathrm{dsp^2} \), square planar, with 0 unpaired electrons each
+ANS: A
+SOL: In both ions nickel is +2, so it is \( 3d^8 \). \( \mathrm{Cl^-} \) is a weak-field ligand and cannot pair the d electrons: the two unpaired 3d electrons remain, the 4s and three 4p orbitals are used, giving \( \mathrm{sp^3} \) (tetrahedral, paramagnetic). \( \mathrm{CN^-} \) is a strong-field ligand: it forces the two unpaired electrons to pair up, freeing one 3d orbital, so \( \mathrm{dsp^2} \) hybridisation gives a square planar, diamagnetic ion. Same metal and same oxidation state, but the ligand strength decides the geometry, so B and D are wrong; C swaps the two.
+
+### CB3
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: hard
+Q: Benzene is treated with propanoyl chloride (\( \mathrm{CH_3CH_2COCl} \)) and anhydrous \( \mathrm{AlCl_3} \) to give A. A is heated with zinc amalgam and concentrated HCl to give B. B is heated with alkaline \( \mathrm{KMnO_4} \) and the mixture is then acidified to give C. C is
+A: 3-phenylpropanoic acid
+B: 1-phenylpropan-1-one
+C: benzoic acid
+D: phenylethanoic acid
+ANS: C
+SOL: Friedel–Crafts acylation gives A = \( \mathrm{C_6H_5COCH_2CH_3} \) (1-phenylpropan-1-one). Clemmensen reduction converts the C=O group into \( \mathrm{CH_2} \), so B = \( \mathrm{C_6H_5CH_2CH_2CH_3} \) (propylbenzene). Hot alkaline \( \mathrm{KMnO_4} \) oxidises a side chain that has a benzylic hydrogen all the way down to –COOH, however long the chain is, so after acidification C = \( \mathrm{C_6H_5COOH} \), benzoic acid. Options A and D wrongly keep part of the side chain; B is the intermediate A.

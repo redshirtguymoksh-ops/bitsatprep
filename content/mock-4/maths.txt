@@ -1,0 +1,472 @@
+### M01
+TOPIC: Sets, Relations & Functions
+LEVEL: easy
+Q: Sets \( A \) and \( B \) have 5 and 4 elements respectively, and \( A \cap B \) has 3 elements. The number of elements in \( (A \times B) \cap (B \times A) \) is
+A: \( 20 \)
+B: \( 6 \)
+C: \( 9 \)
+D: \( 3 \)
+ANS: C
+SOL: An ordered pair \( (x, y) \) lies in both \( A \times B \) and \( B \times A \) exactly when \( x \in A \cap B \) and \( y \in B \cap A \). So \( (A \times B) \cap (B \times A) = (A \cap B) \times (A \cap B) \), which has \( 3 \times 3 = 9 \) elements. Trap: 20 is the size of \( A \times B \) alone, and 3 counts only the common elements, not the pairs made from them.
+
+### M02
+TOPIC: Sets, Relations & Functions
+LEVEL: hard
+Q: The number of equivalence relations on the set \( \{1, 2, 3, 4\} \) that contain the ordered pair \( (1, 2) \) is
+A: \( 5 \)
+B: \( 15 \)
+C: \( 4 \)
+D: \( 8 \)
+ANS: A
+SOL: Every equivalence relation on a set matches one way of splitting the set into classes, and the relation contains \( (1, 2) \) exactly when 1 and 2 are in the same class. So glue 1 and 2 into one block and split the three objects \( \{1, 2\}, 3, 4 \) into classes: \( \{12\}\{3\}\{4\} \), \( \{123\}\{4\} \), \( \{124\}\{3\} \), \( \{12\}\{34\} \), \( \{1234\} \). That is 5 relations. Trap: 15 is the number of all equivalence relations on a 4-element set, ignoring the condition; 4 forgets the relation that puts everything in one class.
+
+### M03
+TOPIC: Complex Numbers
+LEVEL: easy
+Q: The square roots of \( -5 + 12i \) are
+A: \( \pm(3 + 2i) \)
+B: \( \pm(3 - 2i) \)
+C: \( \pm(2 - 3i) \)
+D: \( \pm(2 + 3i) \)
+ANS: D
+SOL: Let \( (x + iy)^2 = -5 + 12i \). Then \( x^2 - y^2 = -5 \) and \( 2xy = 12 \); also \( x^2 + y^2 = |{-5 + 12i}| = 13 \). So \( x^2 = 4 \), \( y^2 = 9 \), and since \( xy = 6 > 0 \), \( x \) and \( y \) have the same sign: the roots are \( \pm(2 + 3i) \). Check: \( (2 + 3i)^2 = 4 - 9 + 12i = -5 + 12i \). Trap: \( (3 + 2i)^2 = 5 + 12i \), the square root of the wrong number; \( (2 - 3i)^2 = -5 - 12i \) has the wrong sign of the imaginary part.
+
+### M04
+TOPIC: Complex Numbers
+LEVEL: hard
+Q: If the complex number \( z \) satisfies \( \left| z - \dfrac{4}{z} \right| = 2 \), then the greatest possible value of \( |z| \) is
+A: \( \sqrt{5} - 1 \)
+B: \( \sqrt{5} + 1 \)
+C: \( 2 \)
+D: \( \sqrt{5} \)
+ANS: B
+SOL: Let \( r = |z| \). By the triangle inequality \( |z| - \left|\frac{4}{z}\right| \le \left|z - \frac{4}{z}\right| = 2 \), so \( r - \frac{4}{r} \le 2 \), that is \( r^2 - 2r - 4 \le 0 \), giving \( r \le 1 + \sqrt{5} \). This value is reached: for the real number \( z = 1 + \sqrt{5} \), \( z^2 = 6 + 2\sqrt{5} \), so \( z - \frac{4}{z} = \frac{z^2 - 4}{z} = \frac{2 + 2\sqrt{5}}{1 + \sqrt{5}} = 2 \). Trap: \( \sqrt{5} - 1 \) is the least value of \( |z| \), not the greatest.
+
+### M05
+TOPIC: Quadratic Equations
+LEVEL: easy
+Q: One root of \( x^2 + px + 12 = 0 \) is \( 4 \), and the equation \( x^2 + px + q = 0 \) has equal roots. The value of \( q \) is
+A: \( \dfrac{49}{4} \)
+B: \( 12 \)
+C: \( \dfrac{49}{2} \)
+D: \( \dfrac{7}{2} \)
+ANS: A
+SOL: Putting \( x = 4 \) in the first equation gives \( 16 + 4p + 12 = 0 \), so \( p = -7 \). The second equation \( x^2 - 7x + q = 0 \) has equal roots when its discriminant is zero: \( 49 - 4q = 0 \), so \( q = \frac{49}{4} \). Trap: \( \frac{7}{2} \) is the repeated root itself, not \( q \); and \( \frac{49}{2} \) comes from writing the discriminant as \( b^2 - 2ac \).
+
+### M06
+TOPIC: Quadratic Equations
+LEVEL: medium
+Q: The equations \( x^2 + ax + 10 = 0 \) and \( x^2 + bx - 10 = 0 \) have a common root. Then \( a^2 - b^2 \) equals
+A: \( 20 \)
+B: \( 10 \)
+C: \( 40 \)
+D: \( 100 \)
+ANS: C
+SOL: Let \( \alpha \) be the common root. Subtracting the equations gives \( (a - b)\alpha + 20 = 0 \), so \( \alpha = -\frac{20}{a - b} \) (note \( a \ne b \), otherwise subtracting would give \( 20 = 0 \)). Adding them gives \( 2\alpha^2 + (a + b)\alpha = 0 \); since \( \alpha = 0 \) does not satisfy the first equation, \( \alpha = -\frac{a + b}{2} \). Equating the two expressions: \( \frac{20}{a - b} = \frac{a + b}{2} \), so \( a^2 - b^2 = 40 \). Trap: 20 comes from dropping the factor 2 when adding the equations.
+
+### M07
+TOPIC: Sequences & Series
+LEVEL: easy
+Q: The sum of the first \( n \) terms of a sequence is \( 3n^2 + 5n \) for every \( n \ge 1 \). The 20th term of the sequence is
+A: \( 125 \)
+B: \( 122 \)
+C: \( 1300 \)
+D: \( 116 \)
+ANS: B
+SOL: The \( n \)th term is \( T_n = S_n - S_{n-1} = (3n^2 + 5n) - (3(n - 1)^2 + 5(n - 1)) = 6n + 2 \). So \( T_{20} = 122 \). Check: \( S_{20} - S_{19} = 1300 - 1178 = 122 \). Trap: 1300 is \( S_{20} \), the sum, not the 20th term; 125 comes from differentiating \( S_n \) and using \( 6n + 5 \).
+
+### M08
+TOPIC: Sequences & Series
+LEVEL: medium
+Q: In a geometric progression of positive terms, every term equals the sum of the two terms that follow it. The common ratio of the progression is
+A: \( \dfrac{1 + \sqrt{5}}{2} \)
+B: \( -\dfrac{1 + \sqrt{5}}{2} \)
+C: \( \dfrac{1}{2} \)
+D: \( \dfrac{\sqrt{5} - 1}{2} \)
+ANS: D
+SOL: With first term \( a \) and ratio \( r \), the condition is \( ar^{n} = ar^{n+1} + ar^{n+2} \), so \( 1 = r + r^2 \), that is \( r^2 + r - 1 = 0 \). Hence \( r = \frac{-1 \pm \sqrt{5}}{2} \). All terms are positive, so \( r > 0 \) and \( r = \frac{\sqrt{5} - 1}{2} \). Trap: \( -\frac{1 + \sqrt{5}}{2} \) is the rejected negative root, and \( \frac{1 + \sqrt{5}}{2} \) solves \( r^2 - r - 1 = 0 \), which comes from a sign slip.
+
+### M09
+TOPIC: Permutations & Combinations
+LEVEL: easy
+Q: A convex polygon has 44 diagonals. The number of its sides is
+A: \( 8 \)
+B: \( 10 \)
+C: \( 11 \)
+D: \( 12 \)
+ANS: C
+SOL: A polygon with \( n \) sides has \( \binom{n}{2} - n = \frac{n(n - 3)}{2} \) diagonals. Setting \( \frac{n(n - 3)}{2} = 44 \) gives \( n^2 - 3n - 88 = 0 \), that is \( (n - 11)(n + 8) = 0 \), so \( n = 11 \). Check: 10 sides give 35 diagonals and 12 sides give 54. Trap: forgetting to subtract the \( n \) sides from \( \binom{n}{2} \).
+
+### M10
+TOPIC: Permutations & Combinations
+LEVEL: medium
+Q: All the arrangements of the letters of the word MOTHER are listed in dictionary (alphabetical) order. The position (rank) of the word MOTHER in this list is
+A: \( 309 \)
+B: \( 308 \)
+C: \( 310 \)
+D: \( 241 \)
+ANS: A
+SOL: In alphabetical order the letters are E, H, M, O, R, T. Words starting with E or H: \( 2 \times 5! = 240 \). Then words starting with M followed by E or H: \( 2 \times 4! = 48 \). Then MO followed by E, H or R: \( 3 \times 3! = 18 \). Then MOT followed by E: \( 1 \times 2! = 2 \). Next comes MOTHER itself (MOTH then E then R). Rank \( = 240 + 48 + 18 + 2 + 1 = 309 \). Trap: 308 counts only the words before MOTHER and forgets the final \( +1 \); 241 stops after the first letter.
+
+### M11
+TOPIC: Binomial Theorem
+LEVEL: medium
+Q: In the expansion of \( (3 + kx)^{9} \), where \( k \ne 0 \), the coefficients of \( x^2 \) and \( x^3 \) are equal. The value of \( k \) is
+A: \( \dfrac{7}{9} \)
+B: \( 3 \)
+C: \( \dfrac{1}{3} \)
+D: \( \dfrac{9}{7} \)
+ANS: D
+SOL: The general term is \( \binom{9}{r} 3^{9 - r} k^{r} x^{r} \). Equating the coefficients for \( r = 2 \) and \( r = 3 \): \( \binom{9}{2} 3^{7} k^{2} = \binom{9}{3} 3^{6} k^{3} \), so \( 36 \times 3 = 84k \) and \( k = \frac{108}{84} = \frac{9}{7} \). Trap: \( \frac{7}{9} \) is the reciprocal, from putting the powers of 3 on the wrong side; 3 ignores the binomial coefficients.
+
+### M12
+TOPIC: Matrices & Determinants
+LEVEL: easy
+Q: Let \( A = \begin{bmatrix} a & 2 \\ 2 & a \end{bmatrix} \). If \( \left|A^{3}\right| = 125 \), then \( a \) equals
+A: \( \pm 2 \)
+B: \( \pm 3 \)
+C: \( \pm 5 \)
+D: \( \pm 1 \)
+ANS: B
+SOL: \( |A^{3}| = |A|^{3} = 125 \), so \( |A| = 5 \). Since \( |A| = a^2 - 4 \), we get \( a^2 = 9 \) and \( a = \pm 3 \). Trap: \( a = \pm 1 \) gives \( |A| = -3 \) and \( |A^3| = -27 \); \( a = \pm 2 \) makes \( A \) singular; \( a = \pm 5 \) gives \( |A| = 21 \).
+
+### M13
+TOPIC: Matrices & Determinants
+LEVEL: medium
+Q: The number of \( 2 \times 2 \) matrices, each of whose four entries is \( 0 \) or \( 1 \), that are singular (have determinant zero) is
+A: \( 10 \)
+B: \( 6 \)
+C: \( 8 \)
+D: \( 9 \)
+ANS: A
+SOL: For \( \begin{bmatrix} a & b \\ c & d \end{bmatrix} \) the determinant is \( ad - bc \), and each product \( ad \), \( bc \) is 0 or 1. Singular means \( ad = bc \). Both equal 1: only \( a = b = c = d = 1 \), 1 matrix. Both equal 0: \( ad = 0 \) in 3 ways and \( bc = 0 \) in 3 ways, giving 9 matrices. Total \( 1 + 9 = 10 \) (out of 16; the other 6 are invertible). Trap: 6 is the number of non-singular matrices, and 9 forgets the matrix with all entries 1.
+
+### M14
+TOPIC: Trigonometry
+LEVEL: easy
+Q: If \( \sec\theta + \tan\theta = 3 \), then \( \sin\theta \) equals
+A: \( \dfrac{3}{5} \)
+B: \( \dfrac{4}{3} \)
+C: \( \dfrac{4}{5} \)
+D: \( \dfrac{5}{3} \)
+ANS: C
+SOL: Since \( \sec^2\theta - \tan^2\theta = 1 \), we have \( \sec\theta - \tan\theta = \frac{1}{3} \). Adding and subtracting with \( \sec\theta + \tan\theta = 3 \): \( \sec\theta = \frac{5}{3} \) and \( \tan\theta = \frac{4}{3} \). So \( \sin\theta = \frac{\tan\theta}{\sec\theta} = \frac{4}{5} \). Trap: \( \frac{4}{3} \) is \( \tan\theta \) and \( \frac{5}{3} \) is \( \sec\theta \); \( \frac{3}{5} \) is \( \cos\theta \).
+
+### M15
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The general solution of \( 2\cos^2 x + 3\sin x = 0 \) is (here \( n \) is any integer)
+A: \( x = n\pi + (-1)^{n} \dfrac{\pi}{6} \)
+B: \( x = n\pi + (-1)^{n+1} \dfrac{\pi}{6} \)
+C: \( x = 2n\pi \pm \dfrac{2\pi}{3} \)
+D: \( x = n\pi + (-1)^{n+1} \dfrac{\pi}{3} \)
+ANS: B
+SOL: Write \( \cos^2 x = 1 - \sin^2 x \): \( 2 - 2\sin^2 x + 3\sin x = 0 \), that is \( 2\sin^2 x - 3\sin x - 2 = 0 \), or \( (2\sin x + 1)(\sin x - 2) = 0 \). As \( \sin x = 2 \) is impossible, \( \sin x = -\frac{1}{2} = \sin\left(-\frac{\pi}{6}\right) \), so \( x = n\pi + (-1)^{n}\left(-\frac{\pi}{6}\right) = n\pi + (-1)^{n+1}\frac{\pi}{6} \). Trap: A is the solution of \( \sin x = \frac{1}{2} \) (sign lost); C solves \( \cos x = -\frac{1}{2} \), and D solves \( \sin x = -\frac{\sqrt{3}}{2} \).
+
+### M16
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The value of \( \sin^{-1}\dfrac{4}{5} + 2\tan^{-1}\dfrac{1}{3} \) is
+A: \( \dfrac{\pi}{4} \)
+B: \( \dfrac{\pi}{3} \)
+C: \( \dfrac{3\pi}{4} \)
+D: \( \dfrac{\pi}{2} \)
+ANS: D
+SOL: Since \( \frac{1}{3} < 1 \), \( 2\tan^{-1}\frac{1}{3} = \tan^{-1}\frac{2/3}{1 - 1/9} = \tan^{-1}\frac{3}{4} \). Also \( \sin^{-1}\frac{4}{5} = \tan^{-1}\frac{4}{3} \) (a 3-4-5 triangle). Since \( \tan^{-1}t + \tan^{-1}\frac{1}{t} = \frac{\pi}{2} \) for \( t > 0 \), the sum is \( \tan^{-1}\frac{4}{3} + \tan^{-1}\frac{3}{4} = \frac{\pi}{2} \). Trap: using \( 2\tan^{-1}\frac{1}{3} = \tan^{-1}\frac{2}{3} \) (just doubling the argument) leads to a wrong, non-standard value.
+
+### M17
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The acute angle between the lines \( y = (2 - \sqrt{3})x + 5 \) and \( y = (2 + \sqrt{3})x - 7 \) is
+A: \( \dfrac{\pi}{3} \)
+B: \( \dfrac{\pi}{4} \)
+C: \( \dfrac{\pi}{6} \)
+D: \( \dfrac{\pi}{2} \)
+ANS: A
+SOL: The slopes are \( m_1 = 2 - \sqrt{3} = \tan 15^\circ \) and \( m_2 = 2 + \sqrt{3} = \tan 75^\circ \), so the lines make angles \( 15^\circ \) and \( 75^\circ \) with the x-axis and the angle between them is \( 60^\circ = \frac{\pi}{3} \). By formula: \( \tan\theta = \left|\frac{m_2 - m_1}{1 + m_1 m_2}\right| = \frac{2\sqrt{3}}{1 + 1} = \sqrt{3} \). Trap: since \( m_1 m_2 = 1 \) (not \( -1 \)), the lines are not perpendicular.
+
+### M18
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The circles \( x^2 + y^2 - 4x + 6y + 8 = 0 \) and \( x^2 + y^2 - 10x - 6y + k = 0 \) cut each other orthogonally. The value of \( k \) is
+A: \( 6 \)
+B: \( -7 \)
+C: \( -6 \)
+D: \( 10 \)
+ANS: C
+SOL: For \( x^2 + y^2 + 2g_1x + 2f_1y + c_1 = 0 \) and \( x^2 + y^2 + 2g_2x + 2f_2y + c_2 = 0 \) the condition is \( 2g_1g_2 + 2f_1f_2 = c_1 + c_2 \). Here \( g_1 = -2, f_1 = 3, c_1 = 8 \) and \( g_2 = -5, f_2 = -3, c_2 = k \). So \( 2(10) + 2(-9) = 8 + k \), that is \( 2 = 8 + k \), giving \( k = -6 \). (The second circle then has radius \( \sqrt{25 + 9 + 6} = \sqrt{40} \), so it is a real circle.) Trap: \( -7 \) comes from dropping the factor 2 (using \( g_1g_2 + f_1f_2 = c_1 + c_2 \)); 6 and 10 come from writing the right side as \( c_1 - c_2 \) or \( c_2 - c_1 \).
+
+### M19
+TOPIC: Conic Sections
+LEVEL: easy
+Q: The points on the parabola \( y^2 = 16x \) whose distance from the focus is 10 are
+A: \( (10, \pm 4\sqrt{10}) \)
+B: \( (14, \pm 4\sqrt{14}) \)
+C: \( (6, \pm 2\sqrt{6}) \)
+D: \( (6, \pm 4\sqrt{6}) \)
+ANS: D
+SOL: Here \( 4a = 16 \), so \( a = 4 \). The focal distance of a point \( (x, y) \) on \( y^2 = 4ax \) equals its distance from the directrix, \( x + a \). So \( x + 4 = 10 \), \( x = 6 \), and \( y^2 = 96 \), giving \( y = \pm 4\sqrt{6} \). Trap: A takes the focal distance to be \( x \) itself and B uses \( x - a \); C has the right \( x \) but \( (2\sqrt{6})^2 = 24 \ne 96 \).
+
+### M20
+TOPIC: Conic Sections
+LEVEL: medium
+Q: The ellipse \( \dfrac{x^2}{25} + \dfrac{y^2}{b^2} = 1 \) and the hyperbola \( \dfrac{x^2}{48} - \dfrac{y^2}{16} = \dfrac{1}{4} \) have the same foci. The value of \( b^2 \) is
+A: \( 17 \)
+B: \( 9 \)
+C: \( 16 \)
+D: \( 4 \)
+ANS: B
+SOL: Divide the hyperbola by \( \frac{1}{4} \): \( \frac{x^2}{12} - \frac{y^2}{4} = 1 \). For a hyperbola \( c^2 = a^2 + b^2 = 12 + 4 = 16 \), so its foci are \( (\pm 4, 0) \). For the ellipse \( c^2 = 25 - b^2 \), so \( 25 - b^2 = 16 \) and \( b^2 = 9 \). Trap: using \( c^2 = a^2 - b^2 \) for the hyperbola gives \( c^2 = 8 \) and \( b^2 = 17 \); ignoring the \( \frac{1}{4} \) gives \( c^2 = 64 \), larger than 25, which is impossible for this ellipse.
+
+### M21
+TOPIC: 3D Geometry
+LEVEL: easy
+Q: The direction cosines of the line drawn from \( P(1, 2, 3) \) to \( Q(3, -1, 9) \) are
+A: \( 2, -3, 6 \)
+B: \( \dfrac{2}{7}, -\dfrac{3}{7}, \dfrac{6}{7} \)
+C: \( \dfrac{2}{7}, \dfrac{3}{7}, \dfrac{6}{7} \)
+D: \( \dfrac{2}{11}, -\dfrac{3}{11}, \dfrac{6}{11} \)
+ANS: B
+SOL: The direction ratios of \( \overrightarrow{PQ} \) are \( 3 - 1, -1 - 2, 9 - 3 = 2, -3, 6 \), and \( \sqrt{4 + 9 + 36} = 7 \). Dividing by 7 gives the direction cosines \( \frac{2}{7}, -\frac{3}{7}, \frac{6}{7} \) (their squares add to 1). Trap: A gives direction ratios, not cosines; D divides by \( 2 + 3 + 6 = 11 \) instead of the length; C loses the minus sign.
+
+### M22
+TOPIC: 3D Geometry
+LEVEL: medium
+Q: The image (mirror reflection) of the point \( (1, 3, 4) \) in the plane \( 2x - y + z + 3 = 0 \) is
+A: \( (-3, 5, 2) \)
+B: \( (-1, 4, 3) \)
+C: \( (5, 1, 6) \)
+D: \( (3, -5, -2) \)
+ANS: A
+SOL: The normal to the plane is \( (2, -1, 1) \). The image is \( (1 + 2t, 3 - t, 4 + t) \) with \( t = \frac{-2(2 \cdot 1 - 3 + 4 + 3)}{2^2 + 1^2 + 1^2} = \frac{-12}{6} = -2 \), giving \( (-3, 5, 2) \). Check: the midpoint \( (-1, 4, 3) \) satisfies \( -2 - 4 + 3 + 3 = 0 \). Trap: B is the foot of the perpendicular (halfway), not the image; C moves the point the wrong way along the normal.
+
+### M23
+TOPIC: Vectors
+LEVEL: easy
+Q: The area of the triangle with vertices \( A(1, 1, 1) \), \( B(1, 2, 3) \) and \( C(2, 3, 1) \) is
+A: \( \sqrt{21} \)
+B: \( \dfrac{21}{2} \)
+C: \( \dfrac{\sqrt{21}}{2} \)
+D: \( \dfrac{\sqrt{29}}{2} \)
+ANS: C
+SOL: \( \overrightarrow{AB} = \hat{j} + 2\hat{k} \) and \( \overrightarrow{AC} = \hat{i} + 2\hat{j} \). Their cross product is \( \overrightarrow{AB} \times \overrightarrow{AC} = -4\hat{i} + 2\hat{j} - \hat{k} \), with magnitude \( \sqrt{16 + 4 + 1} = \sqrt{21} \). The area is half of this, \( \frac{\sqrt{21}}{2} \). Trap: \( \sqrt{21} \) is the area of the parallelogram, not the triangle; \( \frac{21}{2} \) forgets the square root.
+
+### M24
+TOPIC: Vectors
+LEVEL: medium
+Q: Vectors \( \vec{a}, \vec{b}, \vec{c} \) satisfy \( \vec{a} + \vec{b} + \vec{c} = \vec{0} \), with \( |\vec{a}| = 3 \), \( |\vec{b}| = 4 \) and \( |\vec{c}| = 5 \). The value of \( \vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a} \) is
+A: \( 25 \)
+B: \( 0 \)
+C: \( -50 \)
+D: \( -25 \)
+ANS: D
+SOL: Squaring \( \vec{a} + \vec{b} + \vec{c} = \vec{0} \): \( |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a}) = 0 \). So the required sum is \( -\frac{9 + 16 + 25}{2} = -25 \). Trap: \( -50 \) forgets to divide by 2; 0 comes from noticing that \( \vec{a} \perp \vec{b} \) (a 3-4-5 triangle) and wrongly assuming every product is zero, but \( \vec{b} \cdot \vec{c} = -16 \) and \( \vec{c} \cdot \vec{a} = -9 \).
+
+### M25
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: easy
+Q: The value of \( \lim_{x \to 0} \dfrac{e^{3x} - 1}{\sin 2x} \) is
+A: \( \dfrac{3}{2} \)
+B: \( \dfrac{2}{3} \)
+C: \( 1 \)
+D: \( 6 \)
+ANS: A
+SOL: Write the expression as \( \frac{e^{3x} - 1}{3x} \cdot \frac{2x}{\sin 2x} \cdot \frac{3x}{2x} \). The first two factors tend to 1, so the limit is \( \frac{3}{2} \). (L'Hospital's rule gives the same: \( \frac{3e^{0}}{2\cos 0} = \frac{3}{2} \).) Trap: \( \frac{2}{3} \) turns the ratio upside down; 6 multiplies the 3 and the 2 instead of dividing.
+
+### M26
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: medium
+Q: The value of \( \lim_{x \to 0} \left(\cos x\right)^{1/x^2} \) is
+A: \( e^{1/2} \)
+B: \( 1 \)
+C: \( e^{-1/2} \)
+D: \( e^{-1} \)
+ANS: C
+SOL: This is of the form \( 1^{\infty} \), so the limit is \( e^{L} \) with \( L = \lim_{x \to 0} \frac{\cos x - 1}{x^2} = -\frac{1}{2} \) (because \( 1 - \cos x = 2\sin^2\frac{x}{2} \approx \frac{x^2}{2} \)). So the limit is \( e^{-1/2} \). Trap: answering 1 because the base tends to 1 ignores the growing power; \( e^{-1} \) uses \( 1 - \cos x \approx x^2 \) and loses the factor \( \frac{1}{2} \).
+
+### M27
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: medium
+Q: For \( x \ne 0 \), the derivative of \( \tan^{-1}\left(\dfrac{\sqrt{1 + x^2} - 1}{x}\right) \) with respect to \( x \) is
+A: \( \dfrac{1}{1 + x^2} \)
+B: \( \dfrac{1}{2(1 + x^2)} \)
+C: \( \dfrac{2}{1 + x^2} \)
+D: \( -\dfrac{1}{2(1 + x^2)} \)
+ANS: B
+SOL: Put \( x = \tan\theta \) with \( -\frac{\pi}{2} < \theta < \frac{\pi}{2} \), \( \theta \ne 0 \). Then \( \frac{\sec\theta - 1}{\tan\theta} = \frac{1 - \cos\theta}{\sin\theta} = \tan\frac{\theta}{2} \), and since \( \frac{\theta}{2} \) lies in \( \left(-\frac{\pi}{4}, \frac{\pi}{4}\right) \), the function equals \( \frac{\theta}{2} = \frac{1}{2}\tan^{-1}x \). Its derivative is \( \frac{1}{2(1 + x^2)} \). Trap: forgetting the half-angle gives \( \frac{1}{1 + x^2} \).
+
+### M28
+TOPIC: Applications of Derivatives
+LEVEL: easy
+Q: The equation of the tangent to the curve \( y = x^2 - 2x + 3 \) at the point where \( x = 2 \) is
+A: \( y = 2x - 3 \)
+B: \( x + 2y = 8 \)
+C: \( y = 2x + 3 \)
+D: \( y = 2x - 1 \)
+ANS: D
+SOL: At \( x = 2 \), \( y = 4 - 4 + 3 = 3 \), and the slope is \( \frac{dy}{dx} = 2x - 2 = 2 \). The tangent is \( y - 3 = 2(x - 2) \), that is \( y = 2x - 1 \). Trap: \( x + 2y = 8 \) is the normal at the same point (slope \( -\frac{1}{2} \)); A and C have the right slope but do not pass through \( (2, 3) \).
+
+### M29
+TOPIC: Applications of Derivatives
+LEVEL: medium
+Q: A closed cylindrical tin is to hold \( 128\pi \) cubic centimetres. The least possible total surface area of the tin (in square centimetres) is
+A: \( 96\pi \)
+B: \( 64\pi \)
+C: \( 128\pi \)
+D: \( 48\pi \)
+ANS: A
+SOL: With radius \( r \) and height \( h \), \( \pi r^2 h = 128\pi \), so \( h = \frac{128}{r^2} \). The total surface area is \( S = 2\pi r^2 + 2\pi r h = 2\pi r^2 + \frac{256\pi}{r} \). Then \( S'(r) = 4\pi r - \frac{256\pi}{r^2} = 0 \) gives \( r^3 = 64 \), \( r = 4 \), and \( S'' > 0 \) there, so this is a minimum. Then \( h = 8 \) and \( S = 32\pi + 64\pi = 96\pi \). Trap: \( 64\pi \) is only the curved surface; the two circular ends (\( 32\pi \)) must be added.
+
+### M30
+TOPIC: Integral Calculus
+LEVEL: easy
+Q: The value of \( \displaystyle\int_2^8 \dfrac{\sqrt{x}}{\sqrt{x} + \sqrt{10 - x}} dx \) is
+A: \( 6 \)
+B: \( 5 \)
+C: \( 3 \)
+D: \( 4 \)
+ANS: C
+SOL: Call the integral \( I \). Using \( \int_a^b f(x) dx = \int_a^b f(a + b - x) dx \) with \( a + b = 10 \): \( I = \int_2^8 \frac{\sqrt{10 - x}}{\sqrt{10 - x} + \sqrt{x}} dx \). Adding the two forms, \( 2I = \int_2^8 1 \, dx = 6 \), so \( I = 3 \). Trap: 6 is \( 2I \), not \( I \); 5 is half of \( a + b \) instead of half of \( b - a \).
+
+### M31
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: \( \displaystyle\int \dfrac{dx}{x\left(x^4 + 1\right)} \) equals (here \( C \) is the constant of integration)
+A: \( \dfrac{1}{4}\ln\left(\dfrac{x^4 + 1}{x^4}\right) + C \)
+B: \( \dfrac{1}{4}\ln\left(\dfrac{x^4}{x^4 + 1}\right) + C \)
+C: \( \ln\left(\dfrac{x^4}{x^4 + 1}\right) + C \)
+D: \( \dfrac{1}{2}\ln\left(\dfrac{x^2}{x^4 + 1}\right) + C \)
+ANS: B
+SOL: Multiply top and bottom by \( x^3 \): \( \int \frac{x^3}{x^4(x^4 + 1)} dx \). Put \( t = x^4 \), \( dt = 4x^3 dx \): the integral becomes \( \frac{1}{4}\int \frac{dt}{t(t + 1)} = \frac{1}{4}\int \left(\frac{1}{t} - \frac{1}{t + 1}\right) dt = \frac{1}{4}\ln\frac{t}{t + 1} + C = \frac{1}{4}\ln\left(\frac{x^4}{x^4 + 1}\right) + C \). Trap: A has the fraction upside down (its derivative is the negative of the integrand); C forgets the \( \frac{1}{4} \) from \( dt = 4x^3 dx \); differentiating D gives \( \frac{1 - x^4}{x(x^4 + 1)} \), not the integrand.
+
+### M32
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The area of the region bounded by the curve \( y = x^3 \), the x-axis and the lines \( x = -1 \) and \( x = 2 \) is
+A: \( \dfrac{15}{4} \)
+B: \( \dfrac{17}{2} \)
+C: \( 4 \)
+D: \( \dfrac{17}{4} \)
+ANS: D
+SOL: The curve is below the x-axis for \( -1 < x < 0 \) and above it for \( 0 < x < 2 \), so the area is \( \left|\int_{-1}^{0} x^3 dx\right| + \int_0^2 x^3 dx = \frac{1}{4} + 4 = \frac{17}{4} \). Trap: \( \int_{-1}^{2} x^3 dx = 4 - \frac{1}{4} = \frac{15}{4} \) lets the part below the axis cancel against the part above; 4 ignores the part from \( -1 \) to 0.
+
+### M33
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \displaystyle\int_0^{\pi} \dfrac{x \sin x}{1 + \cos^2 x} dx \) is
+A: \( \dfrac{\pi^2}{4} \)
+B: \( \dfrac{\pi^2}{2} \)
+C: \( \dfrac{\pi}{2} \)
+D: \( \dfrac{\pi^2}{8} \)
+ANS: A
+SOL: Call it \( I \). Replacing \( x \) by \( \pi - x \) (which leaves \( \sin x \) and \( \cos^2 x \) unchanged): \( I = \int_0^{\pi} \frac{(\pi - x)\sin x}{1 + \cos^2 x} dx \). Adding, \( 2I = \pi \int_0^{\pi} \frac{\sin x}{1 + \cos^2 x} dx \). With \( t = \cos x \) this integral is \( \int_{-1}^{1} \frac{dt}{1 + t^2} = \frac{\pi}{4} - \left(-\frac{\pi}{4}\right) = \frac{\pi}{2} \). So \( 2I = \frac{\pi^2}{2} \) and \( I = \frac{\pi^2}{4} \). Trap: \( \frac{\pi^2}{2} \) is \( 2I \); \( \frac{\pi}{2} \) is only the inner integral, before multiplying by \( \frac{\pi}{2} \).
+
+### M34
+TOPIC: Differential Equations
+LEVEL: easy
+Q: The differential equation whose general solution is \( y = Ae^{2x} + Be^{-3x} \), where \( A \) and \( B \) are arbitrary constants, is
+A: \( \dfrac{d^2y}{dx^2} - \dfrac{dy}{dx} - 6y = 0 \)
+B: \( \dfrac{d^2y}{dx^2} + \dfrac{dy}{dx} - 6y = 0 \)
+C: \( \dfrac{d^2y}{dx^2} + \dfrac{dy}{dx} + 6y = 0 \)
+D: \( \dfrac{d^2y}{dx^2} - \dfrac{dy}{dx} + 6y = 0 \)
+ANS: B
+SOL: Here \( y' = 2Ae^{2x} - 3Be^{-3x} \) and \( y'' = 4Ae^{2x} + 9Be^{-3x} \). Then \( y'' + y' = 6Ae^{2x} + 6Be^{-3x} = 6y \), so \( y'' + y' - 6y = 0 \). (The exponents 2 and \( -3 \) are the roots of \( m^2 + m - 6 = 0 \).) Trap: A has roots \( 3 \) and \( -2 \), the exponents with signs swapped.
+
+### M35
+TOPIC: Differential Equations
+LEVEL: medium
+Q: The general solution of \( \dfrac{dy}{dx} = \dfrac{y}{x} + \tan\dfrac{y}{x} \), for \( x > 0 \), is (here \( C \) is an arbitrary constant)
+A: \( \cos\dfrac{y}{x} = Cx \)
+B: \( \tan\dfrac{y}{x} = Cx \)
+C: \( \sin\dfrac{y}{x} = Cx \)
+D: \( x\sin\dfrac{y}{x} = C \)
+ANS: C
+SOL: The equation is homogeneous. Put \( y = vx \), so \( \frac{dy}{dx} = v + x\frac{dv}{dx} \). Then \( x\frac{dv}{dx} = \tan v \), so \( \cot v \, dv = \frac{dx}{x} \). Integrating, \( \ln|\sin v| = \ln x + \ln|C| \), that is \( \sin\frac{y}{x} = Cx \). Trap: A and B come from integrating \( \cot v \) wrongly (its integral is \( \ln|\sin v| \)), and D gives \( \sin\frac{y}{x} = \frac{C}{x} \), a sign slip in \( \ln x \).
+
+### M36
+TOPIC: Probability
+LEVEL: easy
+Q: For two events \( A \) and \( B \), \( P(A) = 0.6 \), \( P(B) = 0.5 \) and \( P(A \mid B) = 0.4 \). Then \( P(A \cup B) \) equals
+A: \( 0.8 \)
+B: \( 0.7 \)
+C: \( 0.6 \)
+D: \( 0.9 \)
+ANS: D
+SOL: \( P(A \cap B) = P(A \mid B) \, P(B) = 0.4 \times 0.5 = 0.2 \). So \( P(A \cup B) = 0.6 + 0.5 - 0.2 = 0.9 \). Trap: 0.7 uses \( P(A \cap B) = 0.4 \) (mistaking the conditional probability for the joint one); 0.8 assumes the events are independent, which they are not, since \( P(A \mid B) \ne P(A) \).
+
+### M37
+TOPIC: Probability
+LEVEL: medium
+Q: A binomial random variable \( X \) has mean 4 and variance 3. Then \( P(X \ge 1) \) equals
+A: \( 1 - \left(\dfrac{3}{4}\right)^{16} \)
+B: \( 1 - \left(\dfrac{1}{4}\right)^{16} \)
+C: \( \left(\dfrac{3}{4}\right)^{16} \)
+D: \( 1 - \left(\dfrac{3}{4}\right)^{12} \)
+ANS: A
+SOL: For a binomial distribution, mean \( np = 4 \) and variance \( npq = 3 \), so \( q = \frac{3}{4} \), \( p = \frac{1}{4} \) and \( n = 16 \). Then \( P(X \ge 1) = 1 - P(X = 0) = 1 - q^{16} = 1 - \left(\frac{3}{4}\right)^{16} \). Trap: B uses \( p \) in place of \( q \), and C is \( P(X = 0) \) itself.
+
+### M38
+TOPIC: Statistics
+LEVEL: medium
+Q: The mean and the variance of five observations are 4 and 5.2. Three of the observations are 1, 2 and 6. The other two observations are
+A: \( 3 \) and \( 8 \)
+B: \( 5 \) and \( 6 \)
+C: \( 4 \) and \( 7 \)
+D: \( 2 \) and \( 9 \)
+ANS: C
+SOL: The total is \( 5 \times 4 = 20 \), so the other two add to \( 20 - 9 = 11 \). Variance \( = \frac{\sum x^2}{5} - \bar{x}^2 \), so \( \sum x^2 = 5(5.2 + 16) = 106 \), and the other two have squares adding to \( 106 - 41 = 65 \). Two numbers with sum 11 and sum of squares 65 have product \( \frac{121 - 65}{2} = 28 \): they are 4 and 7. Trap: every option adds to 11, so the mean alone cannot decide; only 4 and 7 give \( 16 + 49 = 65 \).
+
+### M39
+TOPIC: Linear Programming
+LEVEL: easy
+Q: The maximum value of \( Z = 2x + 3y \) subject to \( x + 2y \le 10 \), \( 3x + y \le 15 \), \( x \ge 0 \), \( y \ge 0 \) is
+A: \( 15 \)
+B: \( 17 \)
+C: \( 10 \)
+D: \( 19 \)
+ANS: B
+SOL: The corner points of the feasible region are \( (0, 0) \), \( (5, 0) \), \( (0, 5) \) and the intersection of \( x + 2y = 10 \) with \( 3x + y = 15 \), which is \( (4, 3) \). The values of \( Z \) there are 0, 10, 15 and \( 8 + 9 = 17 \). The maximum is 17. Trap: 15 comes from checking only the corners on the axes and missing the intersection point.
+
+### M40
+TOPIC: Mathematical Reasoning
+LEVEL: medium
+Q: The statement \( \sim(p \rightarrow q) \lor q \) is logically equivalent to
+A: \( p \land q \)
+B: \( \sim p \lor q \)
+C: \( q \)
+D: \( p \lor q \)
+ANS: D
+SOL: \( \sim(p \rightarrow q) \equiv p \land \sim q \). So the statement is \( (p \land \sim q) \lor q \equiv (p \lor q) \land (\sim q \lor q) \equiv (p \lor q) \land T \equiv p \lor q \). Check with the truth table: it is false only when \( p \) and \( q \) are both false, exactly like \( p \lor q \). Trap: B is \( p \rightarrow q \) itself (forgetting the negation); C ignores the case \( p \) true, \( q \) false, where the statement is true.
+
+### MB1
+TOPIC: Permutations & Combinations
+LEVEL: hard
+Q: The number of ordered triples \( (x, y, z) \) of positive integers with \( xyz = 72 \) is
+A: \( 60 \)
+B: \( 12 \)
+C: \( 30 \)
+D: \( 36 \)
+ANS: A
+SOL: Since \( 72 = 2^3 \cdot 3^2 \), write \( x = 2^{a_1}3^{b_1} \), \( y = 2^{a_2}3^{b_2} \), \( z = 2^{a_3}3^{b_3} \) with \( a_1 + a_2 + a_3 = 3 \) and \( b_1 + b_2 + b_3 = 2 \) in non-negative integers. These have \( \binom{5}{2} = 10 \) and \( \binom{4}{2} = 6 \) solutions, so there are \( 10 \times 6 = 60 \) ordered triples. Trap: 12 is the number of divisors of 72 (and also, by coincidence, the number of unordered triples); the question asks for ordered triples.
+
+### MB2
+TOPIC: Probability
+LEVEL: hard
+Q: Three different numbers are chosen at random from \( \{1, 2, 3, \dots, 20\} \). The probability that they can be arranged to form an arithmetic progression is
+A: \( \dfrac{1}{38} \)
+B: \( \dfrac{1}{19} \)
+C: \( \dfrac{3}{38} \)
+D: \( \dfrac{3}{19} \)
+ANS: C
+SOL: There are \( \binom{20}{3} = 1140 \) ways to choose. A chosen set \( \{a, a + d, a + 2d\} \) with \( d \ge 1 \) needs \( a + 2d \le 20 \), so for each \( d \) there are \( 20 - 2d \) sets, with \( d = 1, 2, \dots, 9 \). Their total is \( 18 + 16 + \dots + 2 = 90 \). The probability is \( \frac{90}{1140} = \frac{3}{38} \). (Shortcut: the first and last numbers must have the same parity, and then the middle is fixed: \( \binom{10}{2} + \binom{10}{2} = 90 \).) Trap: \( \frac{3}{19} \) counts each progression twice (increasing and decreasing) against unordered choices; \( \frac{1}{38} \) divides by ordered choices \( 20 \cdot 19 \cdot 18 \) while counting each progression only twice instead of 6 times.
+
+### MB3
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: A continuous function \( f \) satisfies \( f(x) = x + \displaystyle\int_0^1 (x + t) f(t) \, dt \) for every real \( x \). Then \( f(1) \) equals
+A: \( -4 \)
+B: \( -10 \)
+C: \( -6 \)
+D: \( 2 \)
+ANS: B
+SOL: Let \( A = \int_0^1 f(t) dt \) and \( B = \int_0^1 t f(t) dt \), both constants. Then \( f(x) = x + Ax + B = (1 + A)x + B \). Integrating this from 0 to 1: \( A = \frac{1 + A}{2} + B \). Multiplying by \( x \) and integrating: \( B = \frac{1 + A}{3} + \frac{B}{2} \), so \( B = \frac{2(1 + A)}{3} \). Substituting: \( \frac{A - 1}{2} = \frac{2(1 + A)}{3} \), so \( 3A - 3 = 4 + 4A \), giving \( A = -7 \) and \( B = -4 \). Hence \( f(x) = -6x - 4 \) and \( f(1) = -10 \). Check: \( \int_0^1 (x + t)(-6t - 4) dt = -7x - 4 \), and \( x - 7x - 4 = -6x - 4 \). Trap: \( -4 \) is \( f(0) \) (or \( B \)); \( -6 \) is the slope only.

@@ -1,0 +1,362 @@
+### P01
+TOPIC: Units & Measurement
+LEVEL: easy
+Q: The period T of small oscillations of a liquid drop is believed to depend only on the surface tension S of the liquid, the density \( \rho \) of the liquid and the radius r of the drop, with a dimensionless constant in front. Using dimensional analysis, T is proportional to
+A: \( \sqrt{\frac{S}{\rho r^3}} \)
+B: \( \sqrt{\frac{\rho r^3}{S}} \)
+C: \( \sqrt{\frac{\rho r^2}{S}} \)
+D: \( \frac{\rho r^3}{S} \)
+ANS: B
+SOL: Surface tension is force per length, so \( [S] = [\text{M}\text{T}^{-2}] \); \( [\rho] = [\text{M}\text{L}^{-3}] \) and \( [r] = [\text{L}] \). Then \( \frac{\rho r^3}{S} \) has dimensions \( \frac{\text{M}}{\text{M}\text{T}^{-2}} = [\text{T}^2] \), so its square root is a time. Option A is the upside-down form, which has dimensions of frequency. Option D has dimensions of time squared, and option C has dimensions \( [\text{T}^2\text{L}^{-1}] \) under the root, which is not a time.
+
+### P02
+TOPIC: Kinematics
+LEVEL: easy
+Q: A ball is thrown vertically upward with a speed of 20 m/s from the edge of the flat roof of a building 25 m high. On the way down it just misses the roof and falls to the ground. Take \( g = 10 \text{ m/s}^2 \) and ignore air resistance. How long after it is thrown does the ball hit the ground?
+A: 2.2 s
+B: 4 s
+C: 5 s
+D: 6.2 s
+ANS: C
+SOL: Take upward as positive with the origin at the roof. The ground is at \( -25 \text{ m} \): \( -25 = 20t - 5t^2 \), so \( t^2 - 4t - 5 = 0 \), i.e. \( (t - 5)(t + 1) = 0 \) and \( t = 5 \text{ s} \). 4 s is only the time to come back to the level of the roof. Adding the time for a fall from rest through 25 m (2.2 s) to that 4 s gives 6.2 s, which forgets that the ball passes the roof level already moving down at 20 m/s. 2.2 s is the time for a stone simply dropped from the roof.
+
+### P03
+TOPIC: Kinematics
+LEVEL: medium
+Q: A ball is projected from level ground. Its speed at the highest point of its path is exactly half its speed of projection. Its horizontal range on the level ground is R. Ignoring air resistance, the greatest height it reaches is
+A: \( \frac{R}{4} \)
+B: \( \frac{R}{4\sqrt{3}} \)
+C: \( \frac{\sqrt{3}R}{2} \)
+D: \( \frac{\sqrt{3}R}{4} \)
+ANS: D
+SOL: At the highest point only the horizontal velocity \( u \text{ cos } \theta \) is left, so \( \text{cos } \theta = \frac{1}{2} \) and \( \theta = 60^\circ \). With \( H = \frac{u^2 \text{sin}^2 \theta}{2g} \) and \( R = \frac{u^2 \text{sin } 2\theta}{g} \), the ratio is \( \frac{H}{R} = \frac{\text{tan } \theta}{4} = \frac{\sqrt{3}}{4} \). Using \( \theta = 30^\circ \) (mixing up sin and cos) gives \( \frac{R}{4\sqrt{3}} \); \( \frac{R}{4} \) is the result for \( 45^\circ \); and \( \frac{\sqrt{3}R}{2} \) comes from dropping the factor 2 in the formula for H.
+
+### P04
+TOPIC: Newton's Laws of Motion
+LEVEL: easy
+Q: Three blocks of masses 1 kg, 2 kg and 3 kg are placed in a row in this order, touching one another, on a smooth horizontal floor. A horizontal force of 12 N pushes on the 1 kg block towards the others, so that all three move together. The force that the 2 kg block exerts on the 3 kg block is
+A: 2 N
+B: 4 N
+C: 6 N
+D: 10 N
+ANS: C
+SOL: The common acceleration is \( a = \frac{12}{1 + 2 + 3} = 2 \text{ m/s}^2 \). The only horizontal force on the 3 kg block is the push from the 2 kg block, so that push is \( 3 \times 2 = 6 \text{ N} \). 10 N is the force between the 1 kg and 2 kg blocks (it has to accelerate 5 kg), and 4 N is only the net force on the 2 kg block.
+
+### P05
+TOPIC: Newton's Laws of Motion
+LEVEL: medium
+Q: A circular road of radius 30 m is banked at \( 45^\circ \) to the horizontal. The coefficient of static friction between the tyres and the road is 0.5. Taking \( g = 10 \text{ m/s}^2 \), the greatest speed at which a car can go round this curve without skidding is
+A: 10 m/s
+B: 17.3 m/s
+C: 21.2 m/s
+D: 30 m/s
+ANS: D
+SOL: At the greatest speed, friction acts down the slope. Resolving gives \( v_{\text{max}}^2 = rg\,\frac{\text{tan } \theta + \mu}{1 - \mu\,\text{tan } \theta} = 30 \times 10 \times \frac{1.5}{0.5} = 900 \), so \( v_{\text{max}} = 30 \text{ m/s} \). 17.3 m/s is \( \sqrt{rg \text{ tan } \theta} \), the speed that needs no friction at all. 21.2 m/s forgets the denominator \( 1 - \mu \text{ tan } \theta \), and 10 m/s is the least speed (friction acting up the slope).
+
+### P06
+TOPIC: Work & Energy
+LEVEL: medium
+Q: A uniform chain of mass 4 kg and length 2 m lies on a smooth horizontal table, with one quarter of its length hanging vertically over the edge. Taking \( g = 10 \text{ m/s}^2 \), the work needed to pull the hanging part slowly back onto the table is
+A: 2.5 J
+B: 5 J
+C: 10 J
+D: 20 J
+ANS: A
+SOL: The hanging part is 0.5 m long and has mass \( \frac{4}{4} = 1 \text{ kg} \). Its centre of mass is at the middle of that part, 0.25 m below the edge. Work = gain in potential energy = \( 1 \times 10 \times 0.25 = 2.5 \text{ J} \); the part already on the table does not rise. Taking the centre of mass at the full 0.5 m gives 5 J, and using the mass of the whole chain gives 10 J or 20 J.
+
+### P07
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A boat of mass 150 kg floats at rest on still water, and a person of mass 50 kg stands at one end of it. The person walks 4 m along the boat, measured relative to the boat, towards the other end. Ignore any resistance from the water. The distance the boat moves relative to the water is
+A: 1 m
+B: 1.33 m
+C: 3 m
+D: 4 m
+ANS: A
+SOL: No horizontal external force acts, so the centre of mass of person plus boat stays fixed. If the boat moves back by x, the person moves forward by \( 4 - x \) relative to the water: \( 50(4 - x) = 150x \), so \( 200 = 200x \) and \( x = 1 \text{ m} \). 1.33 m comes from treating the 4 m as the person's displacement relative to the water, and 3 m is how far the person actually moves relative to the water.
+
+### P08
+TOPIC: Rotational Motion
+LEVEL: hard
+Q: A light string is wound many times round a uniform solid cylinder of mass m. The free end of the string is tied to a fixed support, and the cylinder is released from rest so that it falls with the string vertical and unwinding without slipping. The tension in the string while the cylinder falls is
+A: \( \frac{mg}{2} \)
+B: \( \frac{2mg}{3} \)
+C: \( \frac{mg}{3} \)
+D: \( mg \)
+ANS: C
+SOL: For the fall, \( mg - T = ma \). The tension supplies the torque about the axis: \( TR = \frac{1}{2}mR^2 \times \frac{a}{R} \), so \( T = \frac{1}{2}ma \). Adding: \( mg = \frac{3}{2}ma \), so \( a = \frac{2g}{3} \) and \( T = \frac{mg}{3} \). \( \frac{2mg}{3} \) mixes up the tension with the result for the acceleration, \( \frac{mg}{2} \) is the answer for a thin ring (moment of inertia \( mR^2 \)), and mg would hold only if the cylinder hung at rest.
+
+### P09
+TOPIC: Gravitation
+LEVEL: easy
+Q: A planet moves round the Sun in an elliptical orbit. At its nearest point it is \( 1.0 \times 10^{11} \text{ m} \) from the Sun and moves at 30 km/s. At its farthest point it is \( 1.5 \times 10^{11} \text{ m} \) from the Sun. Its speed at the farthest point is
+A: 13.3 km/s
+B: 20 km/s
+C: 24.5 km/s
+D: 45 km/s
+ANS: B
+SOL: The angular momentum of the planet about the Sun is conserved (Kepler's second law). At the nearest and farthest points the velocity is perpendicular to the line from the Sun, so \( r_1v_1 = r_2v_2 \), giving \( v_2 = 30 \times \frac{1.0}{1.5} = 20 \text{ km/s} \). The planet is slowest when farthest, so 45 km/s is upside down. 24.5 km/s uses the square root of the distance ratio (as for circular orbits of different radii), and 13.3 km/s uses its square.
+
+### P10
+TOPIC: Gravitation
+LEVEL: medium
+Q: Three particles, each of mass m, are held at rest at the corners of an equilateral triangle of side a, far from all other bodies. G is the gravitational constant. The minimum work that an external agent must do to move them so far apart that they no longer attract one another (ending at rest) is
+A: \( \frac{Gm^2}{a} \)
+B: \( \frac{3Gm^2}{2a} \)
+C: \( \frac{3Gm^2}{a} \)
+D: \( \frac{6Gm^2}{a} \)
+ANS: C
+SOL: There are three pairs, each with potential energy \( -\frac{Gm^2}{a} \), so the total potential energy is \( -\frac{3Gm^2}{a} \). Taking the particles to infinite separation raises it to zero, so the work needed is \( \frac{3Gm^2}{a} \). \( \frac{Gm^2}{a} \) counts only one pair. \( \frac{6Gm^2}{a} \) counts each pair twice (once from each particle). \( \frac{3Gm^2}{2a} \) wrongly brings in a factor \( \frac{1}{2} \), as if the particles were in orbit.
+
+### P11
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: easy
+Q: The bulk modulus of water is \( 2.2 \times 10^9 \text{ Pa} \). The increase in pressure needed to reduce the volume of a sample of water by 0.10% is
+A: \( 2.2 \times 10^5 \text{ Pa} \)
+B: \( 2.2 \times 10^7 \text{ Pa} \)
+C: \( 2.2 \times 10^8 \text{ Pa} \)
+D: \( 2.2 \times 10^6 \text{ Pa} \)
+ANS: D
+SOL: \( B = \frac{\Delta P}{\Delta V / V} \), and 0.10% means \( \frac{\Delta V}{V} = 0.0010 \). So \( \Delta P = 2.2 \times 10^9 \times 1.0 \times 10^{-3} = 2.2 \times 10^6 \text{ Pa} \). Reading 0.10% as 0.10 gives \( 2.2 \times 10^8 \text{ Pa} \), and as 0.01 gives \( 2.2 \times 10^7 \text{ Pa} \); converting a percentage means dividing by 100.
+
+### P12
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: medium
+Q: A long vertical glass capillary tube stands with its lower end in water inside a lift. When the lift is at rest, the water rises 3.0 cm in the tube. The lift now moves upward with a constant acceleration of \( \frac{g}{2} \). The tube is long enough, and the surface tension and angle of contact do not change. The height of the water column in the tube becomes
+A: 2.0 cm
+B: 3.0 cm
+C: 4.5 cm
+D: 6.0 cm
+ANS: A
+SOL: The capillary rise is \( h = \frac{2T \text{ cos } \theta}{r\rho g_{\text{eff}}} \), so h is inversely proportional to the effective gravity. In a lift accelerating upward, \( g_{\text{eff}} = g + \frac{g}{2} = \frac{3g}{2} \), so \( h' = 3.0 \times \frac{2}{3} = 2.0 \text{ cm} \). 4.5 cm multiplies instead of dividing, 6.0 cm uses \( g_{\text{eff}} = \frac{g}{2} \) (correct only for a downward acceleration of \( \frac{g}{2} \)), and 3.0 cm ignores the acceleration.
+
+### P13
+TOPIC: Heat & Thermodynamics
+LEVEL: medium
+Q: One mole of an ideal monatomic gas is mixed with one mole of an ideal diatomic gas whose molecules are rigid (no vibration). The ratio of specific heats \( \gamma = \frac{C_P}{C_V} \) of the mixture is
+A: 1.40
+B: 1.50
+C: 1.53
+D: 1.67
+ANS: B
+SOL: Molar heat capacities add in proportion to the number of moles: \( C_V = \frac{1 \times \frac{3}{2}R + 1 \times \frac{5}{2}R}{2} = 2R \). Then \( C_P = C_V + R = 3R \), and \( \gamma = \frac{3R}{2R} = 1.50 \). 1.53 is the plain average of \( \frac{5}{3} \) and \( \frac{7}{5} \); the values of \( \gamma \) cannot be averaged directly. 1.67 and 1.40 are the values for the two gases separately.
+
+### P14
+TOPIC: Heat & Thermodynamics
+LEVEL: hard
+Q: A pendulum clock has a pendulum whose length is set by a thin brass rod (coefficient of linear expansion \( 2 \times 10^{-5} \) per \( ^\circ\text{C} \)), and it keeps correct time at \( 20^\circ\text{C} \). Treat it as a simple pendulum. When the room is at \( 40^\circ\text{C} \), the clock
+A: gains about 17 s per day
+B: loses about 8.6 s per day
+C: loses about 35 s per day
+D: loses about 17 s per day
+ANS: D
+SOL: The period is \( T = 2\pi\sqrt{\frac{L}{g}} \), so \( \frac{\Delta T}{T} = \frac{1}{2}\frac{\Delta L}{L} = \frac{1}{2}\alpha\Delta\theta = \frac{1}{2} \times 2 \times 10^{-5} \times 20 = 2 \times 10^{-4} \). The rod gets longer, so each swing takes longer and the clock runs slow. In a day (86 400 s) it loses \( 86\,400 \times 2 \times 10^{-4} \approx 17 \text{ s} \). Forgetting the square root (the factor \( \frac{1}{2} \)) gives 35 s; using a factor \( \frac{1}{4} \) in place of \( \frac{1}{2} \) gives 8.6 s; and a longer pendulum makes the clock lose time, not gain it.
+
+### P15
+TOPIC: Oscillations
+LEVEL: easy
+Q: A particle performs simple harmonic motion. Its greatest speed is 0.40 m/s and its greatest acceleration is \( 1.6 \text{ m/s}^2 \). The amplitude of its motion is
+A: 10 cm
+B: 4 cm
+C: 25 cm
+D: 40 cm
+ANS: A
+SOL: The greatest speed is \( A\omega \) and the greatest acceleration is \( A\omega^2 \). Dividing, \( \omega = \frac{1.6}{0.40} = 4 \text{ rad/s} \), so \( A = \frac{0.40}{4} = 0.10 \text{ m} = 10 \text{ cm} \) (equivalently \( A = \frac{v_{\text{max}}^2}{a_{\text{max}}} \)). 4 is the angular frequency, not the amplitude, and 25 cm comes from dividing the speed by the acceleration, which gives \( \frac{1}{\omega} \) in seconds, not a length.
+
+### P16
+TOPIC: Oscillations
+LEVEL: medium
+Q: A uniform wooden cylinder of height 25 cm floats upright in water, with 20 cm of its height below the surface. It is pushed down slightly and released. Ignore the viscosity of the water and any motion of the water, and take \( g = 10 \text{ m/s}^2 \). The period of its small vertical oscillations is about
+A: 0.63 s
+B: 1.26 s
+C: 0.89 s
+D: 0.99 s
+ANS: C
+SOL: If A is the cross-section area, a further depression x adds a buoyant force \( \rho_w A g x \), so the restoring force constant is \( k = \rho_w A g \). By flotation the mass equals the mass of water displaced, \( m = \rho_w A h \) with \( h = 0.20 \text{ m} \). So \( T = 2\pi\sqrt{\frac{m}{k}} = 2\pi\sqrt{\frac{h}{g}} = 2\pi\sqrt{0.02} \approx 0.89 \text{ s} \). Using the full height 25 cm gives 0.99 s; only the submerged depth matters. 0.63 s and 1.26 s come from wrongly halving or doubling h under the root.
+
+### P17
+TOPIC: Waves
+LEVEL: easy
+Q: A wave on a string is described by \( y = 0.05\,\text{sin}(4\pi x - 200\pi t) \), where x and y are in metres and t is in seconds. The speed of the wave is
+A: 0.02 m/s
+B: 50 m/s
+C: 100 m/s
+D: 800 m/s
+ANS: B
+SOL: Comparing with \( y = A\,\text{sin}(kx - \omega t) \): \( k = 4\pi \text{ rad/m} \) and \( \omega = 200\pi \text{ rad/s} \). The wave speed is \( v = \frac{\omega}{k} = \frac{200\pi}{4\pi} = 50 \text{ m/s} \). Check: \( f = 100 \text{ Hz} \) and \( \lambda = \frac{2\pi}{k} = 0.5 \text{ m} \), so \( v = f\lambda = 50 \text{ m/s} \). 100 is the frequency, 0.02 m/s is \( \frac{k}{\omega} \) (the ratio upside down), and 800 multiplies the two coefficients.
+
+### P18
+TOPIC: Waves
+LEVEL: medium
+Q: In a resonance-tube experiment with a tuning fork of frequency 500 Hz, the first resonance is heard when the air column is 16.0 cm long and the second when it is 50.0 cm long. The end correction is the same in both cases. The speed of sound in the air of the tube is
+A: 320 m/s
+B: 333 m/s
+C: 340 m/s
+D: 680 m/s
+ANS: C
+SOL: The two resonating lengths differ by half a wavelength, and the end correction cancels in the difference: \( \frac{\lambda}{2} = 50.0 - 16.0 = 34.0 \text{ cm} \), so \( \lambda = 0.68 \text{ m} \) and \( v = 500 \times 0.68 = 340 \text{ m/s} \). Using \( \lambda = 4l_1 \) gives 320 m/s and \( \lambda = \frac{4l_2}{3} \) gives 333 m/s; both ignore the end correction. 680 m/s takes the difference of lengths as a quarter wavelength.
+
+### P19
+TOPIC: Electrostatics
+LEVEL: easy
+Q: A point charge q is placed at the centre of a closed cubical box in empty space. The electric flux through any one face of the box is
+A: \( \frac{q}{6\epsilon_0} \)
+B: \( \frac{q}{\epsilon_0} \)
+C: \( \frac{q}{8\epsilon_0} \)
+D: zero
+ANS: A
+SOL: By Gauss's law the total flux through the closed cube is \( \frac{q}{\epsilon_0} \). With the charge at the centre, the six faces are placed identically with respect to it, so each face gets one sixth: \( \frac{q}{6\epsilon_0} \). \( \frac{q}{\epsilon_0} \) is the flux through the whole cube, and \( \frac{q}{8\epsilon_0} \) is the total flux through a cube with the charge at one of its corners. The flux is not zero, because all the field lines leave the box outward.
+
+### P20
+TOPIC: Electrostatics
+LEVEL: hard
+Q: Two isolated metal spheres of radii 2 cm and 6 cm stand very far apart compared with their sizes. Some positive charge is given to them, and they are then joined by a long thin conducting wire. Once the charges stop moving, the ratio (surface charge density on the smaller sphere) : (surface charge density on the larger sphere) is
+A: 1 : 9
+B: 1 : 3
+C: 1 : 1
+D: 3 : 1
+ANS: D
+SOL: Joined by a wire, the spheres come to the same potential: \( \frac{kq_1}{r_1} = \frac{kq_2}{r_2} \), so charge is proportional to radius. Surface charge density is \( \sigma = \frac{q}{4\pi r^2} \), which is then proportional to \( \frac{r}{r^2} = \frac{1}{r} \). So \( \frac{\sigma_1}{\sigma_2} = \frac{r_2}{r_1} = \frac{6}{2} = 3 \). 1 : 3 is the ratio of the charges, not of the densities; equal densities would need equal radii; and 1 : 9 assumes equal charges spread over areas in the ratio 1 : 9. This is why charge crowds at sharp points of a conductor.
+
+### P21
+TOPIC: Current Electricity
+LEVEL: easy
+Q: A wire has a resistance of \( 4 \text{ } \Omega \). It is stretched uniformly until its length is three times its original length. Its volume and resistivity do not change. Its new resistance is
+A: \( 12 \text{ } \Omega \)
+B: \( 36 \text{ } \Omega \)
+C: \( 108 \text{ } \Omega \)
+D: \( \frac{4}{3} \text{ } \Omega \)
+ANS: B
+SOL: With the volume fixed, tripling the length cuts the cross-section area to one third. So \( R = \frac{\rho L}{A} \) grows by \( 3 \times 3 = 9 \): the new resistance is \( 9 \times 4 = 36 \text{ } \Omega \). 12 \( \Omega \) forgets that the wire becomes thinner, and 108 \( \Omega \) uses a factor 27 as if the area fell with the square of the length.
+
+### P22
+TOPIC: Current Electricity
+LEVEL: medium
+Q: Two heating coils are used one at a time, each connected alone across the same constant-voltage supply. The first boils a given quantity of water in 12 minutes and the second boils the same quantity in 24 minutes. If both coils are connected in parallel across the same supply, the time to boil the same quantity of water (ignoring heat losses and any change in resistance with temperature) is
+A: 8 minutes
+B: 18 minutes
+C: 36 minutes
+D: 6 minutes
+ANS: A
+SOL: The heat needed is fixed, and the power is \( \frac{V^2}{R} \), so the time is proportional to R. In parallel the powers add: \( \frac{1}{t} = \frac{1}{12} + \frac{1}{24} = \frac{3}{24} \), so \( t = 8 \text{ minutes} \). 36 minutes is the result for the coils in series, 18 minutes is just the average of the two times, and 6 minutes halves the shorter time as if the coils were identical.
+
+### P23
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: A galvanometer has a resistance of \( 40 \text{ } \Omega \) and gives full-scale deflection for a current of 5 mA. To use it as a voltmeter reading up to 10 V, one must connect
+A: \( 2000 \text{ } \Omega \) in series with it
+B: \( 2040 \text{ } \Omega \) in series with it
+C: \( 1960 \text{ } \Omega \) in parallel with it
+D: \( 1960 \text{ } \Omega \) in series with it
+ANS: D
+SOL: A voltmeter needs a high resistance in series. At full scale, 5 mA must flow when 10 V is applied, so the total resistance is \( \frac{10}{0.005} = 2000 \text{ } \Omega \). The galvanometer already supplies \( 40 \text{ } \Omega \), so the series resistor is \( 2000 - 40 = 1960 \text{ } \Omega \). 2000 \( \Omega \) forgets the galvanometer's own resistance, 2040 \( \Omega \) adds it instead of subtracting, and a resistor in parallel (a shunt) is what turns a galvanometer into an ammeter.
+
+### P24
+TOPIC: Electromagnetic Induction
+LEVEL: easy
+Q: The current in a coil of self-inductance 0.25 H falls steadily from 6 A to 2 A in 0.05 s. The magnitude of the emf induced in the coil during this time is
+A: 10 V
+B: 30 V
+C: 20 V
+D: 40 V
+ANS: C
+SOL: \( |e| = L\frac{\Delta I}{\Delta t} = 0.25 \times \frac{6 - 2}{0.05} = 0.25 \times 80 = 20 \text{ V} \). The emf depends on the change in current (4 A), not on the starting value (6 A gives 30 V), the final value (2 A gives 10 V) or the sum of the two (8 A gives 40 V).
+
+### P25
+TOPIC: Electromagnetic Induction
+LEVEL: medium
+Q: A resistor of \( 30 \text{ } \Omega \) and an inductor of reactance \( 40 \text{ } \Omega \) (at the supply frequency, with negligible resistance) are connected in series across an AC supply of rms voltage 200 V. The average power drawn from the supply is
+A: 480 W
+B: 640 W
+C: 800 W
+D: 1333 W
+ANS: A
+SOL: The impedance is \( Z = \sqrt{30^2 + 40^2} = 50 \text{ } \Omega \), so \( I_{\text{rms}} = \frac{200}{50} = 4 \text{ A} \). Only the resistor uses power: \( P = I_{\text{rms}}^2 R = 16 \times 30 = 480 \text{ W} \) (equivalently \( V_{\text{rms}}I_{\text{rms}}\,\text{cos } \phi = 800 \times 0.6 \)). 800 W leaves out the power factor, 640 W uses the reactance in place of the resistance (an ideal inductor takes no average power), and 1333 W is \( \frac{V^2}{R} \), which ignores the inductor altogether.
+
+### P26
+TOPIC: Optics
+LEVEL: easy
+Q: An object is placed 15 cm in front of a concave mirror of focal length 10 cm. The image formed is
+A: 6 cm in front of the mirror, real, inverted and diminished
+B: 30 cm in front of the mirror, real, inverted and twice the size of the object
+C: 30 cm behind the mirror, virtual, erect and twice the size of the object
+D: 6 cm behind the mirror, virtual, erect and diminished
+ANS: B
+SOL: With the sign convention that distances in front of the mirror are negative: \( u = -15 \text{ cm} \), \( f = -10 \text{ cm} \). \( \frac{1}{v} = \frac{1}{f} - \frac{1}{u} = -\frac{1}{10} + \frac{1}{15} = -\frac{1}{30} \), so \( v = -30 \text{ cm} \): a real image 30 cm in front. The magnification \( m = -\frac{v}{u} = -2 \): inverted and twice the size. The object is between F and 2F, so the image lies beyond 2F. A sign slip (adding \( \frac{1}{10} \) and \( \frac{1}{15} \)) gives 6 cm.
+
+### P27
+TOPIC: Optics
+LEVEL: medium
+Q: In a Young's double-slit experiment using light of wavelength 600 nm, one slit is covered by a thin transparent sheet of refractive index 1.5. The central bright fringe moves to the position where the fifth bright fringe (counted from the centre) was before the sheet was put in. The thickness of the sheet is
+A: \( 2.0 \text{ } \mu\text{m} \)
+B: \( 3.0 \text{ } \mu\text{m} \)
+C: \( 9.0 \text{ } \mu\text{m} \)
+D: \( 6.0 \text{ } \mu\text{m} \)
+ANS: D
+SOL: A sheet of thickness t adds an extra optical path \( (\mu - 1)t \). A shift of five fringes means this extra path equals \( 5\lambda \): \( 0.5t = 5 \times 600 \text{ nm} = 3000 \text{ nm} \), so \( t = 6.0 \text{ } \mu\text{m} \). 3.0 \( \mu \)m forgets to divide by \( (\mu - 1) \), 2.0 \( \mu \)m divides by \( \mu \) instead of \( (\mu - 1) \), and 9.0 \( \mu \)m uses \( \mu t \) as the extra path (the sheet only replaces air, which already had path t).
+
+### P28
+TOPIC: Modern Physics
+LEVEL: medium
+Q: The nucleus \( ^{238}_{92}\text{U} \) decays through a series of alpha and beta-minus decays to the stable nucleus \( ^{206}_{82}\text{Pb} \). The numbers of alpha particles and beta-minus particles emitted are
+A: 8 alpha and 6 beta-minus
+B: 8 alpha and 10 beta-minus
+C: 6 alpha and 8 beta-minus
+D: 10 alpha and 6 beta-minus
+ANS: A
+SOL: Only alpha decay changes the mass number, each time by 4: \( \frac{238 - 206}{4} = 8 \) alpha particles. These 8 alpha decays lower the atomic number by 16, to \( 92 - 16 = 76 \). Each beta-minus decay raises it by 1, so reaching 82 needs \( 82 - 76 = 6 \) beta-minus decays. 10 is the overall drop in atomic number (92 to 82), not the number of beta decays.
+
+### P29
+TOPIC: Modern Physics
+LEVEL: medium
+Q: In the Bohr model of the hydrogen atom, the time the electron takes to go once round its orbit in the state n = 2, divided by the time it takes in the ground state n = 1, is
+A: 2
+B: 4
+C: 8
+D: 16
+ANS: C
+SOL: In the Bohr model the radius is proportional to \( n^2 \) and the speed to \( \frac{1}{n} \). The period \( T = \frac{2\pi r}{v} \) is therefore proportional to \( n^3 \), giving \( 2^3 = 8 \). 4 is the ratio of the radii only, forgetting that the electron also moves more slowly in the outer orbit; 2 is the ratio of the speeds (upside down).
+
+### P30
+TOPIC: Electronic Devices
+LEVEL: easy
+Q: A crystal of pure silicon is doped with a small amount of phosphorus, which is pentavalent. The doped crystal, taken as a whole, is
+A: negatively charged, with electrons as the majority carriers
+B: electrically neutral, with electrons as the majority carriers
+C: electrically neutral, with holes as the majority carriers
+D: positively charged, with holes as the majority carriers
+ANS: B
+SOL: Each phosphorus atom gives one free electron to the crystal and becomes a fixed positive ion, so the material is n-type with electrons as the majority carriers. Every extra electron is matched by a positive donor ion, and the atoms that were added were neutral, so the crystal as a whole stays electrically neutral. Calling it negatively charged confuses having extra free electrons with having a net charge; holes are the majority carriers in p-type material, made with a trivalent dopant.
+
+### PB1
+TOPIC: Rotational Motion
+LEVEL: hard
+Q: A uniform solid sphere of mass m rests on a rough horizontal floor. A steady horizontal force F is applied at its centre, and the sphere rolls without slipping. The friction force that the floor exerts on the sphere is
+A: zero, because the sphere rolls without slipping
+B: \( \frac{2F}{7} \), in the direction of F
+C: \( \frac{5F}{7} \), opposite to F
+D: \( \frac{2F}{7} \), opposite to F
+ANS: D
+SOL: Take friction f opposite to F. Translation: \( F - f = ma \). Rotation about the centre: \( fR = \frac{2}{5}mR^2 \times \frac{a}{R} \), so \( f = \frac{2}{5}ma \). Adding: \( F = \frac{7}{5}ma \), so \( a = \frac{5F}{7m} \) and \( f = \frac{2F}{7} \); it comes out positive, so friction does act opposite to F. Friction is needed here because F, acting through the centre, gives no torque; only friction can spin the sphere up. \( \frac{5F}{7} \) is ma, the net force, not the friction. Friction is zero in rolling only when no other force tries to make the contact point slip.
+
+### PB2
+TOPIC: Magnetic Effect of Current
+LEVEL: hard
+Q: A long wire is bent into a hairpin shape: two very long straight parallel parts, a distance 2r apart, joined at one end by a semicircle of radius r. A current I flows through it. The straight parts begin exactly where the semicircle ends. The magnitude of the magnetic field at the centre of the semicircle is
+A: \( \frac{\mu_0 I}{4r} \)
+B: \( \frac{\mu_0 I(\pi + 2)}{4\pi r} \)
+C: \( \frac{\mu_0 I(\pi - 2)}{4\pi r} \)
+D: \( \frac{\mu_0 I(\pi + 4)}{4\pi r} \)
+ANS: B
+SOL: The semicircle gives half the field of a full loop: \( \frac{\mu_0 I}{4r} \). Each straight part is a semi-infinite wire ending level with the centre, at perpendicular distance r, so each gives half the field of an infinite wire: \( \frac{\mu_0 I}{4\pi r} \). The current goes out along one straight part and back along the other, and by the right-hand rule all three fields at the centre point the same way. Total: \( \frac{\mu_0 I}{4r} + \frac{2\mu_0 I}{4\pi r} = \frac{\mu_0 I(\pi + 2)}{4\pi r} \). Treating each straight part as infinitely long in both directions gives option D, subtracting the straight parts gives C, and A counts only the semicircle.
+
+### PB3
+TOPIC: Electromagnetic Induction
+LEVEL: hard
+Q: A fixed horizontal ring of copper wire forms a closed loop. A bar magnet, held vertically above the ring on its axis, is released from rest and falls along the axis, passing through the ring. Ignore air resistance. Compared with g, the acceleration of the magnet is
+A: equal to g all the time, because copper is not magnetic
+B: less than g while it approaches the ring, and greater than g after it has passed through
+C: less than g both while it approaches the ring and after it has passed through
+D: greater than g while it approaches the ring, and less than g after it has passed through
+ANS: C
+SOL: The changing flux induces a current in the ring, and by Lenz's law this current always opposes the relative motion. While the magnet approaches, the ring repels it; after it has passed through, the ring attracts it back. Both forces point upward, so the acceleration is less than g in both stages (it equals g only at the instant the flux stops changing, when the magnet's middle is in the ring). The induced current is caused by the change in flux, so copper being non-magnetic does not matter. Option B wrongly expects the ring to pull the receding magnet onward; that would create energy from nowhere.
