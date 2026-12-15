@@ -1,0 +1,34 @@
+# BitsatPrep
+
+> Free BITSAT practice site for 2027 aspirants: 5 full-length BITSAT mock tests on the real pattern (130 questions, 3 hours, +3/−1, 12 bonus questions), with instant analysis after each test, a mistake notebook and topic-wise practice. No login, no fee, no paid plan. Run by a BITS Pilani alumnus. Independent: not affiliated with BITS Pilani. Questions are original, not past BITSAT papers.
+
+Facts on this site come from the official BITSAT-2026 brochure and the official BITS cutoff list for 2026-27 (admissions.bits-pilani.ac.in). As of 15 December 2026, BITS had not published the BITSAT-2027 brochure or 2027 dates.
+
+## Practice (free, no login)
+
+- [BITSAT Mock Test 1](https://bitsatprep.com/test.html?mock=mock-1): full 130-question mock, 3-hour timer, bonus round, analysis
+- [BITSAT Mock Test 2](https://bitsatprep.com/test.html?mock=mock-2)
+- [BITSAT Mock Test 3](https://bitsatprep.com/test.html?mock=mock-3)
+- [BITSAT Mock Test 4](https://bitsatprep.com/test.html?mock=mock-4)
+- [BITSAT Mock Test 5](https://bitsatprep.com/test.html?mock=mock-5)
+- [Topic-wise practice](https://bitsatprep.com/practice.html): 710 questions with solutions, grouped into 70 topics
+
+## Guides
+
+- [BITSAT syllabus 2027](https://bitsatprep.com/bitsat-syllabus.html): every official unit (Physics 18, Chemistry 14, Mathematics 12, English Proficiency, Logical Reasoning), subject weightage; BITS publishes no chapter-wise weightage
+- [BITSAT exam pattern and marking scheme](https://bitsatprep.com/bitsat-exam-pattern.html): 130 questions, 390 marks, +3/−1, how the 12 bonus questions work
+- [BITSAT cutoff 2026-27 and what is a good score](https://bitsatprep.com/bitsat-cutoff.html): official closing scores for every programme at Pilani, Goa and Hyderabad
+- [BITSAT 2027 dates and registration](https://bitsatprep.com/bitsat-2027-dates.html): only officially announced dates, with last year's timeline
+- [How to prepare for BITSAT](https://bitsatprep.com/bitsat-preparation-strategy.html): a plan built on mock tests and analysis
+- [BITSAT 30-day and 60-day study plan](https://bitsatprep.com/bitsat-study-plan.html)
+- [How to analyse a BITSAT mock test](https://bitsatprep.com/how-to-analyse-a-mock-test.html)
+
+## Key numbers (BITSAT-2026 brochure and official 2026-27 cutoffs)
+
+- Paper: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20, Mathematics 40 (Biology for B.Pharm) = 130 questions, 390 marks, 3 hours
+- Marking: +3 correct, −1 wrong, 0 blank; 12 bonus questions only after answering all 130, same marking, no extra time
+- Cutoffs 2026-27, B.E. Computer Science: Pilani 308, Goa 274, Hyderabad 272 (out of 390). Lowest on the list: 200 (B. Pharm)
+
+## About
+
+- [About BitsatPrep](https://bitsatprep.com/about.html)
