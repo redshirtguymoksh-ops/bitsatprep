@@ -417,3 +417,19 @@ button.ropt:hover { border-color: #b9b19f; }
 
 .katex { font-size: 1.06em; }
 @media print { .site-header, .site-footer, .filters, .btn { display: none !important; } body { background: #fff; } }
+
+/* Campus illustrations */
+.campus { padding: 0; overflow: hidden; }
+.campus picture, .campus img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 670; background: var(--paper); }
+.campus .campus-body { padding: 14px 18px 18px; border-top: 1px solid var(--line-2); }
+.campus h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.campus p { margin: 0; }
+.campus-credit { margin-top: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .campus img { transition: transform .6s ease; }
+  .campus:hover img { transform: scale(1.03); }
+}
+.campus-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.campus-strip .campus-body { padding: 8px 10px 10px; }
+.campus-strip .campus-body p { display: none; }
+.campus-strip .campus h3 { font-size: .9rem; margin: 0; }
