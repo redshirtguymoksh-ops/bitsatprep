@@ -81,16 +81,50 @@ Only copy dates from the official BITS site or brochure, never from news sites.
 
 Search for `bitsatmocktest.com` and `BitsatMockTest` in `public/*.html`, `public/robots.txt` and `public/sitemap.xml`, and replace them.
 
-## Put it live
+## Where it is live
 
-**Quickest (site only, no AI):** go to https://app.netlify.com/drop and drag the `public` folder onto the page. You get a free `something.netlify.app` address in about a minute.
+The site is hosted free on **GitHub Pages**.
 
-**Full (site + AI helper):** deploy this whole folder as a Netlify project. Netlify reads `netlify.toml`, publishes `public/` and builds the AI helper.
+- Project on GitHub: https://github.com/redshirtguymoksh-ops/bitsatprep
+- Live site: https://redshirtguymoksh-ops.github.io/bitsatprep/
 
-After it is live:
+How it is set up: the `main` branch holds the whole project. The `gh-pages` branch holds only the contents of `public/`, and that is what GitHub Pages shows.
 
-1. Buy the domain and connect it in Netlify under Domain management.
-2. Add the site to Google Search Console and submit `https://www.bitsatmocktest.com/sitemap.xml`.
+### Publish a change
+
+After editing and checking a page, run these from this folder. The first saves the change, the second sends the project to GitHub, and the third updates the live site (about a minute).
+
+```bash
+git add -A && git commit -m "Describe the change"
+```
+
+```bash
+git push
+```
+
+```bash
+git subtree push --prefix public origin gh-pages
+```
+
+### Work on it in a new Claude session
+
+Ask Claude to download the project:
+
+```bash
+git clone https://github.com/redshirtguymoksh-ops/bitsatprep.git
+```
+
+### Connect the domain
+
+1. Buy the domain.
+2. In the repository's Settings → Pages, set the custom domain. This adds a `CNAME` file to `gh-pages`. Also add the same `CNAME` file to `public/`, or the next publish removes it.
+3. In the domain's DNS settings, add four **A** records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a **CNAME** for `www` pointing to `redshirtguymoksh-ops.github.io`.
+4. When GitHub shows the domain is working, tick **Enforce HTTPS**.
+5. Add the site to Google Search Console and submit `/sitemap.xml`.
+
+### Other hosts
+
+The site is plain files, so it also runs anywhere else: `netlify.toml` is ready for Netlify (the only host where the AI helper runs) and `vercel.json` for Vercel.
 
 ## The AI helper (optional, off by default)
 
