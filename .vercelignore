@@ -1,0 +1,13 @@
+# Only the website (public/) and vercel.json need to go to Vercel.
+# The question sources, tools and the Netlify-only AI helper stay on this computer.
+content/
+tools/
+server-data/
+netlify/
+node_modules/
+netlify.toml
+package.json
+package-lock.json
+seo-keywords.md
+README.md
+.claude/

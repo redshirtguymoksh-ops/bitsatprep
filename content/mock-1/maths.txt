@@ -1,0 +1,472 @@
+### M01
+TOPIC: Complex Numbers
+LEVEL: easy
+Q: If a complex number \( z \) satisfies \( z + 2\bar{z} = 9 - 4i \), then \( |z| \) equals
+A: \( \sqrt{97} \)
+B: \( \dfrac{\sqrt{97}}{3} \)
+C: \( 5 \)
+D: \( 7 \)
+ANS: C
+SOL: Let \( z = x + iy \), so \( \bar{z} = x - iy \) and \( z + 2\bar{z} = 3x - iy \). Comparing with \( 9 - 4i \) gives \( 3x = 9 \) and \( -y = -4 \), so \( x = 3 \) and \( y = 4 \). Hence \( |z| = \sqrt{9 + 16} = 5 \). Trap: treating \( \bar{z} \) as if it were \( z \) gives \( 3z = 9 - 4i \) and the wrong value \( \frac{\sqrt{97}}{3} \).
+
+### M02
+TOPIC: Complex Numbers
+LEVEL: medium
+Q: The least positive integer \( n \) for which \( \left( \dfrac{\sqrt{3} + i}{1 - i} \right)^{n} \) is purely imaginary is
+A: \( 4 \)
+B: \( 6 \)
+C: \( 12 \)
+D: \( 24 \)
+ANS: B
+SOL: In polar form \( \sqrt{3} + i \) has modulus \( 2 \) and argument \( \frac{\pi}{6} \), while \( 1 - i \) has modulus \( \sqrt{2} \) and argument \( -\frac{\pi}{4} \). So the fraction has modulus \( \sqrt{2} \) and argument \( \frac{\pi}{6} + \frac{\pi}{4} = \frac{5\pi}{12} \), and its \( n \)th power has argument \( \frac{5n\pi}{12} \). The power is purely imaginary when this is an odd multiple of \( \frac{\pi}{2} \), that is when \( 5n \) is 6 times an odd number, and the smallest such \( n \) is 6. Check: the 6th power is \( (\sqrt{2})^{6}\left(\cos\frac{5\pi}{2} + i\sin\frac{5\pi}{2}\right) = 8i \). Trap: \( n = 12 \) makes the number real (it equals \( -64 \)), not purely imaginary.
+
+### M03
+TOPIC: Quadratic Equations
+LEVEL: medium
+Q: If \( \alpha \) and \( \beta \) are the roots of \( 2x^2 - 6x + 1 = 0 \), then the quadratic equation whose roots are \( \alpha + \dfrac{1}{\beta} \) and \( \beta + \dfrac{1}{\alpha} \) is
+A: \( 2x^2 - 9x + 9 = 0 \)
+B: \( x^2 - 9x + 9 = 0 \)
+C: \( 2x^2 + 18x + 9 = 0 \)
+D: \( 2x^2 - 18x + 9 = 0 \)
+ANS: D
+SOL: Here \( \alpha + \beta = 3 \) and \( \alpha\beta = \frac{1}{2} \). Sum of the new roots is \( (\alpha + \beta) + \frac{\alpha + \beta}{\alpha\beta} = 3 + 6 = 9 \). Product of the new roots is \( \alpha\beta + 2 + \frac{1}{\alpha\beta} = \frac{1}{2} + 2 + 2 = \frac{9}{2} \). The equation is \( x^2 - 9x + \frac{9}{2} = 0 \), that is \( 2x^2 - 18x + 9 = 0 \). Trap: when clearing the fraction every term must be multiplied by 2, not only the constant term.
+
+### M04
+TOPIC: Quadratic Equations
+LEVEL: easy
+Q: The number of integer values of \( m \) for which \( x^2 + 2mx + (7m - 10) \) is positive for every real \( x \) is
+A: \( 2 \)
+B: \( 3 \)
+C: \( 4 \)
+D: \( 6 \)
+ANS: A
+SOL: The coefficient of \( x^2 \) is positive, so the expression is positive for all real \( x \) exactly when its discriminant is negative: \( 4m^2 - 4(7m - 10) < 0 \). This gives \( m^2 - 7m + 10 < 0 \), that is \( (m - 2)(m - 5) < 0 \), so \( 2 < m < 5 \). The only integers are \( m = 3 \) and \( m = 4 \), so there are 2 values. Trap: at \( m = 2 \) or \( m = 5 \) the expression becomes zero for one value of \( x \), so the end points are not allowed (counting them gives 4).
+
+### M05
+TOPIC: Sequences & Series
+LEVEL: easy
+Q: In an arithmetic progression the 4th term is 11 and the 10th term is 29. The sum of its first 15 terms is
+A: \( 330 \)
+B: \( 345 \)
+C: \( 360 \)
+D: \( 315 \)
+ANS: B
+SOL: From \( a + 3d = 11 \) and \( a + 9d = 29 \) we get \( 6d = 18 \), so \( d = 3 \) and \( a = 2 \). Then \( S_{15} = \frac{15}{2}\left(2a + 14d\right) = \frac{15}{2}(4 + 42) = 345 \). Quick check: the middle (8th) term is \( a + 7d = 23 \), and \( S_{15} = 15 \times 23 = 345 \).
+
+### M06
+TOPIC: Sequences & Series
+LEVEL: medium
+Q: The positive numbers \( x \) and \( y \) are such that \( 2, x, y \) are in arithmetic progression and \( x, y, 9 \) are in geometric progression. Then \( x + y \) equals
+A: \( 10 \)
+B: \( 8 \)
+C: \( 12 \)
+D: \( 15 \)
+ANS: A
+SOL: From the AP, \( 2x = 2 + y \), so \( y = 2x - 2 \). From the GP, \( y^2 = 9x \), so \( (2x - 2)^2 = 9x \), that is \( 4x^2 - 17x + 4 = 0 \), giving \( x = 4 \) or \( x = \frac{1}{4} \). For \( x = \frac{1}{4} \) we get \( y = -\frac{3}{2} \), which is not positive, so it is rejected. Hence \( x = 4 \), \( y = 6 \) (check: 2, 4, 6 is an AP and 4, 6, 9 is a GP), and \( x + y = 10 \).
+
+### M07
+TOPIC: Permutations & Combinations
+LEVEL: easy
+Q: A quiz team of 5 students is to be chosen from 6 girls and 5 boys so that the team has at least 2 girls and at least 2 boys. The number of ways of choosing the team is
+A: \( 200 \)
+B: \( 462 \)
+C: \( 1050 \)
+D: \( 350 \)
+ANS: D
+SOL: Only two make-ups are possible: 2 girls with 3 boys, or 3 girls with 2 boys. Number of ways \( = \binom{6}{2}\binom{5}{3} + \binom{6}{3}\binom{5}{2} = 15 \times 10 + 20 \times 10 = 350 \). Trap: choosing 2 girls, 2 boys and then any 1 of the remaining 7 students gives \( 15 \times 10 \times 7 = 1050 \), which counts the same team more than once.
+
+### M08
+TOPIC: Permutations & Combinations
+LEVEL: hard
+Q: The number of arrangements of all six letters of the word COFFEE in which no two identical letters are next to each other is
+A: \( 60 \)
+B: \( 120 \)
+C: \( 84 \)
+D: \( 96 \)
+ANS: C
+SOL: Total arrangements \( = \frac{6!}{2! \times 2!} = 180 \). Arrangements with the two F's together \( = \frac{5!}{2!} = 60 \), with the two E's together \( = 60 \), and with both pairs together \( = 4! = 24 \). So arrangements with at least one identical pair together \( = 60 + 60 - 24 = 96 \), and the required number is \( 180 - 96 = 84 \). Trap: subtracting \( 60 + 60 \) without adding back the 24 gives 60, and 96 is the number of arrangements that are NOT wanted.
+
+### M09
+TOPIC: Binomial Theorem
+LEVEL: medium
+Q: In the expansion of \( (1 + 2x)^6 \), the sum of the coefficients of all the odd powers of \( x \) is
+A: \( 364 \)
+B: \( 365 \)
+C: \( 728 \)
+D: \( 729 \)
+ANS: A
+SOL: Let \( f(x) = (1 + 2x)^6 \). Then \( f(1) = 3^6 = 729 \) is the sum of all the coefficients, and \( f(-1) = (-1)^6 = 1 \) is the sum of the even-power coefficients minus the sum of the odd-power coefficients. So the odd-power sum is \( \frac{f(1) - f(-1)}{2} = \frac{729 - 1}{2} = 364 \). Trap: \( \frac{729 + 1}{2} = 365 \) is the sum for the even powers.
+
+### M10
+TOPIC: Matrices & Determinants
+LEVEL: medium
+Q: If \( A \) is a \( 3 \times 3 \) matrix with \( |A| = 4 \), then \( |\mathrm{adj}(2A)| \) equals
+A: \( 64 \)
+B: \( 128 \)
+C: \( 256 \)
+D: \( 1024 \)
+ANS: D
+SOL: For any \( 3 \times 3 \) matrix \( M \), \( |\mathrm{adj}(M)| = |M|^2 \). Here \( |2A| = 2^3 |A| = 32 \), so \( |\mathrm{adj}(2A)| = 32^2 = 1024 \). Trap: taking \( |2A| = 2|A| = 8 \) gives 64, but a scalar comes out of a \( 3 \times 3 \) determinant as \( 2^3 \), once for each row.
+
+### M11
+TOPIC: Matrices & Determinants
+LEVEL: easy
+Q: Let \( A = \begin{bmatrix} 1 & 2 \\ 3 & 5 \end{bmatrix} \) and let \( I \) be the \( 2 \times 2 \) identity matrix. If \( A^2 = pA + qI \) for real numbers \( p \) and \( q \), then \( p + q \) equals
+A: \( 5 \)
+B: \( 7 \)
+C: \( 11 \)
+D: \( 1 \)
+ANS: B
+SOL: Multiplying, \( A^2 = \begin{bmatrix} 7 & 12 \\ 18 & 31 \end{bmatrix} \), and \( pA + qI = \begin{bmatrix} p + q & 2p \\ 3p & 5p + q \end{bmatrix} \). Comparing entries, \( 2p = 12 \) gives \( p = 6 \), and the top-left entry gives \( p + q = 7 \), so \( q = 1 \) (check: \( 5p + q = 31 \)). Hence \( p + q = 7 \). Trap: using \( A^2 = (\text{trace})A - |A|I \) with \( |A| \) taken as \( +1 \) instead of \( -1 \) gives \( q = -1 \) and the wrong answer 5.
+
+### M12
+TOPIC: Matrices & Determinants
+LEVEL: medium
+Q: The system of equations \( x + 2y + z = 4 \), \( 2x + y + 3z = 5 \), \( 3x + 3y + kz = m \) has infinitely many solutions. Then \( k + m \) equals
+A: \( 9 \)
+B: \( 11 \)
+C: \( 13 \)
+D: \( 5 \)
+ANS: C
+SOL: The coefficient determinant is \( \begin{vmatrix} 1 & 2 & 1 \\ 2 & 1 & 3 \\ 3 & 3 & k \end{vmatrix} = 12 - 3k \), which must be zero, so \( k = 4 \). With \( k = 4 \) the left side of the third equation is the sum of the left sides of the first two, so the system is consistent only if \( m = 4 + 5 = 9 \). Then there are infinitely many solutions and \( k + m = 13 \). Note that \( k = 4 \) with \( m \ne 9 \) gives no solution at all, so the value of \( m \) matters.
+
+### M13
+TOPIC: Sets, Relations & Functions
+LEVEL: easy
+Q: In a hostel of 60 students, 35 play chess, 28 play carrom and 9 play neither game. The number of students who play exactly one of the two games is
+A: \( 39 \)
+B: \( 51 \)
+C: \( 12 \)
+D: \( 27 \)
+ANS: A
+SOL: Students who play at least one game \( = 60 - 9 = 51 \). Students who play both \( = 35 + 28 - 51 = 12 \). Students who play exactly one \( = 51 - 12 = 39 \). Trap: 51 counts "at least one game", which still includes the 12 students who play both.
+
+### M14
+TOPIC: Sets, Relations & Functions
+LEVEL: medium
+Q: The domain of the real-valued function \( f(x) = \sqrt{\log_{0.5}\left(x^2 - 3\right)} \) is
+A: \( (\sqrt{3}, 2] \)
+B: \( [-2, -\sqrt{3}) \cup (\sqrt{3}, 2] \)
+C: \( (-\infty, -2] \cup [2, \infty) \)
+D: \( (-\infty, -\sqrt{3}) \cup (\sqrt{3}, \infty) \)
+ANS: B
+SOL: Two conditions are needed: \( x^2 - 3 > 0 \) for the logarithm, and \( \log_{0.5}\left(x^2 - 3\right) \ge 0 \) for the square root. Because the base 0.5 is less than 1, the logarithm is non-negative exactly when \( x^2 - 3 \le 1 \). So \( 3 < x^2 \le 4 \), that is \( \sqrt{3} < |x| \le 2 \), which is \( [-2, -\sqrt{3}) \cup (\sqrt{3}, 2] \). Trap: forgetting to reverse the inequality for a base below 1 gives \( x^2 \ge 4 \), and forgetting the negative values of \( x \) gives only \( (\sqrt{3}, 2] \).
+
+### M15
+TOPIC: Trigonometry
+LEVEL: easy
+Q: In a triangle \( ABC \), the sides opposite to the angles \( A \), \( B \), \( C \) are \( a = 7 \), \( b = 8 \) and \( c = 13 \). The angle \( C \) equals
+A: \( \dfrac{\pi}{3} \)
+B: \( \dfrac{5\pi}{6} \)
+C: \( \dfrac{2\pi}{3} \)
+D: \( \dfrac{3\pi}{4} \)
+ANS: C
+SOL: By the cosine rule, \( \cos C = \frac{a^2 + b^2 - c^2}{2ab} = \frac{49 + 64 - 169}{112} = -\frac{1}{2} \). Since \( C \) lies between \( 0 \) and \( \pi \), \( C = \frac{2\pi}{3} \). Trap: dropping the minus sign gives \( \frac{\pi}{3} \); a negative cosine means the angle is obtuse.
+
+### M16
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The number of solutions of the equation \( \sin 3x = \sin x \) in the interval \( [0, 2\pi] \) is
+A: \( 4 \)
+B: \( 5 \)
+C: \( 6 \)
+D: \( 7 \)
+ANS: D
+SOL: Write \( \sin 3x - \sin x = 2\cos 2x \sin x = 0 \). From \( \sin x = 0 \) we get \( x = 0, \pi, 2\pi \), which is 3 solutions because both end points belong to the interval. From \( \cos 2x = 0 \) we get \( x = \frac{\pi}{4}, \frac{3\pi}{4}, \frac{5\pi}{4}, \frac{7\pi}{4} \), which is 4 more. Total \( = 7 \). Trap: cancelling \( \sin x \) from both sides loses three solutions (answer 4), and leaving out the end points \( 0 \) and \( 2\pi \) gives 5.
+
+### M17
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The value of \( \tan^{-1}\left(\tan\dfrac{5\pi}{7}\right) + \cos^{-1}\left(\cos\dfrac{9\pi}{7}\right) \) is
+A: \( 2\pi \)
+B: \( \pi \)
+C: \( \dfrac{3\pi}{7} \)
+D: \( \dfrac{10\pi}{7} \)
+ANS: C
+SOL: \( \tan^{-1} \) only takes values between \( -\frac{\pi}{2} \) and \( \frac{\pi}{2} \); since \( \tan\frac{5\pi}{7} = \tan\left(\frac{5\pi}{7} - \pi\right) \), the first term is \( -\frac{2\pi}{7} \). \( \cos^{-1} \) only takes values in \( [0, \pi] \); since \( \cos\frac{9\pi}{7} = \cos\left(2\pi - \frac{9\pi}{7}\right) = \cos\frac{5\pi}{7} \), the second term is \( \frac{5\pi}{7} \). The sum is \( -\frac{2\pi}{7} + \frac{5\pi}{7} = \frac{3\pi}{7} \). Trap: simply cancelling the functions gives \( \frac{5\pi}{7} + \frac{9\pi}{7} = 2\pi \), which ignores the principal value ranges.
+
+### M18
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The image (mirror reflection) of the point \( (5, -3) \) in the line \( 2x - y + 2 = 0 \) is
+A: \( (-7, 3) \)
+B: \( (-1, 0) \)
+C: \( (-7, -3) \)
+D: \( (-5, 3) \)
+ANS: A
+SOL: Let \( (h, k) \) be the foot of the perpendicular from \( (5, -3) \) to the line. Then \( \frac{h - 5}{2} = \frac{k + 3}{-1} = -\frac{2(5) - (-3) + 2}{2^2 + 1^2} = -3 \), so the foot is \( (-1, 0) \). The foot is the midpoint of the point and its image, so the image is \( (2(-1) - 5, 2(0) + 3) = (-7, 3) \). Trap: \( (-1, 0) \) is only the foot of the perpendicular, not the image.
+
+### M19
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The length of the chord cut off by the line \( 3x + 4y = 26 \) on the circle \( x^2 + y^2 - 2x - 4y - 20 = 0 \) is
+A: \( 4 \)
+B: \( 6 \)
+C: \( 10 \)
+D: \( 8 \)
+ANS: D
+SOL: The centre is \( (1, 2) \) and the radius is \( \sqrt{1 + 4 + 20} = 5 \). The distance of the centre from the line is \( \frac{|3 + 8 - 26|}{5} = 3 \). Half the chord is \( \sqrt{5^2 - 3^2} = 4 \), so the chord length is 8. Trap: 4 is only half the chord, and 10 would be the diameter, which needs the line to pass through the centre.
+
+### M20
+TOPIC: Straight Lines & Circles
+LEVEL: medium
+Q: Tangents are drawn from the point \( P(5, 5) \) to the circle \( x^2 + y^2 - 4x - 2y - 4 = 0 \), touching it at \( A \) and \( B \). The length of the chord of contact \( AB \) is
+A: \( \dfrac{12}{5} \)
+B: \( \dfrac{24}{5} \)
+C: \( 4 \)
+D: \( 5 \)
+ANS: B
+SOL: The centre is \( O(2, 1) \), the radius is \( r = \sqrt{4 + 1 + 4} = 3 \), and \( OP = \sqrt{3^2 + 4^2} = 5 \). The tangent length is \( PA = \sqrt{OP^2 - r^2} = 4 \). Triangle \( OAP \) is right-angled at \( A \), and half of \( AB \) is its height on the side \( OP \): \( \frac{AB}{2} = \frac{r \times PA}{OP} = \frac{12}{5} \). So \( AB = \frac{24}{5} \). Trap: 4 is the length of each tangent, and \( \frac{12}{5} \) is only half the chord.
+
+### M21
+TOPIC: Conic Sections
+LEVEL: medium
+Q: The foci of the ellipse \( 16x^2 + 25y^2 + 32x - 100y - 284 = 0 \) are
+A: \( (3, 0) \) and \( (-3, 0) \)
+B: \( (-1, 5) \) and \( (-1, -1) \)
+C: \( (4, 2) \) and \( (-6, 2) \)
+D: \( (2, 2) \) and \( (-4, 2) \)
+ANS: D
+SOL: Completing the squares, \( 16(x + 1)^2 + 25(y - 2)^2 = 284 + 16 + 100 = 400 \), that is \( \frac{(x + 1)^2}{25} + \frac{(y - 2)^2}{16} = 1 \). The centre is \( (-1, 2) \), \( a^2 = 25 \), \( b^2 = 16 \), and the major axis is parallel to the x-axis. The distance from the centre to each focus is \( c = \sqrt{25 - 16} = 3 \), so the foci are \( (-1 + 3, 2) \) and \( (-1 - 3, 2) \), that is \( (2, 2) \) and \( (-4, 2) \). Trap: \( (4, 2) \) and \( (-6, 2) \) are the vertices (using \( a = 5 \) instead of \( c = 3 \)), and \( (3, 0) \), \( (-3, 0) \) forget that the centre has shifted.
+
+### M22
+TOPIC: Conic Sections
+LEVEL: medium
+Q: A focal chord of the parabola \( y^2 = 12x \) has one end at the point \( (12, 12) \). The length of this chord is
+A: \( \dfrac{75}{4} \)
+B: \( 15 \)
+C: \( \dfrac{15}{4} \)
+D: \( \dfrac{51}{4} \)
+ANS: A
+SOL: Here \( 4a = 12 \), so \( a = 3 \) and the focus is \( (3, 0) \). Writing the given end as \( (at^2, 2at) = (3t^2, 6t) \) gives \( t = 2 \); the other end of a focal chord has parameter \( -\frac{1}{t} = -\frac{1}{2} \), which is the point \( \left(\frac{3}{4}, -3\right) \). The focal distance of a point on this parabola is \( x + a \), so the two parts are \( 12 + 3 = 15 \) and \( \frac{3}{4} + 3 = \frac{15}{4} \). Length \( = 15 + \frac{15}{4} = \frac{75}{4} \), which agrees with \( a\left(t + \frac{1}{t}\right)^2 \). Trap: 15 is only the distance from the focus to the given end.
+
+### M23
+TOPIC: 3D Geometry
+LEVEL: easy
+Q: The perpendicular distance of the point \( (2, -1, 3) \) from the plane \( 2x - 3y + 6z = 4 \) is
+A: \( \dfrac{15}{7} \)
+B: \( 3 \)
+C: \( \dfrac{25}{7} \)
+D: \( 21 \)
+ANS: B
+SOL: Distance \( = \frac{|2(2) - 3(-1) + 6(3) - 4|}{\sqrt{2^2 + 3^2 + 6^2}} = \frac{|4 + 3 + 18 - 4|}{7} = \frac{21}{7} = 3 \). Trap: forgetting to bring the 4 to the left side gives \( \frac{25}{7} \), taking \( -3(-1) \) as \( -3 \) gives \( \frac{15}{7} \), and forgetting to divide by \( \sqrt{49} = 7 \) gives 21.
+
+### M24
+TOPIC: 3D Geometry
+LEVEL: medium
+Q: The lines \( \dfrac{x - 1}{1} = \dfrac{y}{2} = \dfrac{z + 1}{3} \) and \( \dfrac{x - 5}{2} = \dfrac{y - k}{1} = \dfrac{z - 4}{-1} \) intersect. The value of \( k \) is
+A: \( 3 \)
+B: \( -3 \)
+C: \( 5 \)
+D: \( 4 \)
+ANS: C
+SOL: A general point on the first line is \( (1 + s, 2s, -1 + 3s) \) and on the second line is \( (5 + 2t, k + t, 4 - t) \). Equating the x and z coordinates: \( 1 + s = 5 + 2t \) and \( -1 + 3s = 4 - t \), which give \( s = 2 \) and \( t = -1 \). Equating the y coordinates: \( 2s = k + t \), so \( 4 = k - 1 \) and \( k = 5 \). The lines meet at \( (3, 4, 5) \). Trap: 4 is the y-coordinate of the meeting point, not \( k \).
+
+### M25
+TOPIC: Vectors
+LEVEL: easy
+Q: If \( |\vec{a}| = 3 \), \( |\vec{b}| = 5 \) and \( |\vec{a} + \vec{b}| = 7 \), then the angle between \( \vec{a} \) and \( \vec{b} \) is
+A: \( \dfrac{\pi}{3} \)
+B: \( \dfrac{2\pi}{3} \)
+C: \( \dfrac{\pi}{6} \)
+D: \( \dfrac{\pi}{4} \)
+ANS: A
+SOL: Use \( |\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2\vec{a} \cdot \vec{b} \), which gives \( 49 = 9 + 25 + 2(3)(5)\cos\theta \). Hence \( \cos\theta = \frac{15}{30} = \frac{1}{2} \) and \( \theta = \frac{\pi}{3} \). Trap: applying the triangle cosine rule with a minus sign gives \( \cos\theta = -\frac{1}{2} \) and \( \frac{2\pi}{3} \); that is the angle inside the triangle formed by the vectors, not the angle between the vectors.
+
+### M26
+TOPIC: Vectors
+LEVEL: medium
+Q: Let \( \vec{a} = \hat{i} + 2\hat{j} + 2\hat{k} \). A vector \( \vec{b} \) satisfies \( \vec{a} \cdot \vec{b} = 9 \) and \( \vec{a} \times \vec{b} = 2\hat{i} + 4\hat{j} - 5\hat{k} \). Then \( |\vec{b}| \) equals
+A: \( \sqrt{5} \)
+B: \( 3 \)
+C: \( \sqrt{14} \)
+D: \( 14 \)
+ANS: C
+SOL: Use the identity \( |\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = |\vec{a}|^2 |\vec{b}|^2 \), which is just \( \sin^2\theta + \cos^2\theta = 1 \). Here \( |\vec{a}|^2 = 9 \), \( |\vec{a} \times \vec{b}|^2 = 4 + 16 + 25 = 45 \) and \( (\vec{a} \cdot \vec{b})^2 = 81 \). So \( 9|\vec{b}|^2 = 126 \), \( |\vec{b}|^2 = 14 \) and \( |\vec{b}| = \sqrt{14} \) (in fact \( \vec{b} = 3\hat{i} + \hat{j} + 2\hat{k} \)). Trap: 14 is \( |\vec{b}|^2 \), and using only the dot product, \( \frac{9}{|\vec{a}|} = 3 \), ignores the cross product.
+
+### M27
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: easy
+Q: The value of \( \lim_{x \to 0} \dfrac{1 - \cos 4x}{x \sin 3x} \) is
+A: \( \dfrac{4}{3} \)
+B: \( \dfrac{16}{3} \)
+C: \( \dfrac{2}{3} \)
+D: \( \dfrac{8}{3} \)
+ANS: D
+SOL: Since \( 1 - \cos 4x = 2\sin^2 2x \), the expression equals \( \frac{2\sin^2 2x}{x \sin 3x} = \frac{8}{3} \cdot \left(\frac{\sin 2x}{2x}\right)^2 \cdot \frac{3x}{\sin 3x} \). As \( x \to 0 \) both \( \frac{\sin 2x}{2x} \) and \( \frac{3x}{\sin 3x} \) tend to 1, so the limit is \( \frac{8}{3} \). Trap: replacing \( 1 - \cos 4x \) by \( (4x)^2 \) without the factor \( \frac{1}{2} \) gives \( \frac{16}{3} \).
+
+### M28
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: medium
+Q: If \( x = t + \dfrac{1}{t} \) and \( y = t - \dfrac{1}{t} \), where \( t > 1 \), then the value of \( \dfrac{d^2y}{dx^2} \) at \( t = 2 \) is
+A: \( -\dfrac{8}{9} \)
+B: \( -\dfrac{32}{27} \)
+C: \( \dfrac{32}{27} \)
+D: \( \dfrac{5}{3} \)
+ANS: B
+SOL: \( \frac{dx}{dt} = 1 - \frac{1}{t^2} = \frac{t^2 - 1}{t^2} \) and \( \frac{dy}{dt} = 1 + \frac{1}{t^2} \), so \( \frac{dy}{dx} = \frac{t^2 + 1}{t^2 - 1} \). Differentiating this with respect to \( t \) gives \( \frac{-4t}{(t^2 - 1)^2} \). To get \( \frac{d^2y}{dx^2} \) we must divide by \( \frac{dx}{dt} \): \( \frac{d^2y}{dx^2} = \frac{-4t}{(t^2 - 1)^2} \times \frac{t^2}{t^2 - 1} = \frac{-4t^3}{(t^2 - 1)^3} \). At \( t = 2 \) this is \( -\frac{32}{27} \). Trap: forgetting to divide by \( \frac{dx}{dt} \) gives \( -\frac{8}{9} \), and \( \frac{5}{3} \) is only \( \frac{dy}{dx} \) at \( t = 2 \).
+
+### M29
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: hard
+Q: The number of points at which the function \( f(x) = |x - 1| + (x - 2)|x - 2| + (x + 3)|x^2 - 9| \) is not differentiable is
+A: \( 1 \)
+B: \( 2 \)
+C: \( 3 \)
+D: \( 4 \)
+ANS: B
+SOL: The term \( |x - 1| \) has a corner at \( x = 1 \). The term \( (x - 2)|x - 2| \) equals \( (x - 2)^2 \) for \( x \ge 2 \) and \( -(x - 2)^2 \) for \( x \le 2 \); both one-sided derivatives at 2 are 0, so it is differentiable everywhere. The last term is \( (x + 3)|x + 3| \times |x - 3| \): the factor \( (x + 3)|x + 3| \) is smooth at \( x = -3 \) for the same reason, but at \( x = 3 \) the corner of \( |x - 3| \) is multiplied by \( (x + 3)|x + 3| = 36 \), which is not zero, so the corner stays. Hence \( f \) is not differentiable only at \( x = 1 \) and \( x = 3 \), which is 2 points. Trap: counting every zero of a modulus (1, 2, 3 and \( -3 \)) gives 4; a modulus multiplied by its own zero factor becomes smooth.
+
+### M30
+TOPIC: Applications of Derivatives
+LEVEL: easy
+Q: The function \( f(x) = x^3 - 6x^2 - 15x + 4 \) is strictly decreasing on which one of the following sets?
+A: \( (-1, 5) \)
+B: \( (-5, 1) \)
+C: \( (-\infty, -1) \cup (5, \infty) \)
+D: \( (-\infty, 5) \)
+ANS: A
+SOL: \( f'(x) = 3x^2 - 12x - 15 = 3(x - 5)(x + 1) \). This is negative exactly when \( -1 < x < 5 \), so \( f \) is strictly decreasing on \( (-1, 5) \). On each of the other three sets \( f'(x) \) is positive somewhere, for example at \( x = -2 \) or \( x = 6 \). Trap: \( (-\infty, -1) \cup (5, \infty) \) is where \( f \) is increasing, and factorising with the wrong signs gives \( (-5, 1) \).
+
+### M31
+TOPIC: Applications of Derivatives
+LEVEL: medium
+Q: A rectangle has its base on the x-axis and its two upper vertices on the part of the parabola \( y = 48 - x^2 \) that lies above the x-axis. The maximum possible area of the rectangle is
+A: \( 128 \)
+B: \( 192 \)
+C: \( 256 \)
+D: \( 384 \)
+ANS: C
+SOL: The top side is horizontal, so by symmetry the upper vertices are \( (x, 48 - x^2) \) and \( (-x, 48 - x^2) \) with \( 0 < x < \sqrt{48} \). The area is \( A = 2x(48 - x^2) = 96x - 2x^3 \). Setting \( \frac{dA}{dx} = 96 - 6x^2 = 0 \) gives \( x = 4 \), and \( \frac{d^2A}{dx^2} = -12x \) is negative there, so this is a maximum. The maximum area is \( 2(4)(48 - 16) = 256 \). Trap: taking the width as \( x \) instead of \( 2x \) gives 128.
+
+### M32
+TOPIC: Integral Calculus
+LEVEL: easy
+Q: The value of \( \int_0^1 (2x + 1)e^{x} dx \) is
+A: \( e - 1 \)
+B: \( 3e - 1 \)
+C: \( 2e \)
+D: \( e + 1 \)
+ANS: D
+SOL: Integrating by parts, \( \int (2x + 1)e^x dx = (2x + 1)e^x - \int 2e^x dx = (2x - 1)e^x \). Putting in the limits 0 and 1 gives \( (1)e - (-1)(1) = e + 1 \). Trap: stopping at \( (2x + 1)e^x \) and putting in the limits gives \( 3e - 1 \); the second part \( -\int 2e^x dx \) must not be left out.
+
+### M33
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \int_{-2}^{2} \dfrac{3x^2}{1 + 5^{x}} dx \) is
+A: \( 8 \)
+B: \( 16 \)
+C: \( 4 \)
+D: \( 0 \)
+ANS: A
+SOL: Call the integral \( I \). Replacing \( x \) by \( -x \) (the limits \( -2 \) and \( 2 \) just swap back) gives \( I = \int_{-2}^{2} \frac{3x^2}{1 + 5^{-x}} dx = \int_{-2}^{2} \frac{3x^2 \cdot 5^{x}}{1 + 5^{x}} dx \). Adding the two forms, the fractions combine to 1 and \( 2I = \int_{-2}^{2} 3x^2 dx = 16 \). So \( I = 8 \). Trap: 16 is \( 2I \), and the integrand is not an odd function, so the answer is not 0.
+
+### M34
+TOPIC: Integral Calculus
+LEVEL: easy
+Q: \( \int e^{x}\left(x^2 + 5x + 4\right) dx \) equals (here \( C \) is the constant of integration)
+A: \( e^{x}\left(x^2 + 5x + 4\right) + C \)
+B: \( e^{x}\left(x^2 + 7x + 9\right) + C \)
+C: \( e^{x}\left(x^2 + 3x + 1\right) + C \)
+D: \( e^{x}\left(x^2 + 3x - 1\right) + C \)
+ANS: C
+SOL: Use \( \int e^{x}\left[f(x) + f'(x)\right] dx = e^{x} f(x) + C \). Try \( f(x) = x^2 + px + q \); then \( f(x) + f'(x) = x^2 + (p + 2)x + (p + q) \), so \( p + 2 = 5 \) and \( p + q = 4 \), giving \( p = 3 \) and \( q = 1 \). So the integral is \( e^{x}\left(x^2 + 3x + 1\right) + C \). Check by differentiating: \( e^{x}\left(x^2 + 3x + 1\right) + e^{x}(2x + 3) = e^{x}\left(x^2 + 5x + 4\right) \). Trap: adding the derivative \( 2x + 5 \) to the given bracket, instead of finding \( f \), gives \( x^2 + 7x + 9 \).
+
+### M35
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The area of the region enclosed between the parabola \( y = 4x - x^2 \) and the line \( y = x \) is
+A: \( 9 \)
+B: \( \dfrac{9}{2} \)
+C: \( \dfrac{27}{2} \)
+D: \( \dfrac{32}{3} \)
+ANS: B
+SOL: The curves meet where \( 4x - x^2 = x \), that is at \( x = 0 \) and \( x = 3 \), and the parabola lies above the line in between. Area \( = \int_0^3 \left[(4x - x^2) - x\right] dx = \int_0^3 (3x - x^2) dx = \frac{27}{2} - 9 = \frac{9}{2} \). Trap: \( \frac{27}{2} \) is only the first part \( \int_0^3 3x dx \), and \( \frac{32}{3} \) is the area between the parabola and the x-axis, not the line.
+
+### M36
+TOPIC: Differential Equations
+LEVEL: medium
+Q: Let \( y(x) \) be the solution of \( x\dfrac{dy}{dx} + 2y = 4x^2 \) for \( x > 0 \), with \( y(1) = 2 \). Then \( y(2) \) equals
+A: \( 4 \)
+B: \( \dfrac{15}{4} \)
+C: \( 5 \)
+D: \( \dfrac{17}{4} \)
+ANS: D
+SOL: Dividing by \( x \) gives \( \frac{dy}{dx} + \frac{2}{x}y = 4x \), a linear equation with integrating factor \( e^{\int \frac{2}{x} dx} = x^2 \). So \( \frac{d}{dx}\left(x^2 y\right) = 4x^3 \), which gives \( x^2 y = x^4 + c \). The condition \( y(1) = 2 \) gives \( c = 1 \), so \( y = x^2 + \frac{1}{x^2} \) and \( y(2) = 4 + \frac{1}{4} = \frac{17}{4} \). Trap: dropping the constant \( c \) gives 4, and taking \( c = -1 \) gives \( \frac{15}{4} \).
+
+### M37
+TOPIC: Probability
+LEVEL: easy
+Q: Two fair dice are thrown together. The probability that the product of the two numbers shown is a perfect square is
+A: \( \dfrac{2}{9} \)
+B: \( \dfrac{1}{6} \)
+C: \( \dfrac{1}{4} \)
+D: \( \dfrac{7}{36} \)
+ANS: A
+SOL: There are 36 equally likely outcomes. The product is a perfect square for the six doubles \( (1,1), (2,2), (3,3), (4,4), (5,5), (6,6) \) and also for \( (1,4) \) and \( (4,1) \), where the product is 4. That is 8 outcomes, so the probability is \( \frac{8}{36} = \frac{2}{9} \). Trap: counting only the doubles gives \( \frac{1}{6} \), and counting \( (1,4) \) but not \( (4,1) \) gives \( \frac{7}{36} \).
+
+### M38
+TOPIC: Probability
+LEVEL: medium
+Q: Box A contains 3 white and 2 black marbles, and box B contains 2 white and 4 black marbles. A fair die is rolled: if it shows a multiple of 3, one marble is drawn at random from box A; otherwise one marble is drawn at random from box B. Given that the marble drawn is white, the probability that it came from box A is
+A: \( \dfrac{3}{5} \)
+B: \( \dfrac{10}{19} \)
+C: \( \dfrac{9}{19} \)
+D: \( \dfrac{1}{3} \)
+ANS: C
+SOL: The die shows 3 or 6 with probability \( \frac{1}{3} \), so \( P(A) = \frac{1}{3} \) and \( P(B) = \frac{2}{3} \). The chance of white is \( \frac{3}{5} \) from box A and \( \frac{2}{6} = \frac{1}{3} \) from box B, so \( P(\text{white}) = \frac{1}{3} \times \frac{3}{5} + \frac{2}{3} \times \frac{1}{3} = \frac{1}{5} + \frac{2}{9} = \frac{19}{45} \). By Bayes' theorem the required probability is \( \frac{1}{5} \) divided by \( \frac{19}{45} \), which is \( \frac{9}{19} \). Trap: \( \frac{3}{5} \) is the chance of white given box A (the reverse question), and \( \frac{10}{19} \) is the chance that the white marble came from box B.
+
+### M39
+TOPIC: Statistics
+LEVEL: easy
+Q: The mean of 10 observations is 12 and their standard deviation is 3. If every observation is multiplied by 2 and then decreased by 5, the mean and the variance of the new observations are respectively
+A: \( 19 \) and \( 6 \)
+B: \( 19 \) and \( 36 \)
+C: \( 19 \) and \( 18 \)
+D: \( 24 \) and \( 36 \)
+ANS: B
+SOL: Each new observation is \( 2x - 5 \), so the new mean is \( 2(12) - 5 = 19 \). Subtracting a constant does not change the spread, and multiplying by 2 doubles the standard deviation, so the new standard deviation is 6 and the new variance is \( 6^2 = 36 \) (the same as \( 2^2 \times 9 \)). Trap: 6 is the new standard deviation, not the variance, and the variance is multiplied by \( 2^2 \), not by 2.
+
+### M40
+TOPIC: Linear Programming
+LEVEL: easy
+Q: The maximum value of \( Z = 3x + 4y \) subject to the constraints \( 2x + y \le 10 \), \( x + 3y \le 15 \), \( x \ge 0 \), \( y \ge 0 \) is
+A: \( 20 \)
+B: \( 40 \)
+C: \( 15 \)
+D: \( 25 \)
+ANS: D
+SOL: The feasible region is the quadrilateral with corner points \( (0, 0) \), \( (5, 0) \), \( (3, 4) \) and \( (0, 5) \), where \( (3, 4) \) is the meeting point of \( 2x + y = 10 \) and \( x + 3y = 15 \). The values of \( Z \) at these corners are 0, 15, 25 and 20. So the maximum is 25, at \( (3, 4) \). Trap: the point \( (0, 10) \), which would give 40, lies on \( 2x + y = 10 \) but breaks \( x + 3y \le 15 \), so it is not in the feasible region.
+
+### MB1
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \lim_{x \to 0^{+}} \dfrac{1}{x^3} \int_0^{x^2} \ln\left(1 + 3\sqrt{t}\right) dt \) is
+A: \( 1 \)
+B: \( 2 \)
+C: \( 3 \)
+D: \( \dfrac{2}{3} \)
+ANS: B
+SOL: Both the integral and \( x^3 \) tend to 0, so L'Hospital's rule applies, using \( \frac{d}{dx}\int_0^{x^2} g(t) dt = g(x^2) \cdot 2x \). For \( x > 0 \) we have \( \sqrt{x^2} = x \), so the limit becomes \( \lim_{x \to 0^{+}} \frac{2x \ln(1 + 3x)}{3x^2} = \frac{2}{3} \lim_{x \to 0^{+}} \frac{\ln(1 + 3x)}{x} \). Since \( \frac{\ln(1 + 3x)}{x} \to 3 \), the answer is \( \frac{2}{3} \times 3 = 2 \). Trap: leaving out the factor \( 2x \) that comes from the upper limit \( x^2 \), or taking \( \frac{\ln(1 + 3x)}{x} \to 1 \) (which gives \( \frac{2}{3} \)).
+
+### MB2
+TOPIC: Permutations & Combinations
+LEVEL: hard
+Q: The number of ways of distributing 10 identical chocolates among 3 children so that every child gets at least one chocolate and no child gets more than 5 is
+A: \( 36 \)
+B: \( 21 \)
+C: \( 18 \)
+D: \( 15 \)
+ANS: C
+SOL: The number of positive integer solutions of \( x + y + z = 10 \) is \( \binom{9}{2} = 36 \). Now remove the cases where some child gets 6 or more: if \( x \ge 6 \), write \( x = u + 5 \) with \( u \ge 1 \), so \( u + y + z = 5 \), which has \( \binom{4}{2} = 6 \) positive solutions; the same holds for \( y \) and \( z \), giving 18 cases. Two children cannot both get 6 or more, since that needs at least 12 chocolates, so nothing is removed twice. Required number \( = 36 - 18 = 18 \). Trap: 36 ignores the upper limit of 5.
+
+### MB3
+TOPIC: Matrices & Determinants
+LEVEL: hard
+Q: Let \( A = \begin{bmatrix} 4 & -9 \\ 1 & -2 \end{bmatrix} \). The sum of all four entries of \( A^{20} \) is
+A: \( -158 \)
+B: \( -160 \)
+C: \( 162 \)
+D: \( -120 \)
+ANS: A
+SOL: Write \( A = I + N \), where \( N = A - I = \begin{bmatrix} 3 & -9 \\ 1 & -3 \end{bmatrix} \). Multiplying out shows that \( N^2 \) is the zero matrix, so in the binomial expansion of \( (I + N)^n \) only two terms survive: \( A^n = I + nN \). Hence \( A^{20} = \begin{bmatrix} 61 & -180 \\ 20 & -59 \end{bmatrix} \), and the sum of its entries is \( 61 - 180 + 20 - 59 = -158 \). Trap: forgetting the \( I \) in \( I + 20N \) gives \( -160 \), and multiplying the entry sum of \( A \) (which is \( -6 \)) by 20 gives \( -120 \), which treats a power like a multiple.

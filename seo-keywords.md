@@ -1,0 +1,54 @@
+# BITSAT search phrases and which page targets them
+
+## How much each phrase is searched (Google Trends, India, Dec 2025 – Dec 2026)
+
+Read on 15 December 2026. Google Trends gives **relative** interest, not counts. All rows are on one scale: "bitsat cutoff" = 19. Bigger number = searched more. "~0" means too few searches for Trends to show.
+
+| Phrase | Score | Our page |
+|---|---|---|
+| bitsat registration | ~46 | none (news, see below) |
+| bitsat exam date | ~27 | none (news) |
+| **bitsat cutoff** | **19** | `bitsat-cutoff.html` |
+| bitsat 2027 | ~15, rising now | none |
+| bitsat result | ~15 | none (news) |
+| bitsat score | ~12 | `bitsat-cutoff.html` |
+| bitsat syllabus | 10 | none yet (wait for the 2027 brochure) |
+| **bitsat mock test** | **6** | home page |
+| bitsat pyq | 4 | none (no official papers exist) |
+| bitsat question paper · bitsat test series | 3 each | home page, partly |
+| bitsat exam pattern | 2 | `bitsat-exam-pattern.html` |
+| bitsat preparation · bitsat mock test free · bitsat previous year paper · bitsat marks vs rank | ~1 each | prep guide, home page |
+| how to prepare for bitsat · bitsat bonus questions · bitsat official mock test · bitsat paper analysis | ~0 | prep guide, pattern page |
+
+Top searches containing "bitsat" in the last year, Google's own ranking (100 = most): bitsat 2026 (100), bitsat exam (49), bitsat date (44), bitsat registration (34), jee (24), bitsat 2026 registration (24), bitsat exam date (21), bitsat marks (17), bitsat session 2 (17), bitsat admit card (16), bitsat cutoff (15), bitsat result (14), bitsat registration date (12), bitsat paper (11), bitsat fees (11), bitsat 2027 (10).
+
+Rising now: bitsat 2026 slot booking, bitsat hall ticket, bitsat iteration 1 result, bitsat city allotment, bitsat official mock test, shiksha bitsat mock test.
+
+**When people search.** Every BITSAT phrase sleeps from June to November and peaks from late March to May, around the exam. "bitsat mock test" is at zero from June to mid-November and starts climbing in January. A site needs to be live and found by Google **before January** to catch the 2027 rush.
+
+Phrases below were first collected the same day from Google's search suggestions for India (what Google offers as people type).
+
+## Phrases this site targets now
+
+| Group | Phrases students type | Page |
+|---|---|---|
+| Mock tests | bitsat mock test · bitsat mock test free · free bitsat mock test · bitsat free mock test with bonus questions · bitsat full length mock test free · bitsat online test series free · bitsat practice test online · bitsat test series free | Home (`index.html`) |
+| Section tests | bitsat logical reasoning mock test · bitsat english and logical reasoning questions · bitsat practice questions | Home, section-test buttons |
+| Preparation | bitsat preparation · bitsat prep · bitsat preparation strategy · how to prepare for bitsat · how to prepare for bitsat in 1 month · how to prepare for bitsat in 10 days · how to prepare for bitsat english and logical reasoning · bitsat tips · bitsat attempt strategy · bitsat tukka strategy | `bitsat-preparation-strategy.html` (new) |
+| Pattern | bitsat exam pattern · bitsat marking scheme · bitsat bonus questions · bitsat bonus questions marking scheme · bitsat bonus questions negative marking · bitsat total marks | `bitsat-exam-pattern.html` |
+| Cutoff | bitsat cutoff · bitsat cutoff 2026 · bitsat cutoff 2026-27 · bitsat cutoff for cse · bitsat score vs branch · bitsat score for cse · bitsat score for bits pilani | `bitsat-cutoff.html` (new) |
+| Analysis | bitsat analysis · bitsat score analysis · how to analyse mock test | `how-to-analyse-a-mock-test.html` |
+
+## Big phrases not targeted yet, and why
+
+| Phrases | Why not yet | What would work |
+|---|---|---|
+| bitsat previous year question paper · bitsat pyqs · bitsat question paper pdf | BITS does not publish its papers. Pages that rank use memory-based papers. We will not pass those off as official. | An honest page: "Are there official BITSAT previous year papers?" pointing to our mocks. |
+| bitsat 2027 registration date · bitsat 2027 exam date | News that changes. A stale date hurts trust. | A dates page, only if someone will update it the day BITS announces. |
+| bitsat syllabus 2027 | Needs the official 2027 brochure, not out on 15 Dec 2026. | Write it from the brochure once published. |
+| bitsat mock test pdf · bitsat sample paper pdf | We run tests online. | A printable PDF of Mock Test 1 later. |
+| bitsat prep guide arihant · bitsat preparation books | Book recommendations. | Skip unless you have real views on books. |
+
+## Who ranks today (search on 15 Dec 2026, US results, so only a rough guide)
+
+Collegedunia, Careers360, Testbook, AglaSem, Selfstudys, Vedantu, CollegeDekho, Cracku, Shiksha, Aakash, PW. Large, old sites. A new site will not beat them on "bitsat mock test" in weeks. Long, specific phrases (bonus questions, score vs branch, 1-month plan) are the realistic first wins.

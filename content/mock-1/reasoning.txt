@@ -1,0 +1,252 @@
+### L01
+TOPIC: Analogy
+LEVEL: easy
+Q: Odometer is related to Distance in the same way as Hygrometer is related to
+A: Pressure
+B: Density
+C: Humidity
+D: Altitude
+ANS: C
+SOL: An odometer is the instrument that measures distance travelled, so the relationship is "instrument : quantity it measures". A hygrometer measures humidity, the amount of water vapour in the air. Pressure is measured with a barometer and altitude with an altimeter. Density is a trap: it is the similar-sounding hydrometer that measures the relative density of liquids.
+
+### L02
+TOPIC: Analogy
+LEVEL: medium
+Q: CODE : FEPD :: MARK : ?
+A: NBSL
+B: LSBN
+C: KRAM
+D: JQZL
+ANS: B
+SOL: Write CODE backwards to get EDOC, then move every letter one step forward in the alphabet: E to F, D to E, O to P, C to D. This gives FEPD. Do the same with MARK: backwards it is KRAM, and one step forward gives L, S, B, N, so the answer is LSBN. NBSL shifts the letters without reversing, KRAM reverses without shifting, and JQZL shifts backward instead of forward.
+
+### L03
+TOPIC: Classification
+LEVEL: easy
+Q: Three of the following four numbers are alike in a certain way and one is different. Which is the odd one out?
+A: 43
+B: 53
+C: 57
+D: 67
+ANS: C
+SOL: 43, 53 and 67 are prime numbers: none of them is divisible by 2, 3, 5 or 7, and that is all that needs checking for a number below 121. But \( 57 = 3 \times 19 \) (its digits add up to 12, a multiple of 3), so 57 is not prime. It is the odd one out.
+
+### L04
+TOPIC: Classification
+LEVEL: medium
+Q: Three of the following four letter groups follow the same pattern and one does not. Which is the odd one out?
+A: RTX
+B: BDG
+C: HJM
+D: LNQ
+ANS: A
+SOL: Use letter positions (A = 1, B = 2, ..., Z = 26). In BDG (2, 4, 7), HJM (8, 10, 13) and LNQ (12, 14, 17) the jumps are +2 and then +3. In RTX (18, 20, 24) the jumps are +2 and then +4. So RTX breaks the pattern; it would have to be RTW to fit.
+
+### L05
+TOPIC: Series Completion
+LEVEL: easy
+Q: Find the next number in the series: 7, 12, 19, 28, 39, ?
+A: 46
+B: 48
+C: 50
+D: 52
+ANS: D
+SOL: Look at the differences between neighbouring terms: from 7 to 12 is +5, from 12 to 19 is +7, from 19 to 28 is +9, and from 28 to 39 is +11. The differences are consecutive odd numbers, so the next difference is 13. The next term is \( 39 + 13 = 52 \).
+
+### L06
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next term in the series: AZ, CX, FU, JQ, ?
+A: OL
+B: OM
+C: NL
+D: PK
+ANS: A
+SOL: Treat the first letters and the second letters as two separate series. The first letters A, C, F, J move forward by 2, 3 and 4 places, so the next jump is 5 places and J becomes O. The second letters Z, X, U, Q move backward by 2, 3 and 4 places, so the next jump is 5 places back and Q becomes L. The next term is OL.
+
+### L07
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next number in the series: 4, 12, 10, 30, 28, 84, ?
+A: 80
+B: 82
+C: 86
+D: 252
+ANS: B
+SOL: Two operations alternate: multiply by 3, then subtract 2. Check: 4 becomes 12 (times 3), 12 becomes 10 (minus 2), 10 becomes 30 (times 3), 30 becomes 28 (minus 2), and 28 becomes 84 (times 3). The next step is to subtract 2, so the answer is \( 84 - 2 = 82 \). Choosing 252 means multiplying by 3 twice in a row, which breaks the alternation.
+
+### L08
+TOPIC: Coding–Decoding
+LEVEL: easy
+Q: In a certain code, TABLE is written as UBCMF. How is CHAIR written in that code?
+A: BGZHQ
+B: DIBJR
+C: DJBIS
+D: DIBJS
+ANS: D
+SOL: Compare TABLE with UBCMF letter by letter: T to U, A to B, B to C, L to M, E to F. Every letter is replaced by the next letter of the alphabet. Applying the same rule to CHAIR gives C to D, H to I, A to B, I to J and R to S, that is, DIBJS.
+
+### L09
+TOPIC: Coding–Decoding
+LEVEL: medium
+Q: In a certain code, PLANET is written as QNDRJZ. How is ORBIT written in that code?
+A: PSCJU
+B: PTEMZ
+C: PTEMY
+D: QTDKV
+ANS: C
+SOL: Compare the two words position by position: P to Q is 1 step forward, L to N is 2 steps, A to D is 3 steps, N to R is 4 steps, E to J is 5 steps and T to Z is 6 steps. So the first letter moves 1 step forward, the second letter 2 steps, the third letter 3 steps, and so on. For ORBIT: O moves 1 step to P, R moves 2 steps to T, B moves 3 steps to E, I moves 4 steps to M and T moves 5 steps to Y. The code is PTEMY.
+
+### L10
+TOPIC: Blood Relations
+LEVEL: easy
+Q: Rohan is the brother of Sneha. Sneha is the sister of Tarun. Tarun is the father of Uma. How is Rohan related to Uma?
+A: Uncle
+B: Father
+C: Grandfather
+D: Cousin
+ANS: A
+SOL: Rohan, Sneha and Tarun are brothers and sister of one another, so Rohan is Tarun's brother. Tarun is Uma's father. A father's brother is an uncle, so Rohan is Uma's uncle.
+
+### L11
+TOPIC: Blood Relations
+LEVEL: medium
+Q: Arun has exactly two children, Bina and Chetan. Chetan and his wife Divya have a daughter, Esha. Bina is married to Farhan. How is Esha related to Farhan?
+A: Daughter
+B: Cousin
+C: Sister-in-law
+D: Niece
+ANS: D
+SOL: Bina and Chetan are sister and brother, because both are Arun's children. Esha is Chetan's daughter, so she is Bina's niece (her brother's daughter). Farhan is Bina's husband, and the daughter of your wife's brother is also your niece. So Esha is Farhan's niece.
+
+### L12
+TOPIC: Direction Sense
+LEVEL: medium
+Q: Starting from his house, Sahil walks 9 km towards the east. He then turns left and walks 5 km, and then turns left again and walks 21 km. How far is he now from his house, measured in a straight line?
+A: 12 km
+B: 13 km
+C: 17 km
+D: 26 km
+ANS: B
+SOL: Walking east and turning left makes him face north; turning left again makes him face west. So he goes 9 km east, 5 km north and 21 km west. Overall he ends up \( 21 - 9 = 12 \) km west and 5 km north of his house. These two distances are the shorter sides of a right-angled triangle, and \( 12^2 + 5^2 = 169 = 13^2 \), so he is 13 km from his house.
+
+### L13
+TOPIC: Logical Deduction
+LEVEL: easy
+Q: Statements: Some pens are clocks. All clocks are lamps. Conclusions: I. All lamps are clocks. II. Some pens are lamps. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: B
+SOL: Some pens are clocks, and every clock is a lamp, so those pens are also lamps; conclusion II follows. "All clocks are lamps" does not mean that all lamps are clocks, because there may be lamps that are not clocks, so conclusion I does not follow. Hence only conclusion II follows.
+
+### L14
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Statements: All kites are boats. Some boats are trains. Conclusions: I. Some kites are trains. II. All trains are boats. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: D
+SOL: All kites lie inside the group of boats, but the boats that are trains may be completely different boats from the kites. So it is possible that no kite is a train, and conclusion I does not follow. "Some boats are trains" tells us only that at least one train is a boat; other trains may not be boats, so conclusion II does not follow either. Hence neither conclusion follows.
+
+### L15
+TOPIC: Logical Deduction
+LEVEL: hard
+Q: Statements: All poets are singers. No singer is a dancer. Some dancers are painters. Conclusions: I. No poet is a dancer. II. Some painters are not singers. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: C
+SOL: Every poet is a singer and no singer is a dancer, so no poet can be a dancer; conclusion I follows. Now take the dancers who are painters (the third statement says there is at least one). Being dancers, they cannot be singers, because no singer is a dancer. So these painters are not singers, and conclusion II also follows. Both I and II follow.
+
+### L16
+TOPIC: Arrangement
+LEVEL: medium
+Q: Five friends, Aman, Bela, Chirag, Diya and Ekta, sit in a row of five chairs, all facing north. Bela sits immediately to the right of Diya. Aman does not sit at either end. Ekta sits somewhere to the left of Diya. Exactly one person sits between Aman and Ekta. Who sits second from the left end?
+A: Chirag
+B: Aman
+C: Diya
+D: Ekta
+ANS: A
+SOL: Number the chairs 1 to 5 from the left. Diya and Bela take neighbouring chairs in that order, and Ekta must be somewhere to their left, so the pair can only be at chairs 2 and 3, 3 and 4, or 4 and 5. Aman must be exactly two chairs away from Ekta and not at an end. Trying each case, the only one that works is Diya and Bela at chairs 4 and 5, Ekta at chair 1 and Aman at chair 3; in every other case the chair Aman needs is already taken or is an end chair. Chirag gets the remaining chair, so the row is Ekta, Chirag, Aman, Diya, Bela, and Chirag is second from the left.
+
+### L17
+TOPIC: Arrangement
+LEVEL: hard
+Q: Six friends, Gopal, Hema, Irfan, Jaya, Kunal and Leela, sit at equal distances around a circular table, all facing the centre. Gopal sits immediately to the left of Hema. Irfan sits second to the right of Gopal. Jaya sits next to neither Gopal nor Kunal. Who sits directly opposite Hema?
+A: Jaya
+B: Leela
+C: Kunal
+D: Irfan
+ANS: B
+SOL: Gopal is on Hema's immediate left, and Irfan is two places to Gopal's right, which puts Irfan on Hema's immediate right. Three seats remain: the one next to Gopal, the one opposite Hema, and the one next to Irfan. Jaya cannot sit next to Gopal, and she cannot take the opposite seat either, because Kunal would then be beside her whichever of the other two seats he took. So Jaya sits next to Irfan, and Kunal must take the seat next to Gopal, the only one not beside Jaya. Leela is left with the seat directly opposite Hema.
+
+### L18
+TOPIC: Calendar & Clock
+LEVEL: easy
+Q: If 1 March of a certain year falls on a Wednesday, on which day of the week does 1 May of the same year fall?
+A: Friday
+B: Saturday
+C: Sunday
+D: Monday
+ANS: D
+SOL: From 1 March to 1 May there are 31 days of March plus 30 days of April, that is, 61 days. Now \( 61 = 8 \times 7 + 5 \), so 61 days make 8 full weeks and 5 extra days. Five days after a Wednesday is a Monday. A leap year makes no difference here, because February comes before 1 March.
+
+### L19
+TOPIC: Cubes & Dice
+LEVEL: medium
+Q: A solid wooden cube of side 4 cm is painted red on exactly two faces that share an edge; the other four faces are left unpainted. The cube is then cut into 64 small cubes of side 1 cm each. How many of the small cubes have no paint on them?
+A: 28
+B: 32
+C: 36
+D: 40
+ANS: C
+SOL: Each painted face shows \( 4 \times 4 = 16 \) small cubes. The 4 small cubes along the shared edge belong to both painted faces, so the number of small cubes with some paint is \( 16 + 16 - 4 = 28 \). The unpainted ones number \( 64 - 28 = 36 \). The answer 32 comes from forgetting that the 4 edge cubes were counted twice, and 28 is the number of painted cubes, not unpainted ones.
+
+### L20
+TOPIC: Statement & Conclusion
+LEVEL: easy
+Q: Statements: At a certain school, a student can go on the laboratory visit only if he or she has submitted a signed consent form. Riya, a student of this school, went on the laboratory visit. Conclusions: I. Riya had submitted a signed consent form. II. Every student who submitted a signed consent form went on the laboratory visit. Which of the conclusions follows from the statements?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: A
+SOL: The rule makes the consent form a necessary condition: nobody goes on the visit without one. Riya went, so she must have submitted the form, and conclusion I follows. The rule does not say that submitting the form is enough to make a student go; a student may submit the form and still miss the visit for some other reason. So conclusion II does not follow.
+
+### LB1
+TOPIC: Series Completion
+LEVEL: hard
+Q: Find the next number in the series: 1, 3, 8, 19, 42, 89, ?
+A: 136
+B: 178
+C: 183
+D: 184
+ANS: D
+SOL: Each term is twice the previous term plus a number that grows by 1 each time: \( 1 \times 2 + 1 = 3 \), \( 3 \times 2 + 2 = 8 \), \( 8 \times 2 + 3 = 19 \), \( 19 \times 2 + 4 = 42 \), \( 42 \times 2 + 5 = 89 \). The next term is \( 89 \times 2 + 6 = 184 \). As a cross-check, the differences 2, 5, 11, 23, 47 are each twice the previous difference plus 1, so the next difference is 95 and \( 89 + 95 = 184 \).
+
+### LB2
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: A faulty clock gains 5 minutes in every hour of true time. It is set correctly at 8:00 a.m. What is the true time when this clock shows 9:00 p.m. on the same day?
+A: 7:45 p.m.
+B: 7:55 p.m.
+C: 8:00 p.m.
+D: 8:05 p.m.
+ANS: C
+SOL: In every 60 minutes of true time the faulty clock moves ahead by 65 minutes. From 8:00 a.m. to 9:00 p.m. the faulty clock has moved 13 hours, that is, 780 minutes. The true time that has passed is \( 780 \times \frac{60}{65} = 720 \) minutes, which is 12 hours, so the true time is 8:00 p.m. The tempting answer 7:55 p.m. wrongly takes off 5 minutes for each of the 13 hours shown on the faulty clock instead of for each true hour.
+
+### LB3
+TOPIC: Arrangement
+LEVEL: hard
+Q: Six tests, in English, Maths, Chemistry, Biology, Physics and Computer Science, are held on six consecutive days from Monday to Saturday, one test per day. The Maths test is held on the day immediately after the English test. There are exactly two days between the Chemistry test and the Biology test. The Computer Science test is held on some day before the Physics test. The Biology test is held after the Maths test, but not on the very next day. Which test is held on Thursday?
+A: Computer Science
+B: Physics
+C: Chemistry
+D: Biology
+ANS: A
+SOL: Number the days 1 (Monday) to 6 (Saturday). Biology must come at least two days after Maths, and Chemistry and Biology are exactly three days apart. If English and Maths are on days 1 and 2, Biology can be on day 4, 5 or 6, which needs Chemistry on day 1, 2 or 3; only day 3 is free, so Chemistry is on Wednesday and Biology on Saturday. If English and Maths start later (days 2 and 3, or 3 and 4), the day that Chemistry needs is always already taken, and any later start leaves no room for Biology. Computer Science and Physics then fill Thursday and Friday in that order, so the Thursday test is Computer Science.

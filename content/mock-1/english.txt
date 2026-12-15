@@ -1,0 +1,112 @@
+### E01
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that correctly completes the sentence: The list of candidates selected for the final round _____ displayed on the notice board yesterday.
+A: were
+B: was
+C: are
+D: have been
+ANS: B
+SOL: The subject of the sentence is "list", which is singular; the words "of candidates selected for the final round" only describe it. A singular subject takes a singular verb, and "yesterday" calls for the simple past, so "was" is correct. "Were", "are" and "have been" are all plural forms, and "are" and "have been" also do not fit a finished past time.
+
+### E02
+TOPIC: Grammar
+LEVEL: medium
+Q: The sentence below is divided into four parts, marked (A) to (D). Which part contains a grammatical error? If I would have known (A) / about the change in the timetable, (B) / I would have reached (C) / the station an hour earlier. (D)
+A: If I would have known
+B: about the change in the timetable,
+C: I would have reached
+D: the station an hour earlier.
+ANS: A
+SOL: The sentence describes an unreal situation in the past (the third conditional). In such sentences the if-clause takes the past perfect, and only the main clause takes "would have": "If I had known ..., I would have reached ...". So part (A) should read "If I had known". The other three parts are correct.
+
+### E03
+TOPIC: Grammar
+LEVEL: medium
+Q: Choose the correct indirect (reported) form of the sentence: The teacher said to Ravi, "Why did you not submit your project yesterday?"
+A: The teacher asked Ravi why had he not submitted his project the previous day.
+B: The teacher asked Ravi that why he did not submit his project yesterday.
+C: The teacher told Ravi why he has not submitted his project the day before.
+D: The teacher asked Ravi why he had not submitted his project the previous day.
+ANS: D
+SOL: A question is reported with "asked", and the question word "why" itself joins the two clauses, so "that" is not added. The reported clause uses statement word order, with the subject before the verb: "he had not submitted", not "had he not submitted". After a past reporting verb the simple past changes to the past perfect, "you" and "your" become "he" and "his", and "yesterday" becomes "the previous day". Only option D makes all of these changes.
+
+### E04
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the word closest in meaning to the word in capital letters: In the interview, the coach gave a CANDID account of why the team had lost.
+A: cautious
+B: lengthy
+C: frank
+D: biased
+ANS: C
+SOL: "Candid" means open and honest, saying what one really thinks without hiding anything. "Frank" has the same meaning. "Cautious" means careful, "lengthy" means long and "biased" means unfairly one-sided, so none of them matches.
+
+### E05
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the word opposite in meaning to the word in capital letters: The new laboratory assistant was so TACITURN that he rarely said more than two words in a day.
+A: reserved
+B: talkative
+C: cheerful
+D: careless
+ANS: B
+SOL: "Taciturn" describes a person who habitually says very little, as the rest of the sentence shows. Its opposite is "talkative". "Reserved" is close in meaning to taciturn, so it is a synonym and not an antonym. "Cheerful" and "careless" describe mood and attention, not how much a person speaks.
+
+### E06
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the option that best explains the idiom in capital letters: With the board examinations only a month away, Neha has been BURNING THE MIDNIGHT OIL.
+A: wasting money on things she does not need
+B: getting up very early every morning
+C: working without any real interest
+D: studying or working late into the night
+ANS: D
+SOL: The idiom comes from the days of oil lamps: a person whose lamp was still burning at midnight was working very late. "To burn the midnight oil" therefore means to study or work late into the night. It has nothing to do with wasting money, waking up early or lacking interest.
+
+### E07
+TOPIC: Reading Comprehension
+LEVEL: easy
+CONTEXT: Cities are often several degrees warmer than the countryside around them, a pattern known as the urban heat island. The main cause is not traffic or factories, as many people assume, but the materials from which cities are built. Concrete and asphalt absorb sunlight through the day and release the stored heat slowly after sunset, so the gap in temperature is usually widest at night. Trees work in the opposite way. Their leaves shade the ground and give off water vapour, which cools the surrounding air much as sweat cools the skin. A street lined with trees can be noticeably cooler than a bare one only a few hundred metres away. Planners have therefore begun to treat trees as equipment rather than decoration. Some cities also paint roofs white so that sunlight is reflected instead of stored. These measures are relatively cheap, yet together they can reduce the demand for air conditioning, which itself pumps waste heat into the streets.
+Q: According to the passage, what is the main cause of the urban heat island?
+A: Exhaust from heavy traffic
+B: Waste heat from factories
+C: The materials used to build cities
+D: The widespread use of air conditioners
+ANS: C
+SOL: The second sentence gives the answer directly: the main cause is "not traffic or factories ... but the materials from which cities are built". Traffic and factories are named only as what many people wrongly assume. Air conditioners are mentioned at the end as adding waste heat, but not as the main cause.
+
+### E08
+TOPIC: Reading Comprehension
+LEVEL: medium
+CONTEXT: Cities are often several degrees warmer than the countryside around them, a pattern known as the urban heat island. The main cause is not traffic or factories, as many people assume, but the materials from which cities are built. Concrete and asphalt absorb sunlight through the day and release the stored heat slowly after sunset, so the gap in temperature is usually widest at night. Trees work in the opposite way. Their leaves shade the ground and give off water vapour, which cools the surrounding air much as sweat cools the skin. A street lined with trees can be noticeably cooler than a bare one only a few hundred metres away. Planners have therefore begun to treat trees as equipment rather than decoration. Some cities also paint roofs white so that sunlight is reflected instead of stored. These measures are relatively cheap, yet together they can reduce the demand for air conditioning, which itself pumps waste heat into the streets.
+Q: The passage says that planners have begun to treat trees "as equipment rather than decoration". This suggests that trees are now
+A: valued mainly for the practical job of cooling the city
+B: being replaced by cooling machines on busy streets
+C: considered too costly to plant only for their beauty
+D: thought to be less attractive than they once were
+ANS: A
+SOL: "Equipment" is something used to do a job, while "decoration" is something added only for its looks. The sentence begins with "therefore", so it follows from the lines just before it, which explain how trees shade the ground and cool the air. Planners thus see trees as working tools for cooling the city. The passage says nothing about machines replacing trees, about trees being costly, or about their beauty fading.
+
+### E09
+TOPIC: Reading Comprehension
+LEVEL: hard
+CONTEXT: Cities are often several degrees warmer than the countryside around them, a pattern known as the urban heat island. The main cause is not traffic or factories, as many people assume, but the materials from which cities are built. Concrete and asphalt absorb sunlight through the day and release the stored heat slowly after sunset, so the gap in temperature is usually widest at night. Trees work in the opposite way. Their leaves shade the ground and give off water vapour, which cools the surrounding air much as sweat cools the skin. A street lined with trees can be noticeably cooler than a bare one only a few hundred metres away. Planners have therefore begun to treat trees as equipment rather than decoration. Some cities also paint roofs white so that sunlight is reflected instead of stored. These measures are relatively cheap, yet together they can reduce the demand for air conditioning, which itself pumps waste heat into the streets.
+Q: Which of the following statements is best supported by the passage?
+A: White roofs cool a city more effectively than trees do.
+B: Air conditioning adds to the very heat that people use it to escape.
+C: A city without traffic would be no warmer than the countryside around it.
+D: The urban heat island fades away soon after sunset.
+ANS: B
+SOL: The last sentence says that air conditioning "itself pumps waste heat into the streets", so the machines people use to escape the heat also make the city warmer; this supports B. The passage never compares white roofs with trees, so A has no support. C is contradicted because the main cause is building materials, not traffic. D is contradicted because the temperature gap is said to be widest at night.
+
+### E10
+TOPIC: Composition
+LEVEL: medium
+Q: The four sentences below, labelled P, Q, R and S, form a coherent paragraph when placed in the correct order. Choose that order. P: Engineers therefore leave small gaps at the joints of such a bridge. Q: Most solids expand slightly when they are heated. R: Without those gaps, the expanding metal would have nowhere to go, and the structure could buckle. S: This expansion is too small to notice in a spoon or a coin, but in a long steel bridge it can add up to several centimetres on a hot afternoon.
+A: QSPR
+B: QPSR
+C: SQPR
+D: PRQS
+ANS: A
+SOL: Q is the only sentence that can open the paragraph, because it states a general fact and does not point back to anything. S must follow it, since "This expansion" refers to the expanding described in Q. P comes next: "therefore" gives the result of S, and "such a bridge" points back to the "long steel bridge" in S. R comes last because "those gaps" refers to the gaps introduced in P, so the order is QSPR.

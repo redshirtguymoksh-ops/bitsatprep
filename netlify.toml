@@ -1,0 +1,27 @@
+# Settings for hosting on Netlify.
+# The website is the "public" folder. Nothing outside it is shown to visitors.
+
+[build]
+  publish = "public"
+  command = "echo 'No build step: the pages are plain files'"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Basic safety headers for every page.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# The maths library and its fonts never change, so browsers may keep them for a year.
+[[headers]]
+  for = "/assets/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

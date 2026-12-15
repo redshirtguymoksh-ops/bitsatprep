@@ -1,0 +1,362 @@
+### C01
+TOPIC: Mole Concept & States of Matter
+LEVEL: easy
+Q: A 4.00 g sample of impure limestone is heated strongly until all the \( \mathrm{CaCO_3} \) in it decomposes, giving off 1.32 g of \( \mathrm{CO_2} \). The impurities are not affected by heat. What is the percentage by mass of \( \mathrm{CaCO_3} \) in the sample? (Ca = 40, C = 12, O = 16)
+A: 33%
+B: 60%
+C: 75%
+D: 90%
+ANS: C
+SOL: \( \mathrm{CaCO_3 \to CaO + CO_2} \), so moles of \( \mathrm{CaCO_3} \) = moles of \( \mathrm{CO_2} \) = \( \frac{1.32}{44} = 0.030 \) mol. Mass of \( \mathrm{CaCO_3} \) = \( 0.030 \times 100 = 3.00 \) g, so purity = \( \frac{3.00}{4.00} \times 100 = 75 \)%. The trap is 33%, which is simply the mass of \( \mathrm{CO_2} \) divided by the mass of the sample.
+
+### C02
+TOPIC: Mole Concept & States of Matter
+LEVEL: medium
+Q: A rigid 4.1 L cylinder contains 8.0 g of helium at \( 27^\circ\text{C} \). Some gas is let out and, at the same temperature, the pressure in the cylinder falls to 9.0 atm. What mass of helium was let out? (He = 4; \( R = 0.082 \text{ L atm K}^{-1} \text{ mol}^{-1} \))
+A: 1.0 g
+B: 2.0 g
+C: 3.0 g
+D: 6.0 g
+ANS: B
+SOL: Moles left in the cylinder = \( \frac{PV}{RT} = \frac{9.0 \times 4.1}{0.082 \times 300} = 1.5 \) mol. Moles at the start = \( \frac{8.0}{4} = 2.0 \) mol (the starting pressure was 12 atm). Moles let out = 0.5 mol, which is \( 0.5 \times 4 = 2.0 \) g. The trap is 6.0 g, which is the mass of helium still left inside.
+
+### C03
+TOPIC: Atomic Structure
+LEVEL: easy
+Q: For a 4d orbital, the number of radial nodes and the number of angular nodes are, respectively,
+A: 1 and 2
+B: 2 and 1
+C: 3 and 2
+D: 2 and 2
+ANS: A
+SOL: For any orbital, radial nodes = \( n - l - 1 \) and angular nodes = \( l \). For 4d, \( n = 4 \) and \( l = 2 \), so radial nodes = \( 4 - 2 - 1 = 1 \) and angular nodes = 2. Option C wrongly uses \( n - 1 = 3 \), which is the total number of nodes, as the radial count.
+
+### C04
+TOPIC: Atomic Structure
+LEVEL: medium
+Q: The energy of the electron in the ground state of the hydrogen atom is \( -13.6 \) eV. What is the minimum energy needed to remove the electron from a \( \mathrm{Li^{2+}} \) ion (Z = 3) that is in its first excited state?
+A: 10.2 eV
+B: 30.6 eV
+C: 61.2 eV
+D: 122.4 eV
+ANS: B
+SOL: For a one-electron species, \( E_n = -13.6 \times \frac{Z^2}{n^2} \) eV. The first excited state is \( n = 2 \), so \( E_2 = -13.6 \times \frac{9}{4} = -30.6 \) eV and the energy needed is 30.6 eV. Traps: 122.4 eV is for the ground state (\( n = 1 \)), and 10.2 eV comes from using Z instead of \( Z^2 \).
+
+### C05
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: The ions \( \mathrm{S^{2-}} \), \( \mathrm{Cl^-} \), \( \mathrm{K^+} \) and \( \mathrm{Ca^{2+}} \) are isoelectronic. Which option lists them from the smallest ionic radius to the largest?
+A: \( \mathrm{S^{2-}} \), \( \mathrm{Cl^-} \), \( \mathrm{K^+} \), \( \mathrm{Ca^{2+}} \)
+B: \( \mathrm{K^+} \), \( \mathrm{Ca^{2+}} \), \( \mathrm{Cl^-} \), \( \mathrm{S^{2-}} \)
+C: \( \mathrm{Ca^{2+}} \), \( \mathrm{K^+} \), \( \mathrm{S^{2-}} \), \( \mathrm{Cl^-} \)
+D: \( \mathrm{Ca^{2+}} \), \( \mathrm{K^+} \), \( \mathrm{Cl^-} \), \( \mathrm{S^{2-}} \)
+ANS: D
+SOL: All four ions have 18 electrons, so the ion with more protons pulls the same electron cloud in more strongly and is smaller. The nuclear charges are Ca = 20, K = 19, Cl = 17 and S = 16, so the radius increases in the order \( \mathrm{Ca^{2+}} \), \( \mathrm{K^+} \), \( \mathrm{Cl^-} \), \( \mathrm{S^{2-}} \). Option A is the exact reverse (largest to smallest).
+
+### C06
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: medium
+Q: According to molecular orbital theory, for which of the following molecules does the bond order increase when one electron is removed to form the monopositive ion (\( \mathrm{X_2 \to X_2^+} \))?
+A: \( \mathrm{O_2} \)
+B: \( \mathrm{N_2} \)
+C: \( \mathrm{C_2} \)
+D: \( \mathrm{B_2} \)
+ANS: A
+SOL: Bond order = half of (bonding electrons minus antibonding electrons). In \( \mathrm{O_2} \) the highest occupied orbitals are the antibonding \( \pi^* \) orbitals, so losing one electron raises the bond order from 2 to 2.5. In \( \mathrm{N_2} \), \( \mathrm{C_2} \) and \( \mathrm{B_2} \) the electron is lost from a bonding orbital, so the bond order falls (3 to 2.5, 2 to 1.5 and 1 to 0.5 respectively).
+
+### C07
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: According to VSEPR theory, which of the following species is NOT linear?
+A: \( \mathrm{CO_2} \)
+B: \( \mathrm{XeF_2} \)
+C: \( \mathrm{SO_2} \)
+D: HCN
+ANS: C
+SOL: In \( \mathrm{SO_2} \) the sulphur atom has two bonded atoms and one lone pair, so the molecule is bent (V-shaped). \( \mathrm{CO_2} \) and HCN have no lone pair on the central carbon and are linear. \( \mathrm{XeF_2} \) has three lone pairs on Xe, but they take the three equatorial positions of a trigonal bipyramid, leaving the two F atoms in a straight line. The trap is to assume that lone pairs always make a molecule bent.
+
+### C08
+TOPIC: Thermodynamics
+LEVEL: medium
+Q: Hydrazine, \( \mathrm{H_2N-NH_2} \), contains one N–N single bond and four N–H bonds. Using the average bond enthalpies N≡N = 946, H–H = 436, N–H = 391 and N–N = 163 (all in kJ/mol), the enthalpy change for \( \mathrm{N_2(g) + 2H_2(g) \to N_2H_4(g)} \) is
+A: \( +91 \) kJ/mol
+B: \( -91 \) kJ/mol
+C: \( +254 \) kJ/mol
+D: \( -345 \) kJ/mol
+ANS: A
+SOL: \( \Delta H \) = (energy to break bonds) minus (energy released on forming bonds). Bonds broken: \( 946 + 2 \times 436 = 1818 \) kJ. Bonds formed: \( 163 + 4 \times 391 = 1727 \) kJ. So \( \Delta H = 1818 - 1727 = +91 \) kJ/mol. Option B does the subtraction the wrong way round, and option C forgets the N–N bond formed in hydrazine.
+
+### C09
+TOPIC: Thermodynamics
+LEVEL: easy
+Q: For which of the following reactions at constant temperature is \( \Delta H \) equal to \( \Delta U \)? (Treat the gases as ideal and neglect the volume of solids.)
+A: \( \mathrm{N_2(g) + 3H_2(g) \to 2NH_3(g)} \)
+B: \( \mathrm{C(graphite) + O_2(g) \to CO_2(g)} \)
+C: \( \mathrm{2CO(g) + O_2(g) \to 2CO_2(g)} \)
+D: \( \mathrm{CaCO_3(s) \to CaO(s) + CO_2(g)} \)
+ANS: B
+SOL: \( \Delta H = \Delta U + \Delta n_g RT \), where \( \Delta n_g \) counts moles of gas only. For B, \( \Delta n_g = 1 - 1 = 0 \) because graphite is a solid, so \( \Delta H = \Delta U \). For A, C and D, \( \Delta n_g \) is \( -2 \), \( -1 \) and \( +1 \) respectively. The trap is to count solid carbon as a gas and get a non-zero value for B.
+
+### C10
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: At a certain temperature, the equilibrium mixture for \( \mathrm{N_2O_4(g) \rightleftharpoons 2NO_2(g)} \) contains \( \mathrm{N_2O_4} \) and \( \mathrm{NO_2} \) in the mole ratio 1 : 2 at a total pressure of 1.5 atm. The value of \( K_p \) is
+A: 0.50 atm
+B: 1.33 atm
+C: 2.0 atm
+D: 4.0 atm
+ANS: C
+SOL: The mole fractions are \( \frac{1}{3} \) for \( \mathrm{N_2O_4} \) and \( \frac{2}{3} \) for \( \mathrm{NO_2} \), so the partial pressures are 0.5 atm and 1.0 atm. \( K_p = \frac{(p_{\mathrm{NO_2}})^2}{p_{\mathrm{N_2O_4}}} = \frac{(1.0)^2}{0.5} = 2.0 \) atm. Option B (1.33) comes from using mole fractions without multiplying by the total pressure, and option D (4.0) from using the mole numbers 2 and 1 directly.
+
+### C11
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: The solubility product of AgCl at 298 K is \( 1.8 \times 10^{-10} \). What is the molar solubility of AgCl in a 0.010 M solution of \( \mathrm{CaCl_2} \)? (Assume \( \mathrm{CaCl_2} \) is completely dissociated.)
+A: \( 1.3 \times 10^{-5} \) M
+B: \( 4.5 \times 10^{-7} \) M
+C: \( 1.8 \times 10^{-8} \) M
+D: \( 9.0 \times 10^{-9} \) M
+ANS: D
+SOL: Each \( \mathrm{CaCl_2} \) gives two \( \mathrm{Cl^-} \) ions, so \( [\mathrm{Cl^-}] = 0.020 \) M (the tiny amount from AgCl is negligible). Then solubility = \( [\mathrm{Ag^+}] = \frac{K_{sp}}{[\mathrm{Cl^-}]} = \frac{1.8 \times 10^{-10}}{0.020} = 9.0 \times 10^{-9} \) M. Option C uses 0.010 M for chloride, and option A is the solubility in pure water (\( \sqrt{K_{sp}} \)), which ignores the common-ion effect.
+
+### C12
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: A 0.010 M aqueous solution of \( \mathrm{K_3[Fe(CN)_6]} \) has an osmotic pressure of 0.689 atm at 300 K. The percentage dissociation of the salt into \( \mathrm{K^+} \) and \( \mathrm{[Fe(CN)_6]^{3-}} \) ions in this solution is (\( R = 0.082 \text{ L atm K}^{-1} \text{ mol}^{-1} \))
+A: 45%
+B: 60%
+C: 70%
+D: 90%
+ANS: B
+SOL: \( \pi = iCRT \), so \( i = \frac{0.689}{0.010 \times 0.082 \times 300} = \frac{0.689}{0.246} = 2.8 \). One formula unit gives \( n = 4 \) ions (three \( \mathrm{K^+} \) and one complex anion), and \( i = 1 + (n - 1)\alpha \). So \( \alpha = \frac{2.8 - 1}{4 - 1} = 0.60 \), that is 60%. Option C (70%) comes from the wrong shortcut \( \alpha = \frac{i}{n} \), and option D (90%) from taking \( n = 3 \).
+
+### C13
+TOPIC: Electrochemistry
+LEVEL: easy
+Q: Given the standard reduction potentials \( E^\circ(\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77 \) V, \( E^\circ(\mathrm{I_2/I^-}) = +0.54 \) V and \( E^\circ(\mathrm{Br_2/Br^-}) = +1.09 \) V, which statement is correct under standard conditions?
+A: \( \mathrm{Fe^{3+}} \) can oxidise \( \mathrm{I^-} \) to \( \mathrm{I_2} \) but cannot oxidise \( \mathrm{Br^-} \) to \( \mathrm{Br_2} \)
+B: \( \mathrm{Fe^{3+}} \) can oxidise \( \mathrm{Br^-} \) to \( \mathrm{Br_2} \) but cannot oxidise \( \mathrm{I^-} \) to \( \mathrm{I_2} \)
+C: \( \mathrm{Fe^{3+}} \) can oxidise both \( \mathrm{I^-} \) and \( \mathrm{Br^-} \)
+D: \( \mathrm{Fe^{3+}} \) can oxidise neither \( \mathrm{I^-} \) nor \( \mathrm{Br^-} \)
+ANS: A
+SOL: A reaction is spontaneous under standard conditions only if \( E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}} \) is positive. For \( \mathrm{Fe^{3+}} \) with \( \mathrm{I^-} \): \( 0.77 - 0.54 = +0.23 \) V, so \( \mathrm{I^-} \) is oxidised. For \( \mathrm{Fe^{3+}} \) with \( \mathrm{Br^-} \): \( 0.77 - 1.09 = -0.32 \) V, so \( \mathrm{Br^-} \) is not oxidised. In short, an oxidising agent can oxidise only those species whose couple has a lower reduction potential than its own.
+
+### C14
+TOPIC: Electrochemistry
+LEVEL: hard
+Q: A galvanic cell is made from a zinc rod dipping in 1 M \( \mathrm{Zn^{2+}} \) solution and a hydrogen electrode (\( \mathrm{H_2} \) gas at 1 bar over platinum) dipping in an acidic solution of unknown pH. The EMF of the cell at 298 K is 0.642 V. Given \( E^\circ(\mathrm{Zn^{2+}/Zn}) = -0.76 \) V and \( \frac{2.303RT}{F} = 0.059 \) V, the pH of the acidic solution is
+A: 1.0
+B: 2.0
+C: 4.0
+D: 6.0
+ANS: B
+SOL: The cell reaction is \( \mathrm{Zn + 2H^+ \to Zn^{2+} + H_2} \), with \( n = 2 \) and \( E^\circ_{\text{cell}} = 0 - (-0.76) = 0.76 \) V. The Nernst equation gives \( E = 0.76 - \frac{0.059}{2} \text{ log } \frac{[\mathrm{Zn^{2+}}]}{[\mathrm{H^+}]^2} = 0.76 - 0.059 \times \text{pH} \). So \( 0.642 = 0.76 - 0.059 \times \text{pH} \), which gives pH = 2.0. Forgetting to square \( [\mathrm{H^+}] \) gives the trap answer 4.0.
+
+### C15
+TOPIC: Chemical Kinetics
+LEVEL: easy
+Q: A pesticide decomposes in pond water by first-order kinetics with a half-life of 12 days. If its concentration just after spraying is 8.0 mg/L, how long will it take for the concentration to fall to 0.50 mg/L?
+A: 24 days
+B: 36 days
+C: 48 days
+D: 192 days
+ANS: C
+SOL: \( \frac{8.0}{0.50} = 16 = 2^4 \), so the concentration has to halve 4 times. For a first-order reaction the half-life stays constant, so the time needed is \( 4 \times 12 = 48 \) days. Option D wrongly treats the factor 16 as 16 half-lives.
+
+### C16
+TOPIC: Chemical Kinetics
+LEVEL: medium
+Q: For the reaction \( \mathrm{A + B \to products} \), doubling the concentration of A alone doubles the rate, while doubling the concentrations of A and B together makes the rate eight times. The unit of the rate constant is
+A: \( \text{s}^{-1} \)
+B: \( \text{mol L}^{-1} \text{ s}^{-1} \)
+C: \( \text{L mol}^{-1} \text{ s}^{-1} \)
+D: \( \text{L}^{2} \text{ mol}^{-2} \text{ s}^{-1} \)
+ANS: D
+SOL: Doubling A alone doubles the rate, so the order in A is 1. Doubling both gives \( 2^1 \times 2^b = 8 \), so \( b = 2 \); the rate law is rate = \( k[\mathrm{A}][\mathrm{B}]^2 \) and the overall order is 3. Unit of \( k \) = \( \frac{\text{mol L}^{-1} \text{ s}^{-1}}{(\text{mol L}^{-1})^3} = \text{L}^{2} \text{ mol}^{-2} \text{ s}^{-1} \). Option C is the unit for a second-order reaction, which you get if you take the order in B as 1.
+
+### C17
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: easy
+Q: Which of the following metals, when burnt in an excess of oxygen, gives a superoxide as the main product?
+A: Lithium
+B: Sodium
+C: Potassium
+D: Magnesium
+ANS: C
+SOL: On burning in excess oxygen, lithium forms mainly the normal oxide \( \mathrm{Li_2O} \), sodium forms the peroxide \( \mathrm{Na_2O_2} \), and potassium (like rubidium and caesium) forms the superoxide \( \mathrm{KO_2} \). The large \( \mathrm{K^+} \) ion is able to stabilise the large superoxide ion \( \mathrm{O_2^-} \). Magnesium gives only the normal oxide MgO.
+
+### C18
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: Nitrogen forms \( \mathrm{NCl_3} \) but not \( \mathrm{NCl_5} \), whereas phosphorus forms both \( \mathrm{PCl_3} \) and \( \mathrm{PCl_5} \). This is because
+A: nitrogen has no d orbitals in its valence shell, so it cannot extend its covalency beyond four
+B: nitrogen can never show the +5 oxidation state
+C: the N–Cl bond is ionic, whereas the P–Cl bond is covalent
+D: the phosphorus atom is smaller than the nitrogen atom
+ANS: A
+SOL: The valence shell of nitrogen (n = 2) has only one s and three p orbitals, so nitrogen can form at most four covalent bonds. Phosphorus (n = 3) has vacant 3d orbitals and can extend its covalency to five, as in \( \mathrm{PCl_5} \). The other three statements are false: nitrogen does show +5 (as in \( \mathrm{HNO_3} \)), N–Cl bonds are covalent, and phosphorus is the larger atom.
+
+### C19
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: A gaseous bivalent ion \( \mathrm{M^{2+}} \) of a 3d-series metal has a spin-only magnetic moment of \( \sqrt{24} \) BM (about 4.9 BM). The ion is (atomic numbers: Mn = 25, Fe = 26, Co = 27, Ni = 28)
+A: \( \mathrm{Ni^{2+}} \)
+B: \( \mathrm{Co^{2+}} \)
+C: \( \mathrm{Mn^{2+}} \)
+D: \( \mathrm{Fe^{2+}} \)
+ANS: D
+SOL: \( \mu = \sqrt{n(n+2)} \) BM, so \( n(n+2) = 24 \) gives \( n = 4 \) unpaired electrons. \( \mathrm{Fe^{2+}} \) is \( 3d^6 \), which has 4 unpaired electrons. \( \mathrm{Mn^{2+}} \) (\( 3d^5 \)) has 5, \( \mathrm{Co^{2+}} \) (\( 3d^7 \)) has 3 and \( \mathrm{Ni^{2+}} \) (\( 3d^8 \)) has 2. Remember that the 4s electrons are lost first when the ion forms.
+
+### C20
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Which of the following pairs contains only diamagnetic species? (Atomic numbers: Fe = 26, Co = 27, Ni = 28)
+A: \( \mathrm{[NiCl_4]^{2-}} \) and \( \mathrm{[Ni(CN)_4]^{2-}} \)
+B: \( \mathrm{[CoF_6]^{3-}} \) and \( \mathrm{[Co(NH_3)_6]^{3+}} \)
+C: \( \mathrm{[Ni(CO)_4]} \) and \( \mathrm{[Ni(CN)_4]^{2-}} \)
+D: \( \mathrm{[Fe(CN)_6]^{3-}} \) and \( \mathrm{[Fe(CN)_6]^{4-}} \)
+ANS: C
+SOL: CO and \( \mathrm{CN^-} \) are strong-field ligands that force the d electrons to pair. \( \mathrm{[Ni(CO)_4]} \) has Ni(0) with a \( 3d^{10} \) arrangement, and \( \mathrm{[Ni(CN)_4]^{2-}} \) is square planar (\( dsp^2 \)) with all eight d electrons paired, so both are diamagnetic. Each of the other pairs has one paramagnetic member: \( \mathrm{[NiCl_4]^{2-}} \) (tetrahedral, 2 unpaired electrons), \( \mathrm{[CoF_6]^{3-}} \) (high spin, 4 unpaired) and \( \mathrm{[Fe(CN)_6]^{3-}} \) (low-spin \( d^5 \), 1 unpaired).
+
+### C21
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: Which of the following is a direct consequence of the lanthanoid contraction?
+A: The most common oxidation state of the lanthanoids is +2
+B: Zirconium (4d series) and hafnium (5d series) have almost the same atomic radius
+C: The basic strength of the hydroxides \( \mathrm{Ln(OH)_3} \) increases from La to Lu
+D: Every element of the 5d series is much larger than the 4d element above it
+ANS: B
+SOL: The steady decrease in size across the 4f series (4f electrons shield poorly) cancels the usual increase in size on going from the 4d series to the 5d series, so Zr (160 pm) and Hf (159 pm) are almost equal in size and are hard to separate. For the same reason D is false. A is false because the common oxidation state is +3, and C is false because the basic strength of \( \mathrm{Ln(OH)_3} \) decreases from La to Lu as the ions get smaller.
+
+### C22
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: easy
+Q: Pent-1-en-4-yne (\( \mathrm{C_5H_6} \)) is an open chain of five carbon atoms with a C=C double bond between C-1 and C-2 and a C≡C triple bond between C-4 and C-5. The numbers of \( \sigma \) bonds and \( \pi \) bonds in one molecule are, respectively,
+A: 10 and 3
+B: 10 and 2
+C: 4 and 3
+D: 8 and 5
+ANS: A
+SOL: Every single bond is one \( \sigma \) bond; a double bond is one \( \sigma \) plus one \( \pi \); a triple bond is one \( \sigma \) plus two \( \pi \). The molecule has 6 C–H bonds and 4 carbon–carbon links, so \( \sigma = 6 + 4 = 10 \). The \( \pi \) bonds are 1 (from C=C) + 2 (from C≡C) = 3. Option C forgets the C–H bonds, and option B counts only one \( \pi \) bond in the triple bond.
+
+### C23
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: hard
+Q: An alkene X (\( \mathrm{C_6H_{12}} \)) on reductive ozonolysis (\( \mathrm{O_3} \), then \( \mathrm{Zn/H_2O} \)) gives only one carbonyl compound, Y. Y gives a yellow precipitate on warming with \( \mathrm{I_2} \) and NaOH but does not reduce Tollens' reagent. X is
+A: hex-3-ene
+B: 2-methylpent-2-ene
+C: hex-2-ene
+D: 2,3-dimethylbut-2-ene
+ANS: D
+SOL: A single ozonolysis product means the alkene is symmetrical about the double bond, so Y has three carbons. Y gives the iodoform test (it has a \( \mathrm{CH_3CO} \) group) but is not an aldehyde (no reaction with Tollens' reagent), so Y is propanone. Joining two propanone units at their carbonyl carbons gives \( \mathrm{(CH_3)_2C=C(CH_3)_2} \), which is 2,3-dimethylbut-2-ene. Hex-3-ene is also symmetrical but gives propanal, which reduces Tollens' reagent and does not give iodoform; options B and C each give two different products.
+
+### C24
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: medium
+Q: How many structurally isomeric monochloro derivatives (ignore stereoisomers) can be formed by free-radical chlorination of 3-methylpentane?
+A: 3
+B: 4
+C: 5
+D: 6
+ANS: B
+SOL: 3-Methylpentane is \( \mathrm{CH_3CH_2CH(CH_3)CH_2CH_3} \). It has four different kinds of hydrogen: the two end \( \mathrm{CH_3} \) groups (equivalent to each other), the two \( \mathrm{CH_2} \) groups (equivalent to each other), the single CH, and the branch \( \mathrm{CH_3} \). Replacing one H of each kind gives 1-chloro-3-methylpentane, 2-chloro-3-methylpentane, 3-chloro-3-methylpentane and 1-chloro-2-ethylbutane, so there are 4 isomers. Counting the two identical halves of the chain separately gives the trap answer 6.
+
+### C25
+TOPIC: Stereochemistry
+LEVEL: medium
+Q: Which of the following compounds can show both geometrical (cis–trans) isomerism and optical isomerism?
+A: Pent-1-en-3-ol
+B: But-2-en-1-ol
+C: 2-Methylbut-3-en-2-ol
+D: Pent-3-en-2-ol
+ANS: D
+SOL: Geometrical isomerism needs a C=C in which each carbon carries two different groups; optical isomerism needs a carbon atom with four different groups. Pent-3-en-2-ol, \( \mathrm{CH_3CH(OH)CH=CHCH_3} \), has both: C-2 carries H, OH, \( \mathrm{CH_3} \) and \( \mathrm{CH=CHCH_3} \), and each carbon of the double bond carries H and one other group. Pent-1-en-3-ol has a chiral carbon but its double bond ends in \( \mathrm{CH_2} \), so it has no cis–trans forms. But-2-en-1-ol has cis–trans forms but no chiral carbon, and 2-methylbut-3-en-2-ol has neither.
+
+### C26
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Which pair of reagents is the most suitable for preparing 2-methoxy-2-methylpropane (tert-butyl methyl ether) by the Williamson synthesis?
+A: \( \mathrm{(CH_3)_3CONa} \) and \( \mathrm{CH_3Br} \)
+B: \( \mathrm{CH_3ONa} \) and \( \mathrm{(CH_3)_3CBr} \)
+C: \( \mathrm{(CH_3)_3CONa} \) and \( \mathrm{(CH_3)_3CBr} \)
+D: \( \mathrm{CH_3ONa} \) and \( \mathrm{CH_3Br} \)
+ANS: A
+SOL: The Williamson synthesis is an \( \mathrm{S_N2} \) attack of an alkoxide ion on an alkyl halide, so the halide should be methyl or primary. Sodium tert-butoxide with bromomethane gives the required ether. In option B the tertiary halide undergoes elimination with the strongly basic methoxide ion and gives 2-methylpropene instead. Option C also gives elimination, and option D gives methoxymethane, which is the wrong ether.
+
+### C27
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: easy
+Q: Which of the following compounds undergoes the Cannizzaro reaction when treated with concentrated NaOH?
+A: Ethanal
+B: Propanone
+C: 2,2-Dimethylpropanal
+D: Butanal
+ANS: C
+SOL: The Cannizzaro reaction is given by aldehydes that have no \( \alpha \)-hydrogen atom. In 2,2-dimethylpropanal, \( \mathrm{(CH_3)_3C-CHO} \), the \( \alpha \)-carbon carries three methyl groups and no hydrogen, so the aldehyde disproportionates into an alcohol and the salt of a carboxylic acid. Ethanal, butanal and propanone all have \( \alpha \)-hydrogen atoms and undergo aldol condensation instead.
+
+### C28
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Propanoic acid is treated with ammonia and the ammonium salt formed is heated strongly to give compound P. P is then warmed with \( \mathrm{Br_2} \) and aqueous NaOH to give Q. Q is
+A: propan-1-amine
+B: propanenitrile
+C: ethanamide
+D: ethanamine
+ANS: D
+SOL: Heating ammonium propanoate removes water and gives propanamide, \( \mathrm{CH_3CH_2CONH_2} \), which is P. With \( \mathrm{Br_2} \) and NaOH an amide undergoes the Hoffmann bromamide degradation, giving a primary amine with one carbon atom fewer: \( \mathrm{CH_3CH_2NH_2} \), ethanamine, which is Q. The trap is propan-1-amine, which keeps all three carbons; in fact the carbonyl carbon is lost as carbonate.
+
+### C29
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: Which of the following carbohydrates does NOT reduce Tollens' reagent?
+A: Glucose
+B: Maltose
+C: Lactose
+D: Sucrose
+ANS: D
+SOL: A sugar is reducing only if it has a free aldehydic (hemiacetal) group. In sucrose, C-1 of glucose is linked to C-2 of fructose, so the reducing groups of both units are used up in the glycosidic bond and sucrose is non-reducing. Glucose has a free aldehyde group, and maltose and lactose each keep one free hemiacetal group, so all three reduce Tollens' reagent.
+
+### C30
+TOPIC: Experimental Chemistry
+LEVEL: medium
+Q: In a titration in dilute \( \mathrm{H_2SO_4} \) medium, 20.0 mL of a Mohr's salt (ferrous ammonium sulphate) solution required 16.0 mL of 0.020 M \( \mathrm{KMnO_4} \) to reach the end point. The molarity of \( \mathrm{Fe^{2+}} \) in the Mohr's salt solution is
+A: 0.0032 M
+B: 0.016 M
+C: 0.080 M
+D: 0.125 M
+ANS: C
+SOL: In acid medium \( \mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \to Mn^{2+} + 5Fe^{3+} + 4H_2O} \), so 1 mol of \( \mathrm{MnO_4^-} \) oxidises 5 mol of \( \mathrm{Fe^{2+}} \). Amount of \( \mathrm{MnO_4^-} \) used = \( 16.0 \times 0.020 = 0.32 \) mmol, so \( \mathrm{Fe^{2+}} \) = \( 5 \times 0.32 = 1.6 \) mmol. Molarity = \( \frac{1.6}{20.0} = 0.080 \) M. Using a 1 : 1 ratio gives the trap answer 0.016 M.
+
+### CB1
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: How many moles of solid NaOH must be dissolved in 1.0 L of 0.10 M \( \mathrm{CH_3COOH} \) (assume no change in volume) to obtain a buffer whose pH equals \( \text{p}K_a + 0.48 \)? (log 3 = 0.48)
+A: 0.025 mol
+B: 0.033 mol
+C: 0.050 mol
+D: 0.075 mol
+ANS: D
+SOL: By the Henderson equation, pH = \( \text{p}K_a \) + log([salt]/[acid]), so [salt]/[acid] must be 3. If \( x \) mol of NaOH is added, it converts \( x \) mol of the acid into its salt, leaving \( 0.10 - x \) mol of acid. So \( \frac{x}{0.10 - x} = 3 \), which gives \( x = 0.075 \) mol. Turning the ratio upside down gives 0.025 mol, and 0.050 mol (half neutralisation) would give pH = \( \text{p}K_a \) only.
+
+### CB2
+TOPIC: Chemical Kinetics
+LEVEL: hard
+Q: The gas-phase decomposition \( \mathrm{A(g) \to 2B(g) + C(g)} \) follows first-order kinetics. Pure A is taken in a rigid vessel at 100 mm Hg and kept at constant temperature. After 10 min the total pressure is 200 mm Hg. What will the total pressure be 20 min after the start?
+A: 225 mm Hg
+B: 250 mm Hg
+C: 300 mm Hg
+D: 400 mm Hg
+ANS: B
+SOL: If the pressure of A falls by \( x \), the total pressure is \( (100 - x) + 2x + x = 100 + 2x \). At 10 min, \( 100 + 2x = 200 \) gives \( x = 50 \), so A has fallen from 100 to 50 mm Hg and the half-life is 10 min. After 20 min (two half-lives) A is 25 mm Hg, so \( x = 75 \) and the total pressure is \( 100 + 2 \times 75 = 250 \) mm Hg. The trap is 300 mm Hg, from assuming the pressure rises by the same 100 mm Hg every 10 min; 300 mm Hg is reached only when A is completely used up.
+
+### CB3
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: A compound P (\( \mathrm{C_8H_8O} \)) gives an orange precipitate with 2,4-dinitrophenylhydrazine, does not reduce Tollens' reagent, and gives a yellow precipitate when warmed with \( \mathrm{I_2} \) and NaOH. The yellow precipitate is filtered off and the filtrate is acidified. The organic compound obtained from the filtrate is
+A: benzoic acid
+B: phenylethanoic acid
+C: benzaldehyde
+D: phenol
+ANS: A
+SOL: The 2,4-DNP test shows a carbonyl group, the negative Tollens' test rules out an aldehyde, and the iodoform test shows a \( \mathrm{CH_3CO} \) group. With the formula \( \mathrm{C_8H_8O} \), P is acetophenone, \( \mathrm{C_6H_5COCH_3} \). In the iodoform reaction the methyl group leaves as \( \mathrm{CHI_3} \) (the yellow precipitate) and the rest becomes sodium benzoate, which gives benzoic acid on acidification. Phenylethanoic acid is the trap: it keeps all eight carbons, but the iodoform reaction removes one carbon.

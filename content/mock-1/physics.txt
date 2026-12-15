@@ -1,0 +1,362 @@
+### P01
+TOPIC: Units & Measurement
+LEVEL: easy
+Q: A student finds the density of a steel ball bearing from its mass and its diameter. The mass is 20.0 g, read on a balance of least count 0.1 g. The diameter is 12.5 mm, read on vernier callipers of least count 0.1 mm. Taking the error in each reading to be equal to the least count, the maximum percentage error in the calculated density is
+A: 1.3%
+B: 1.9%
+C: 2.9%
+D: 3.9%
+ANS: C
+SOL: For a sphere the density is \( \rho = \frac{6m}{\pi d^3} \), so the fractional errors add as \( \frac{\Delta \rho}{\rho} = \frac{\Delta m}{m} + 3\frac{\Delta d}{d} \). Here \( \frac{\Delta m}{m} = \frac{0.1}{20.0} = 0.005 \) (0.5%) and \( \frac{\Delta d}{d} = \frac{0.1}{12.5} = 0.008 \) (0.8%). Maximum error = \( 0.5 + 3 \times 0.8 = 2.9 \) per cent. Forgetting the power 3 on the diameter gives 1.3%, and subtracting the errors gives 1.9%; errors in a product or quotient always add.
+
+### P02
+TOPIC: Kinematics
+LEVEL: easy
+Q: A stone is dropped from the top of a very high cliff. Exactly 1 s later a second stone is dropped from the same point. Air resistance is negligible. While both stones are still falling, the distance between them
+A: increases at a constant rate
+B: stays constant
+C: increases in proportion to the square of the time
+D: increases at first and then becomes constant
+ANS: A
+SOL: Both stones have the same acceleration g, so their relative acceleration is zero and their relative velocity stays fixed at \( g \times 1 \text{ s} \approx 10 \text{ m/s} \). Check: at time t after the first drop the gap is \( \frac{1}{2}gt^2 - \frac{1}{2}g(t-1)^2 = g\left(t - \frac{1}{2}\right) \), which grows steadily with t. The gap is not constant (that would need equal velocities) and it does not grow as \( t^2 \) (that would need a relative acceleration).
+
+### P03
+TOPIC: Kinematics
+LEVEL: medium
+Q: A ball is thrown from level ground with speed 25 m/s at \( 53^\circ \) above the horizontal, towards a tall vertical wall standing 45 m away. Take \( g = 10 \text{ m/s}^2 \), \( \text{sin } 53^\circ = 0.8 \) and \( \text{cos } 53^\circ = 0.6 \). At what height above the ground does the ball strike the wall?
+A: 8.4 m
+B: 15 m
+C: 20 m
+D: 60 m
+ANS: B
+SOL: Horizontal velocity = \( 25 \times 0.6 = 15 \text{ m/s} \), so the ball reaches the wall in \( \frac{45}{15} = 3 \text{ s} \). Vertical velocity = \( 25 \times 0.8 = 20 \text{ m/s} \), so the height is \( 20 \times 3 - \frac{1}{2} \times 10 \times 3^2 = 60 - 45 = 15 \text{ m} \). 60 m ignores gravity, 20 m is the greatest height of the path (the ball is already coming down when it hits), and 8.4 m comes from swapping sin and cos.
+
+### P04
+TOPIC: Newton's Laws of Motion
+LEVEL: easy
+Q: A 60 kg person stands on a weighing scale fixed to the floor of a lift. The lift is moving downward and slowing down at \( 2 \text{ m/s}^2 \). Taking \( g = 10 \text{ m/s}^2 \), the force that the scale exerts on the person is
+A: 120 N
+B: 480 N
+C: 600 N
+D: 720 N
+ANS: D
+SOL: Moving down while slowing means the acceleration points upward. So \( N - mg = ma \), which gives \( N = m(g + a) = 60 \times 12 = 720 \text{ N} \). The trap is to go by the direction of motion instead of the direction of acceleration, which gives \( m(g - a) = 480 \text{ N} \).
+
+### P05
+TOPIC: Newton's Laws of Motion
+LEVEL: medium
+Q: Block A of mass 1 kg rests on top of block B of mass 4 kg, and B rests on a frictionless horizontal floor. The coefficient of static friction between A and B is 0.4. Taking \( g = 10 \text{ m/s}^2 \), the largest horizontal force that can be applied to B so that A does not slide on B is
+A: 4 N
+B: 5 N
+C: 16 N
+D: 20 N
+ANS: D
+SOL: Friction is the only horizontal force on A, so the largest acceleration A can have is \( \mu g = 0.4 \times 10 = 4 \text{ m/s}^2 \). For the two blocks to move together, the pair can have at most this acceleration, so \( F_{\text{max}} = (1 + 4) \times 4 = 20 \text{ N} \). 4 N is only the limiting friction \( \mu m_A g \), and 5 N is the answer if the force were applied to A instead of B.
+
+### P06
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A hockey puck of mass 0.2 kg slides on smooth ice at 10 m/s and hits a side board. Its velocity makes an angle of \( 60^\circ \) with the normal to the board. It bounces off with the same speed, at the same angle on the other side of the normal. The magnitude of the impulse given to the puck by the board is
+A: 2.0 N s
+B: 3.5 N s
+C: 4.0 N s
+D: zero, because the speed does not change
+ANS: A
+SOL: Only the velocity component along the normal reverses; the component parallel to the board is unchanged. The normal component is \( 10 \times \text{cos } 60^\circ = 5 \text{ m/s} \), so impulse = change in momentum = \( 2 \times 0.2 \times 5 = 2.0 \text{ N s} \). Using sin in place of cos gives 3.5 N s, and 4.0 N s is the value for a head-on hit. The impulse is not zero: the speed is the same but the direction of the velocity has changed.
+
+### P07
+TOPIC: Work & Energy
+LEVEL: medium
+Q: A light spring of force constant 500 N/m stands vertically with its lower end fixed to the floor. A block of mass 2 kg is released from rest 0.30 m above the top of the spring and falls onto it. Taking \( g = 10 \text{ m/s}^2 \), the maximum compression of the spring is
+A: 4 cm
+B: 8 cm
+C: 15.5 cm
+D: 20 cm
+ANS: D
+SOL: At maximum compression x the block is momentarily at rest, and it has fallen a total height (0.30 + x). Energy conservation gives \( mg(0.30 + x) = \frac{1}{2}kx^2 \), i.e. \( 20(0.30 + x) = 250x^2 \), or \( 250x^2 - 20x - 6 = 0 \), so \( x = 0.20 \text{ m} \). The trap is to forget that the block keeps losing gravitational potential energy while the spring is being compressed: \( mg(0.30) = \frac{1}{2}kx^2 \) gives 15.5 cm.
+
+### P08
+TOPIC: Rotational Motion
+LEVEL: easy
+Q: A thin uniform rod has mass M and length L. Its moment of inertia about an axis perpendicular to the rod and passing through a point at a distance \( \frac{L}{4} \) from one end is
+A: \( \frac{ML^2}{12} \)
+B: \( \frac{7ML^2}{48} \)
+C: \( \frac{ML^2}{3} \)
+D: \( \frac{19ML^2}{48} \)
+ANS: B
+SOL: The axis is at a distance \( \frac{L}{2} - \frac{L}{4} = \frac{L}{4} \) from the centre of mass. By the parallel-axis theorem \( I = \frac{ML^2}{12} + M\left(\frac{L}{4}\right)^2 = \frac{ML^2}{12} + \frac{ML^2}{16} = \frac{7ML^2}{48} \). The theorem must start from the axis through the centre of mass; adding \( \frac{ML^2}{16} \) to the end-axis value \( \frac{ML^2}{3} \) gives the wrong \( \frac{19ML^2}{48} \).
+
+### P09
+TOPIC: Rotational Motion
+LEVEL: medium
+Q: A uniform rod of length 1.2 m is free to turn in a vertical plane about a smooth horizontal hinge at one end. It is held horizontal and released from rest. Taking \( g = 10 \text{ m/s}^2 \), the speed of its free end as the rod passes through the vertical position is
+A: 3.5 m/s
+B: 4.9 m/s
+C: 6.0 m/s
+D: 8.5 m/s
+ANS: C
+SOL: The centre of mass falls by \( \frac{L}{2} \), so \( Mg\frac{L}{2} = \frac{1}{2}I\omega^2 \) with \( I = \frac{ML^2}{3} \) about the hinge. This gives \( \omega^2 = \frac{3g}{L} \), and the speed of the free end is \( v = \omega L = \sqrt{3gL} = \sqrt{36} = 6.0 \text{ m/s} \). Treating the rod as a point mass at its end gives \( \sqrt{2gL} = 4.9 \text{ m/s} \), which is the common trap.
+
+### P10
+TOPIC: Gravitation
+LEVEL: medium
+Q: Two satellites A and B move round the same planet in circular orbits. A completes one orbit in 3 hours and B completes one orbit in 24 hours. The ratio of their orbital speeds \( v_A : v_B \) is
+A: 2 : 1
+B: 4 : 1
+C: 8 : 1
+D: 1 : 2
+ANS: A
+SOL: By Kepler's third law \( T^2 \) is proportional to \( r^3 \), so \( \frac{r_B}{r_A} = 8^{2/3} = 4 \). The orbital speed is \( v = \sqrt{\frac{GM}{r}} \), so \( \frac{v_A}{v_B} = \sqrt{\frac{r_B}{r_A}} = 2 \). The nearer satellite is the faster one, so 1 : 2 is upside down; 4 is the ratio of the radii and 8 is the ratio of the periods, not of the speeds.
+
+### P11
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: easy
+Q: Wires P and Q are made of the same metal. Wire Q has twice the length and twice the diameter of wire P. Each wire hangs vertically and carries the same load, within its elastic limit. The ratio (extension of P) : (extension of Q) is
+A: 1 : 2
+B: 1 : 1
+C: 2 : 1
+D: 4 : 1
+ANS: C
+SOL: The extension is \( \Delta L = \frac{FL}{AY} \), and the cross-section area A is proportional to \( d^2 \). So for the same force and material the extension is proportional to \( \frac{L}{d^2} \). For Q this factor is \( \frac{2}{2^2} = \frac{1}{2} \) of its value for P, so the extensions are in the ratio 2 : 1. Using the diameter in place of the area (extension proportional to \( \frac{L}{d} \)) gives the tempting 1 : 1.
+
+### P12
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: medium
+Q: A wide open-topped tank stands on level ground and holds water to a depth of 1.25 m. A small hole is made in its side wall at a height of 0.45 m above the bottom of the tank, which is at ground level. Taking \( g = 10 \text{ m/s}^2 \), the horizontal distance from the hole at which the water jet first strikes the ground is
+A: 0.6 m
+B: 1.2 m
+C: 1.5 m
+D: 2.0 m
+ANS: B
+SOL: The hole is \( 1.25 - 0.45 = 0.80 \text{ m} \) below the water surface, so the speed of efflux is \( v = \sqrt{2 \times 10 \times 0.80} = 4 \text{ m/s} \). The jet leaves horizontally and falls 0.45 m, which takes \( t = \sqrt{\frac{2 \times 0.45}{10}} = 0.3 \text{ s} \). Range = \( 4 \times 0.3 = 1.2 \text{ m} \). Using the full depth 1.25 m for the speed gives 1.5 m; the head of water is measured from the surface down to the hole.
+
+### P13
+TOPIC: Oscillations
+LEVEL: hard
+Q: A block of mass m attached to a light spring oscillates on a smooth horizontal surface with amplitude A. At the instant the block passes through its mean position, a lump of clay, also of mass m, is dropped vertically onto it and sticks. The amplitude of the oscillation after this is
+A: \( \frac{A}{2} \)
+B: \( \frac{A}{\sqrt{2}} \)
+C: \( A \)
+D: \( \sqrt{2}A \)
+ANS: B
+SOL: At the mean position the block has speed \( v = A\omega \) and the spring is unstretched. The clay brings no horizontal momentum, so horizontal momentum is conserved: \( mv = 2mv' \), giving \( v' = \frac{v}{2} \). The kinetic energy just after is \( \frac{1}{2}(2m)\left(\frac{v}{2}\right)^2 = \frac{1}{4}mv^2 \), which is half the original energy. Since the total energy is \( \frac{1}{2}kA^2 \), half the energy means the new amplitude is \( \frac{A}{\sqrt{2}} \). Energy is not conserved when the clay sticks (so the answer is not A), and halving the speed does not halve the amplitude because the angular frequency also drops.
+
+### P14
+TOPIC: Waves
+LEVEL: easy
+Q: An organ pipe open at both ends has a fundamental frequency of 300 Hz. One end of the pipe is now closed. Ignoring end corrections, the lowest frequency above its new fundamental at which the pipe can resonate is
+A: 150 Hz
+B: 300 Hz
+C: 450 Hz
+D: 600 Hz
+ANS: C
+SOL: For the open pipe \( \frac{v}{2L} = 300 \text{ Hz} \). Closing one end makes the fundamental \( \frac{v}{4L} = 150 \text{ Hz} \). A pipe closed at one end supports only odd harmonics, so the next resonance is at \( 3 \times 150 = 450 \text{ Hz} \). 300 Hz would be the second harmonic, which a pipe closed at one end cannot produce.
+
+### P15
+TOPIC: Heat & Thermodynamics
+LEVEL: easy
+Q: 50 g of ice at \( 0^\circ\text{C} \) is dropped into 200 g of water at \( 40^\circ\text{C} \) in an insulated container of negligible heat capacity. Take the specific heat of water as 1 cal per gram per degree Celsius and the latent heat of fusion of ice as 80 cal per gram. The final temperature of the mixture is
+A: \( 16^\circ\text{C} \)
+B: \( 20^\circ\text{C} \)
+C: \( 32^\circ\text{C} \)
+D: \( 0^\circ\text{C} \), with some ice left unmelted
+ANS: A
+SOL: Melting all the ice needs \( 50 \times 80 = 4000 \text{ cal} \). The water could give \( 200 \times 40 = 8000 \text{ cal} \) in cooling to \( 0^\circ\text{C} \), so all the ice melts. Heat balance: \( 200(40 - T) = 4000 + 50(T - 0) \), so \( 250T = 4000 \) and \( T = 16^\circ\text{C} \). Forgetting that the melted ice must also be warmed up gives \( 20^\circ\text{C} \); forgetting the latent heat gives \( 32^\circ\text{C} \).
+
+### P16
+TOPIC: Heat & Thermodynamics
+LEVEL: medium
+Q: An ideal diatomic gas with rigid molecules (\( C_V = \frac{5}{2}R \)) expands at constant pressure and does 200 J of work. The heat absorbed by the gas in this process is
+A: 200 J
+B: 300 J
+C: 500 J
+D: 700 J
+ANS: D
+SOL: At constant pressure the work is \( W = P\Delta V = nR\Delta T = 200 \text{ J} \). The heat absorbed is \( Q = nC_P\Delta T = \frac{7}{2}nR\Delta T = \frac{7}{2} \times 200 = 700 \text{ J} \). 500 J is only the rise in internal energy \( \frac{5}{2}nR\Delta T \); the heat supplied must cover both this and the 200 J of work. Q = W holds only for an isothermal process.
+
+### P17
+TOPIC: Heat & Thermodynamics
+LEVEL: hard
+Q: A fixed amount of an ideal monatomic gas is taken round the following cycle. Step 1: at constant volume \( V_0 \) its pressure is raised from \( P_0 \) to \( 2P_0 \). Step 2: at constant pressure \( 2P_0 \) it expands from \( V_0 \) to \( 2V_0 \). Step 3: at constant volume \( 2V_0 \) its pressure falls back to \( P_0 \). Step 4: at constant pressure \( P_0 \) it is compressed back to \( V_0 \). The efficiency of the cycle (net work done by the gas divided by the heat it absorbs) is
+A: \( \frac{2}{13} \)
+B: \( \frac{1}{5} \)
+C: \( \frac{1}{2} \)
+D: \( \frac{3}{4} \)
+ANS: A
+SOL: Net work = area of the rectangle on the P-V diagram = \( (2P_0 - P_0)(2V_0 - V_0) = P_0V_0 \). Heat is absorbed only in steps 1 and 2. Step 1: \( Q_1 = nC_V\Delta T = \frac{3}{2}V_0\Delta P = \frac{3}{2}P_0V_0 \). Step 2: \( Q_2 = nC_P\Delta T = \frac{5}{2}(2P_0)(V_0) = 5P_0V_0 \). Efficiency = \( \frac{P_0V_0}{6.5P_0V_0} = \frac{2}{13} \). Counting only the heat of step 2 gives \( \frac{1}{5} \), and \( \frac{3}{4} \) is the Carnot value \( 1 - \frac{T_{\text{min}}}{T_{\text{max}}} \), which does not apply to this cycle.
+
+### P18
+TOPIC: Electrostatics
+LEVEL: easy
+Q: An electric dipole of dipole moment p is placed in a uniform electric field E with its dipole moment pointing exactly opposite to the field. Which statement about the dipole in this position is correct?
+A: It feels a net force along the field but no torque.
+B: The net force and the torque are both zero, and the equilibrium is stable.
+C: The net force and the torque are both zero, and the equilibrium is unstable.
+D: The net force is zero and the torque has its maximum value pE.
+ANS: C
+SOL: In a uniform field the forces on the two charges of the dipole are equal and opposite, so the net force is always zero. The torque is \( pE \text{ sin } \theta \), which is zero at \( \theta = 180^\circ \). The potential energy \( U = -pE \text{ cos } \theta \) equals \( +pE \) here, its largest value, so the slightest tilt makes the dipole swing away towards \( \theta = 0 \): the equilibrium is unstable. The stable position is the parallel one, where \( U = -pE \), and the torque is maximum at \( 90^\circ \).
+
+### P19
+TOPIC: Electrostatics
+LEVEL: medium
+Q: A parallel-plate capacitor of capacitance \( 6 \text{ } \mu\text{F} \) is charged to 100 V by a battery, and the battery is then disconnected. A dielectric slab of dielectric constant 3 is now inserted so that it fills the whole space between the plates. As a result, the energy stored in the capacitor
+A: increases by 0.06 J
+B: decreases by 0.02 J
+C: decreases by 0.01 J
+D: does not change
+ANS: B
+SOL: Initial energy \( U_i = \frac{1}{2}CV^2 = \frac{1}{2} \times 6 \times 10^{-6} \times 100^2 = 0.03 \text{ J} \). With the battery removed the charge Q stays fixed while the capacitance becomes 3C, so \( U_f = \frac{Q^2}{2(3C)} = \frac{U_i}{3} = 0.01 \text{ J} \). The energy falls by 0.02 J; 0.01 J is what remains, not the change. An increase of 0.06 J would be right only if the battery had stayed connected, keeping V fixed.
+
+### P20
+TOPIC: Electrostatics
+LEVEL: hard
+Q: A total charge \( +Q \) is spread uniformly over a thin fixed ring of radius R. A particle of mass m and charge \( -q \) is released from rest at a point on the axis of the ring at a distance \( \sqrt{3}R \) from its centre. Ignore gravity and take \( k = \frac{1}{4\pi\epsilon_0} \). The speed of the particle as it passes through the centre of the ring is
+A: \( \sqrt{\frac{kQq}{2mR}} \)
+B: \( \sqrt{\frac{2kQq}{mR}} \)
+C: \( \sqrt{\frac{3kQq}{mR}} \)
+D: \( \sqrt{\frac{kQq}{mR}} \)
+ANS: D
+SOL: Every point of the ring is at a distance \( \sqrt{R^2 + 3R^2} = 2R \) from the starting point, so the potential there is \( \frac{kQ}{2R} \); at the centre it is \( \frac{kQ}{R} \). The potential energy of the particle falls from \( -\frac{kQq}{2R} \) to \( -\frac{kQq}{R} \), a loss of \( \frac{kQq}{2R} \). So \( \frac{1}{2}mv^2 = \frac{kQq}{2R} \) and \( v = \sqrt{\frac{kQq}{mR}} \). Taking the starting potential energy as zero (as if the particle came from infinity) gives option B.
+
+### P21
+TOPIC: Current Electricity
+LEVEL: easy
+Q: A cell drives a current of 0.5 A through an external resistor of \( 5 \text{ } \Omega \). When this resistor is replaced by one of \( 9 \text{ } \Omega \), the current becomes 0.3 A. The internal resistance of the cell is
+A: \( 0.5 \text{ } \Omega \)
+B: \( 1 \text{ } \Omega \)
+C: \( 2 \text{ } \Omega \)
+D: \( 4 \text{ } \Omega \)
+ANS: B
+SOL: The emf is the same in both cases, and \( E = I(R + r) \). So \( 0.5(5 + r) = 0.3(9 + r) \), i.e. \( 2.5 + 0.5r = 2.7 + 0.3r \), which gives \( 0.2r = 0.2 \) and \( r = 1 \text{ } \Omega \). Check: the emf comes out as \( 0.5 \times 6 = 3 \text{ V} \) and also \( 0.3 \times 10 = 3 \text{ V} \).
+
+### P22
+TOPIC: Current Electricity
+LEVEL: medium
+Q: In a metre-bridge experiment an unknown resistance X is in the left gap and a \( 12 \text{ } \Omega \) resistor is in the right gap. The balance point is found 40 cm from the left end of the wire. A second \( 12 \text{ } \Omega \) resistor is now connected in parallel with the first one in the right gap. The new balance point, measured from the left end, is closest to
+A: 25 cm
+B: 40 cm
+C: 57 cm
+D: 75 cm
+ANS: C
+SOL: At the first balance \( \frac{X}{12} = \frac{40}{60} \), so \( X = 8 \text{ } \Omega \). Two \( 12 \text{ } \Omega \) resistors in parallel make \( 6 \text{ } \Omega \). At the new balance \( \frac{8}{6} = \frac{l}{100 - l} \), so \( l = \frac{800}{14} \approx 57 \text{ cm} \). Adding the second resistor in series instead (\( 24 \text{ } \Omega \)) gives 25 cm, and inverting the first ratio (\( X = 18 \text{ } \Omega \)) gives 75 cm.
+
+### P23
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: A length of insulated wire is wound into a flat circular coil of N closely packed turns. With a current I in it, the magnetic field at its centre is B. The same wire is unwound and rewound into a flat circular coil of 2N turns, and the same current I is passed through it. The magnetic field at the centre is now
+A: \( \frac{B}{2} \)
+B: \( B \)
+C: \( 2B \)
+D: \( 4B \)
+ANS: D
+SOL: The field at the centre of a flat coil is \( B = \frac{\mu_0 N I}{2r} \). The length of the wire is fixed, so \( N \times 2\pi r \) is constant: doubling the number of turns halves the radius. The new field is \( \frac{\mu_0 (2N) I}{2(r/2)} = 4B \). Doubling the turns but forgetting that the radius also changes gives 2B.
+
+### P24
+TOPIC: Magnetic Effect of Current
+LEVEL: hard
+Q: A uniform magnetic field B exists only in the region between two parallel planes that are a distance d apart, and the field is directed parallel to the planes. A particle of mass m and charge q enters this region with speed v, moving perpendicular to the planes (and therefore perpendicular to the field). If \( d = \frac{\sqrt{3}mv}{2qB} \), the time the particle spends inside the field is
+A: \( \frac{\pi m}{3qB} \)
+B: \( \frac{\pi m}{6qB} \)
+C: \( \frac{\sqrt{3}m}{2qB} \)
+D: \( \frac{\pi m}{qB} \)
+ANS: A
+SOL: Inside the field the particle moves on a circle of radius \( r = \frac{mv}{qB} \), so \( d = \frac{\sqrt{3}}{2}r \). As d is less than r, the particle leaves through the far plane after turning through an angle \( \theta \) given by \( r \text{ sin } \theta = d \), so \( \text{sin } \theta = \frac{\sqrt{3}}{2} \) and \( \theta = \frac{\pi}{3} \). Its angular speed is \( \omega = \frac{qB}{m} \), so the time is \( \frac{\theta}{\omega} = \frac{\pi m}{3qB} \). Option C is \( \frac{d}{v} \), which wrongly treats the path as a straight line; the real path is an arc, which is longer. Option D is the time for a half circle, which applies only when d is greater than r and the particle turns back.
+
+### P25
+TOPIC: Electromagnetic Induction
+LEVEL: medium
+Q: A flat circular coil of 100 turns, each of area \( 0.02 \text{ m}^2 \), forms a closed circuit of total resistance \( 5 \text{ } \Omega \). It lies with its plane perpendicular to a uniform magnetic field of 0.5 T. The coil is turned through \( 180^\circ \) about one of its diameters in 0.1 s. The total charge that flows round the coil during the turn is
+A: zero
+B: 0.2 C
+C: 0.4 C
+D: 4 C
+ANS: C
+SOL: The charge that flows equals (change in flux linkage) divided by R, whatever the time taken. The flux linkage goes from \( +NBA \) to \( -NBA \), a change of \( 2NBA = 2 \times 100 \times 0.5 \times 0.02 = 2 \text{ Wb} \). So \( q = \frac{2}{5} = 0.4 \text{ C} \). Forgetting that the flux reverses (taking the change as NBA) gives 0.2 C. The number 4 is the average current in amperes (average emf 20 V across \( 5 \text{ } \Omega \)), not the charge.
+
+### P26
+TOPIC: Optics
+LEVEL: easy
+Q: A convex lens of focal length 15 cm forms a real image that is three times the size of the object. The distance of the object from the lens is
+A: 10 cm
+B: 20 cm
+C: 45 cm
+D: 60 cm
+ANS: B
+SOL: For a real image three times the size of the object, the image distance is three times the object distance, on the other side of the lens. Taking the object distance as u and the image distance as 3u (magnitudes), \( \frac{1}{u} + \frac{1}{3u} = \frac{1}{15} \), so \( \frac{4}{3u} = \frac{1}{15} \) and \( u = 20 \text{ cm} \). 60 cm is the image distance, not the object distance. An object at 10 cm also gives a three-times image, but that image is virtual and erect.
+
+### P27
+TOPIC: Optics
+LEVEL: medium
+Q: Unpolarised light of intensity \( I_0 \) passes through three polaroids one after another. The pass axes of the first and the third are perpendicular to each other, and the pass axis of the middle one makes \( 30^\circ \) with that of the first. The intensity of the light that finally emerges is
+A: zero
+B: \( \frac{I_0}{8} \)
+C: \( \frac{3I_0}{16} \)
+D: \( \frac{3I_0}{32} \)
+ANS: D
+SOL: The first polaroid passes half of the unpolarised light: \( \frac{I_0}{2} \). By the law of Malus the second passes \( \frac{I_0}{2} \text{cos}^2 30^\circ = \frac{I_0}{2} \times \frac{3}{4} = \frac{3I_0}{8} \). The third axis is at \( 90^\circ - 30^\circ = 60^\circ \) to the second, so the final intensity is \( \frac{3I_0}{8} \text{cos}^2 60^\circ = \frac{3I_0}{8} \times \frac{1}{4} = \frac{3I_0}{32} \). Forgetting the factor \( \frac{1}{2} \) at the first polaroid gives \( \frac{3I_0}{16} \); the answer would be zero only if the middle polaroid were absent.
+
+### P28
+TOPIC: Modern Physics
+LEVEL: easy
+Q: Light of a single frequency, higher than the threshold frequency, falls on a metal surface in a photoelectric experiment. The intensity of the light is doubled while its frequency is kept the same. As a result
+A: the saturation current doubles and the stopping potential stays the same
+B: the saturation current and the stopping potential both double
+C: the saturation current stays the same and the stopping potential doubles
+D: neither the saturation current nor the stopping potential changes
+ANS: A
+SOL: Doubling the intensity at a fixed frequency doubles the number of photons arriving each second, so twice as many electrons are emitted each second and the saturation current doubles. Each photon still has the same energy \( h\nu \), so the maximum kinetic energy \( h\nu - \phi_0 \), and with it the stopping potential, is unchanged. The stopping potential depends on the frequency of the light, not on its intensity.
+
+### P29
+TOPIC: Modern Physics
+LEVEL: medium
+Q: The shortest wavelength in the Lyman series of the hydrogen spectrum is \( \lambda \). The longest wavelength in the Balmer series of hydrogen is
+A: \( \frac{4\lambda}{3} \)
+B: \( 4\lambda \)
+C: \( \frac{36\lambda}{5} \)
+D: \( 9\lambda \)
+ANS: C
+SOL: The shortest Lyman line comes from the jump \( n = \infty \to n = 1 \), so \( \frac{1}{\lambda} = R \). The longest Balmer line comes from the smallest jump ending on n = 2, which is \( n = 3 \to n = 2 \): \( \frac{1}{\lambda'} = R\left(\frac{1}{4} - \frac{1}{9}\right) = \frac{5R}{36} \). So \( \lambda' = \frac{36}{5R} = \frac{36\lambda}{5} \). \( 4\lambda \) is the shortest Balmer wavelength (the series limit), and \( \frac{4\lambda}{3} \) is the longest Lyman wavelength.
+
+### P30
+TOPIC: Electronic Devices
+LEVEL: easy
+Q: Two input signals A and B are each passed through a separate NOT gate, and the two outputs are then fed to the two inputs of a NAND gate. The whole combination behaves as a single
+A: AND gate
+B: NOR gate
+C: NAND gate
+D: OR gate
+ANS: D
+SOL: The NAND gate receives (NOT A) and (NOT B). A NAND output is 0 only when both of its inputs are 1, which here means only when A = 0 and B = 0. For the other three input pairs the output is 1. An output that is 0 only when both A and B are 0 is the truth table of an OR gate.
+
+### PB1
+TOPIC: Rotational Motion
+LEVEL: hard
+Q: Blocks of mass 3 kg and 1 kg hang from the two ends of a light string that passes over a pulley. The pulley is a uniform disc of mass 2 kg, free to turn on a frictionless axle, and the string does not slip on it. Taking \( g = 10 \text{ m/s}^2 \), the acceleration of the blocks after they are released is
+A: \( 3.3 \text{ m/s}^2 \)
+B: \( 4.0 \text{ m/s}^2 \)
+C: \( 5.0 \text{ m/s}^2 \)
+D: \( 6.7 \text{ m/s}^2 \)
+ANS: B
+SOL: Let the tensions be \( T_1 \) on the 3 kg side and \( T_2 \) on the 1 kg side; they are not equal because the pulley has mass. Blocks: \( 30 - T_1 = 3a \) and \( T_2 - 10 = 1a \). Pulley of radius r: \( (T_1 - T_2)r = \frac{1}{2}Mr^2 \times \frac{a}{r} \), so \( T_1 - T_2 = \frac{1}{2}Ma = 1a \). Adding the three equations: \( 20 = (3 + 1 + 1)a \), so \( a = 4.0 \text{ m/s}^2 \). Ignoring the mass of the pulley gives 5.0, and adding its full mass instead of half of it gives 3.3.
+
+### PB2
+TOPIC: Current Electricity
+LEVEL: medium
+Q: A cell delivers exactly the same power to an external resistor of \( 1 \text{ } \Omega \) as it does to an external resistor of \( 9 \text{ } \Omega \), when each is connected across it separately. The internal resistance of the cell is
+A: \( 3 \text{ } \Omega \)
+B: \( 4 \text{ } \Omega \)
+C: \( 5 \text{ } \Omega \)
+D: \( 10 \text{ } \Omega \)
+ANS: A
+SOL: The power in an external resistor R is \( P = \frac{E^2R}{(R + r)^2} \). Equal power means \( \frac{1}{(1 + r)^2} = \frac{9}{(9 + r)^2} \), so \( 9 + r = 3(1 + r) \) and \( r = 3 \text{ } \Omega \). In general \( r = \sqrt{R_1R_2} \), the geometric mean of the two resistances; the arithmetic mean \( 5 \text{ } \Omega \) is the tempting wrong choice.
+
+### PB3
+TOPIC: Optics
+LEVEL: hard
+Q: A point object is placed on the principal axis 30 cm to the left of a thin convex lens of focal length 20 cm. A plane mirror is placed 45 cm to the right of the lens, facing the lens and perpendicular to the axis. Light from the object passes through the lens, is reflected by the mirror and passes through the lens again. The final image is formed
+A: 30 cm to the left of the lens, at the object itself
+B: at infinity
+C: 60 cm to the left of the lens
+D: 12 cm to the left of the lens
+ANS: C
+SOL: First pass through the lens: \( \frac{1}{v} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \), so the rays head for a point 60 cm to the right of the lens, which is 15 cm behind the mirror. The mirror turns this into a real image 15 cm in front of itself, i.e. 30 cm to the right of the lens. For the returning light this image is an object 30 cm from the lens, so the lens again forms an image 60 cm away on its other side: 60 cm to the left of the lens. The image would be at infinity only if the mirror were 40 cm from the lens, because the reflected rays would then start from the focus.

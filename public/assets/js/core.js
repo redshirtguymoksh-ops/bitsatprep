@@ -1,0 +1,312 @@
+/* Shared code for every page: saving to the browser, scoring, small helpers.
+   Everything a student does is stored in their own browser (localStorage).
+   Nothing is sent to a server. */
+(function () {
+  'use strict';
+
+  var NS = 'bmt:v1:';
+  var BMT = window.BMT = window.BMT || {};
+
+  BMT.MARK_CORRECT = 3;
+  BMT.MARK_WRONG = -1;
+  BMT.PACE_SEC = 83; // 180 minutes / 130 questions
+
+  BMT.REASONS = [
+    { id: 'concept', label: 'Concept gap' },
+    { id: 'formula', label: 'Forgot formula / fact' },
+    { id: 'silly', label: 'Silly mistake' },
+    { id: 'misread', label: 'Misread the question' },
+    { id: 'time', label: 'Ran out of time' },
+    { id: 'guess', label: 'Guessed' }
+  ];
+
+  /* ---------------- storage ---------------- */
+  function read(key, fallback) {
+    try {
+      var v = localStorage.getItem(NS + key);
+      return v ? JSON.parse(v) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function write(key, val) {
+    try { localStorage.setItem(NS + key, JSON.stringify(val)); return true; }
+    catch (e) { return false; }
+  }
+  BMT.store = {
+    getCurrent: function () { return read('current', null); },
+    setCurrent: function (a) { return write('current', a); },
+    clearCurrent: function () { try { localStorage.removeItem(NS + 'current'); } catch (e) {} },
+    getAttempts: function () { return read('attempts', []); },
+    getAttempt: function (id) {
+      var list = read('attempts', []);
+      for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+      return null;
+    },
+    saveAttempt: function (a) {
+      var list = read('attempts', []);
+      var i = list.findIndex(function (x) { return x.id === a.id; });
+      if (i >= 0) list[i] = a; else list.push(a);
+      return write('attempts', list);
+    },
+    deleteAttempt: function (id) {
+      write('attempts', read('attempts', []).filter(function (x) { return x.id !== id; }));
+    },
+    getNotebook: function () { return read('notebook', {}); },
+    setNotebook: function (nb) { return write('notebook', nb); },
+    exportAll: function () {
+      return { app: 'bitsatmocktest', version: 1, exportedAt: new Date().toISOString(),
+        attempts: read('attempts', []), notebook: read('notebook', {}) };
+    },
+    importAll: function (data) {
+      if (!data || data.app !== 'bitsatmocktest') return false;
+      if (Array.isArray(data.attempts)) write('attempts', data.attempts);
+      if (data.notebook && typeof data.notebook === 'object') write('notebook', data.notebook);
+      return true;
+    }
+  };
+
+  /* ---------------- small helpers ---------------- */
+  BMT.$ = function (sel, root) { return (root || document).querySelector(sel); };
+  BMT.$$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  // el('div', {class:'x', text:'hi', onclick: fn}, [child, child])
+  BMT.el = function (tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      var v = attrs[k];
+      if (v === null || v === undefined || v === false) return;
+      if (k === 'class') n.className = v;
+      else if (k === 'text') n.textContent = v;
+      else if (k === 'html') n.innerHTML = v;
+      else if (k === 'rich') BMT.rich(n, v);
+      else if (k.slice(0, 2) === 'on' && typeof v === 'function') n.addEventListener(k.slice(2), v);
+      else if (v === true) n.setAttribute(k, '');
+      else n.setAttribute(k, v);
+    });
+    (children || []).forEach(function (c) {
+      if (c === null || c === undefined || c === false) return;
+      n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+    });
+    return n;
+  };
+
+  // Puts question text into an element and turns \( ... \) into real maths.
+  // textContent first, so nothing in a question can ever run as HTML.
+  BMT.rich = function (node, text) {
+    node.textContent = text || '';
+    if (window.renderMathInElement) {
+      try {
+        window.renderMathInElement(node, {
+          delimiters: [{ left: '\\(', right: '\\)', display: false }],
+          throwOnError: false, strict: 'ignore'
+        });
+      } catch (e) { /* leave plain text */ }
+    }
+    return node;
+  };
+
+  BMT.plain = function (text) { // question text without LaTeX markers, for one-line previews
+    return (text || '').replace(/\\\(|\\\)/g, '').replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  };
+
+  BMT.fmtClock = function (sec) {
+    sec = Math.max(0, Math.round(sec));
+    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    return (h ? h + ':' : '') + (h && m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  };
+  BMT.fmtDur = function (sec) {
+    sec = Math.round(sec || 0);
+    if (sec < 60) return sec + ' s';
+    var m = Math.floor(sec / 60), s = sec % 60;
+    if (m >= 60) { var h = Math.floor(m / 60); m = m % 60; return h + ' h ' + m + ' min'; }
+    return m + ' min' + (s ? ' ' + s + ' s' : '');
+  };
+  BMT.fmtDate = function (ts) {
+    try {
+      return new Date(ts).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    } catch (e) { return new Date(ts).toString(); }
+  };
+  BMT.pct = function (a, b) { return b ? Math.round((a / b) * 100) : 0; };
+  BMT.param = function (name) { return new URLSearchParams(location.search).get(name); };
+
+  BMT.toast = function (msg, ms) {
+    var old = BMT.$('.toast'); if (old) old.remove();
+    var t = BMT.el('div', { class: 'toast', role: 'status', text: msg });
+    document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, ms || 3200);
+  };
+
+  // modal({title, body: node|string, actions:[{label, cls, onClick, close:false}]})
+  BMT.modal = function (opts) {
+    var back = BMT.el('div', { class: 'modal-back' });
+    var box = BMT.el('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true', 'aria-label': opts.title });
+    box.appendChild(BMT.el('h2', { text: opts.title }));
+    if (typeof opts.body === 'string') box.appendChild(BMT.el('p', { text: opts.body }));
+    else if (opts.body) box.appendChild(opts.body);
+    var row = BMT.el('div', { class: 'row' });
+    function close() { back.remove(); document.removeEventListener('keydown', onKey, true); }
+    function onKey(e) { if (e.key === 'Escape' && opts.dismissable !== false) { e.stopPropagation(); close(); } }
+    (opts.actions || [{ label: 'OK', cls: 'btn-primary' }]).forEach(function (a) {
+      row.appendChild(BMT.el('button', {
+        class: 'btn ' + (a.cls || 'btn-ghost'), type: 'button', text: a.label,
+        onclick: function () { if (a.close !== false) close(); if (a.onClick) a.onClick(); }
+      }));
+    });
+    box.appendChild(row);
+    back.appendChild(box);
+    if (opts.dismissable !== false) back.addEventListener('click', function (e) { if (e.target === back) close(); });
+    document.addEventListener('keydown', onKey, true);
+    document.body.appendChild(back);
+    var first = row.querySelector('.btn-primary, .btn-danger, .btn'); if (first) first.focus();
+    return { close: close };
+  };
+
+  /* ---------------- mocks and papers ---------------- */
+  BMT.getMock = function (id) { return (window.BMT_MOCKS || {})[id] || null; };
+
+  // The list shown on the site. Add a line here when a new mock is ready.
+  BMT.MOCK_LIST = [
+    { id: 'mock-1', title: 'BITSAT Mock Test 1' }
+  ];
+
+  // Loads data/<id>.js only when a page needs it.
+  var loading = {};
+  BMT.loadMock = function (id) {
+    if (!/^mock-\d+$/.test(id || '')) return Promise.reject(new Error('Unknown mock'));
+    if (BMT.getMock(id)) return Promise.resolve(BMT.getMock(id));
+    if (!loading[id]) loading[id] = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = 'data/' + id + '.js';
+      s.onload = function () { BMT.getMock(id) ? resolve(BMT.getMock(id)) : reject(new Error('Mock file is empty')); };
+      s.onerror = function () { reject(new Error('Could not load ' + id)); };
+      document.head.appendChild(s);
+    });
+    return loading[id];
+  };
+
+  BMT.MODES = {
+    full: { label: 'Full mock', sections: null, bonus: true },
+    physics: { label: 'Physics section test', sections: ['physics'] },
+    chemistry: { label: 'Chemistry section test', sections: ['chemistry'] },
+    part3: { label: 'English + Logical Reasoning section test', sections: ['english', 'reasoning'] },
+    maths: { label: 'Mathematics section test', sections: ['maths'] }
+  };
+
+  // Lookup: question id -> { q, sectionId, sectionName, bonus }
+  BMT.qmap = function (mock) {
+    var map = {};
+    mock.sections.forEach(function (s) {
+      s.questions.forEach(function (q) { map[q.id] = { q: q, sectionId: s.id, sectionName: s.name, sectionShort: s.short, bonus: false }; });
+      (s.bonus || []).forEach(function (q) { map[q.id] = { q: q, sectionId: s.id, sectionName: s.name, sectionShort: s.short, bonus: true }; });
+    });
+    return map;
+  };
+
+  // The list of questions and the time allowed for a given mode.
+  BMT.paper = function (mock, mode) {
+    var m = BMT.MODES[mode] || BMT.MODES.full;
+    var secs = mock.sections.filter(function (s) { return !m.sections || m.sections.indexOf(s.id) >= 0; });
+    var main = [], bonus = [], sections = [];
+    secs.forEach(function (s) {
+      var ids = s.questions.map(function (q) { return q.id; });
+      sections.push({ id: s.id, name: s.name, short: s.short, ids: ids });
+      main = main.concat(ids);
+      if (m.bonus) bonus = bonus.concat((s.bonus || []).map(function (q) { return q.id; }));
+    });
+    var totalMain = mock.sections.reduce(function (n, s) { return n + s.questions.length; }, 0);
+    var durationSec = m.sections
+      ? Math.ceil((main.length * mock.durationMin) / totalMain) * 60
+      : mock.durationMin * 60;
+    return { mode: BMT.MODES[mode] ? mode : 'full', label: m.label, sections: sections, main: main, bonus: bonus, durationSec: durationSec };
+  };
+
+  BMT.newAttempt = function (mock, mode) {
+    var p = BMT.paper(mock, mode);
+    return {
+      id: 'a' + Date.now().toString(36),
+      mockId: mock.id, mockTitle: mock.title, mode: p.mode, label: p.label,
+      sections: p.sections, main: p.main, bonus: p.bonus,
+      durationSec: p.durationSec, remainingSec: p.durationSec,
+      startedAt: Date.now(), submittedAt: null, status: 'in_progress',
+      answers: {}, marked: {}, visited: {}, time: {},
+      bonusUnlocked: false, current: p.main[0]
+    };
+  };
+
+  /* ---------------- scoring ---------------- */
+  BMT.result = function (mock, attempt) {
+    var map = BMT.qmap(mock);
+    var ids = attempt.main.concat(attempt.bonusUnlocked ? attempt.bonus : []);
+    var perQ = [];
+    ids.forEach(function (id, i) {
+      var info = map[id]; if (!info) return;
+      var q = info.q, chosen = attempt.answers[id];
+      var has = chosen !== undefined && chosen !== null;
+      perQ.push({
+        id: id, n: info.bonus ? 'B' + (i - attempt.main.length + 1) : String(i + 1),
+        sectionId: info.sectionId, sectionName: info.sectionName, sectionShort: info.sectionShort, topic: q.topic, level: q.level,
+        bonus: info.bonus, chosen: has ? chosen : null, answer: q.answer,
+        result: !has ? 'skipped' : (chosen === q.answer ? 'correct' : 'wrong'),
+        time: Math.round(attempt.time[id] || 0), visited: !!attempt.visited[id], marked: !!attempt.marked[id]
+      });
+    });
+
+    function blank(extra) {
+      var o = { total: 0, correct: 0, wrong: 0, skipped: 0, time: 0, marks: 0, max: 0 };
+      Object.keys(extra || {}).forEach(function (k) { o[k] = extra[k]; });
+      return o;
+    }
+    function add(o, r) {
+      o.total++; o[r.result]++; o.time += r.time; o.max += BMT.MARK_CORRECT;
+      o.marks += r.result === 'correct' ? BMT.MARK_CORRECT : (r.result === 'wrong' ? BMT.MARK_WRONG : 0);
+    }
+    var total = blank(), secMap = {}, secOrder = [], topicMap = {}, topicOrder = [];
+    perQ.forEach(function (r) {
+      add(total, r);
+      var sk = r.bonus ? 'bonus' : r.sectionId;
+      if (!secMap[sk]) { secMap[sk] = blank({ id: sk, name: r.bonus ? 'Bonus questions' : r.sectionName, short: r.bonus ? 'Bonus' : r.sectionShort }); secOrder.push(sk); }
+      add(secMap[sk], r);
+      var tk = r.sectionId + '|' + r.topic;
+      if (!topicMap[tk]) { topicMap[tk] = blank({ sectionId: r.sectionId, sectionName: r.sectionName, topic: r.topic }); topicOrder.push(tk); }
+      add(topicMap[tk], r);
+    });
+    total.attempted = total.correct + total.wrong;
+    total.accuracy = BMT.pct(total.correct, total.attempted);
+    total.timeUsed = Math.max(0, attempt.durationSec - Math.max(0, attempt.remainingSec || 0));
+    return {
+      total: total, perQ: perQ,
+      sections: secOrder.map(function (k) { return secMap[k]; }),
+      topics: topicOrder.map(function (k) {
+        var t = topicMap[k];
+        // marks lost against getting it right: a wrong answer costs 4, a blank costs 3
+        t.lost = t.wrong * (BMT.MARK_CORRECT - BMT.MARK_WRONG) + t.skipped * BMT.MARK_CORRECT;
+        return t;
+      })
+    };
+  };
+
+  /* ---------------- mistake notebook ---------------- */
+  // After a test: every wrong or unanswered question goes into the notebook.
+  BMT.syncNotebook = function (mock, attempt, result) {
+    var nb = BMT.store.getNotebook();
+    var now = Date.now();
+    result.perQ.forEach(function (r) {
+      var key = mock.id + ':' + r.id, e = nb[key];
+      if (r.result === 'correct') {
+        if (e) e.retries.push({ at: now, correct: true, via: 'test' });
+        return;
+      }
+      if (!e) e = nb[key] = { mockId: mock.id, qid: r.id, addedAt: now, reason: '', note: '', retries: [], mastered: false };
+      e.lastResult = r.result; e.lastChosen = r.chosen; e.lastAttemptId = attempt.id; e.lastAt = now; e.mastered = false;
+    });
+    BMT.store.setNotebook(nb);
+  };
+
+  /* ---------------- header menu (phones) ---------------- */
+  document.addEventListener('DOMContentLoaded', function () {
+    var t = BMT.$('.nav-toggle'), nav = BMT.$('.nav');
+    if (t && nav) t.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
