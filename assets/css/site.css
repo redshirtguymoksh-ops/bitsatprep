@@ -261,6 +261,12 @@ body.exam-mode { background: #f3efe6; }
 .opt.selected { border-color: var(--brand); background: var(--brand-soft); }
 .opt.selected .letter { background: var(--brand); color: #fff; }
 .opt[disabled] { cursor: default; opacity: .8; }
+.opt.right { border-color: var(--good); background: var(--good-bg); opacity: 1; }
+.opt.right .letter { background: var(--good); color: #fff; }
+.opt.wrong { border-color: var(--bad); background: var(--bad-bg); opacity: 1; }
+.opt.wrong .letter { background: var(--bad); color: #fff; }
+.topic-list { list-style: none; padding: 0; margin: 10px 0 26px; columns: 2 240px; column-gap: 24px; }
+.topic-list li { break-inside: avoid; padding: 5px 0; border-bottom: 1px solid var(--line-2); }
 .qactions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .qactions .btn { font-size: .92rem; padding: 10px 14px; }
 .qactions .push { margin-left: auto; }
