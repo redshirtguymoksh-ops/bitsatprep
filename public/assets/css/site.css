@@ -435,20 +435,9 @@ button.ropt:hover { border-color: #b9b19f; }
 .campus-strip .campus h3 { font-size: .9rem; margin: 0; }
 
 /* Home hero: three-campus line animation behind the text */
-.hero-video { position: relative; overflow: hidden; isolation: isolate; }
-.hero-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.hero-bg img, .hero-bg video { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: min(1040px, 86vw); height: auto; aspect-ratio: 1280 / 714; object-fit: contain; opacity: .15; filter: grayscale(1) contrast(1.15);
-  -webkit-mask-image: radial-gradient(ellipse 62% 70% at 50% 62%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 62% 70% at 50% 62%, #000 50%, transparent 100%); }
-.hero-bg video { opacity: 0; transition: opacity .8s ease; }
-.hero-bg video.on { opacity: .15; }
-.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--paper) 0%, rgba(250,247,241,0) 14%); }
-@media (max-width: 900px) { .hero-bg img { width: 120vw; opacity: .10; } }
-.campus-switch { display: flex; align-items: center; gap: 4px; justify-content: flex-end; margin-top: 18px; font-size: .82rem; color: var(--muted); }
-.campus-switch span { margin-right: 6px; }
-.campus-switch button { font: inherit; color: var(--ink-2); background: none; border: 0; padding: 4px 8px; border-radius: 999px; cursor: pointer; border-bottom: 2px solid transparent; border-radius: 0; }
-.campus-switch button:hover { color: var(--brand); }
-.campus-switch button[aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--hl); }
-.campus-switch button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
-.hero-bg img { transition: opacity .6s ease; }
-.hero-bg img.fade { opacity: 0 !important; }
-@media (max-width: 900px) { .campus-switch { justify-content: flex-start; margin-top: 22px; } }
+.campus-band { position: relative; margin-top: 36px; margin-bottom: 0; }
+.campus-band img { display: block; width: 100%; height: auto; }
+.campus-band figcaption { position: relative; height: 28px; margin-top: -6px; }
+.campus-band figcaption a { position: absolute; top: 0; transform: translateX(-50%); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 2px 6px; transition: color .2s ease; }
+.campus-band figcaption a:hover, .campus-band figcaption a:focus-visible { color: var(--brand); }
+@media (max-width: 640px) { .campus-band { margin-top: 24px; } .campus-band figcaption a { font-size: .66rem; letter-spacing: .08em; } }
