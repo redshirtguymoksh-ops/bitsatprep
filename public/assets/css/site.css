@@ -437,13 +437,12 @@ button.ropt:hover { border-color: #b9b19f; }
 /* Home hero: three-campus line animation behind the text */
 .hero-video { position: relative; overflow: hidden; isolation: isolate; }
 .hero-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.hero-bg img, .hero-bg video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; opacity: .5; }
+.hero-bg img, .hero-bg video { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: min(1040px, 86vw); height: auto; aspect-ratio: 1280 / 714; object-fit: contain; opacity: .15; filter: grayscale(1) contrast(1.15);
+  -webkit-mask-image: radial-gradient(ellipse 62% 70% at 50% 62%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 62% 70% at 50% 62%, #000 50%, transparent 100%); }
 .hero-bg video { opacity: 0; transition: opacity .8s ease; }
-.hero-bg video.on { opacity: .5; }
-.hero-bg::after { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(90deg, rgba(250,247,241,.94) 0%, rgba(250,247,241,.82) 42%, rgba(250,247,241,.30) 70%, rgba(250,247,241,.45) 100%),
-              linear-gradient(0deg, rgba(250,247,241,1) 0%, rgba(250,247,241,0) 22%); }
-@media (max-width: 900px) { .hero-bg img { opacity: .28; object-position: center 70%; } .hero-bg::after { background: linear-gradient(0deg, rgba(250,247,241,.9), rgba(250,247,241,.75)); } }
+.hero-bg video.on { opacity: .15; }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--paper) 0%, rgba(250,247,241,0) 14%); }
+@media (max-width: 900px) { .hero-bg img { width: 120vw; opacity: .10; } }
 .campus-switch { display: flex; align-items: center; gap: 4px; justify-content: flex-end; margin-top: 18px; font-size: .82rem; color: var(--muted); }
 .campus-switch span { margin-right: 6px; }
 .campus-switch button { font: inherit; color: var(--ink-2); background: none; border: 0; padding: 4px 8px; border-radius: 999px; cursor: pointer; border-bottom: 2px solid transparent; border-radius: 0; }
