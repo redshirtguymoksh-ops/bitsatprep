@@ -109,7 +109,11 @@
 <main>
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="hero hero-video">
+  <div class="hero-bg" aria-hidden="true">
+    <img src="assets/campus/hero-poster.webp" alt="" width="1280" height="720" fetchpriority="low">
+    <video muted loop playsinline preload="none" data-src-mp4="assets/campus/campuses.mp4"></video>
+  </div>
   <div class="wrap hero-grid">
     <div>
       <div id="resumeSlot"></div>
@@ -147,6 +151,12 @@
       <div class="preview-note"><b>4 questions swallowed 17 minutes.</b> You got 1 of them right. If a question is not moving after 90 seconds, mark it and move on.</div>
       <div class="preview-caption">Illustration with sample numbers</div>
     </div>
+  </div>
+  <div class="wrap campus-switch" role="group" aria-label="Choose the campus drawn in the background">
+    <span>In the background:</span>
+    <button type="button" data-campus="pilani" aria-pressed="true">Pilani</button>
+    <button type="button" data-campus="goa" aria-pressed="false">Goa</button>
+    <button type="button" data-campus="hyderabad" aria-pressed="false">Hyderabad</button>
   </div>
 </section>
 
@@ -326,21 +336,21 @@
       <div class="card campus">
         <picture>
           <source type="image/webp" srcset="assets/campus/pilani-640.webp 640w, assets/campus/pilani-1200.webp 1200w" sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 360px">
-          <img src="assets/campus/pilani-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the BITS Pilani campus">
+          <img src="assets/campus/pilani-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the clock-tower main building at BITS Pilani">
         </picture>
         <div class="campus-body"><h3>Pilani</h3><p class="small muted">The original campus, in Rajasthan.</p></div>
       </div>
       <div class="card campus">
         <picture>
           <source type="image/webp" srcset="assets/campus/goa-640.webp 640w, assets/campus/goa-1200.webp 1200w" sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 360px">
-          <img src="assets/campus/goa-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the BITS Goa campus">
+          <img src="assets/campus/goa-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the domed main building at BITS Goa">
         </picture>
         <div class="campus-body"><h3>Goa</h3><p class="small muted">K K Birla Goa Campus, by the Zuari river.</p></div>
       </div>
       <div class="card campus">
         <picture>
           <source type="image/webp" srcset="assets/campus/hyderabad-640.webp 640w, assets/campus/hyderabad-1200.webp 1200w" sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 360px">
-          <img src="assets/campus/hyderabad-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the BITS Hyderabad campus">
+          <img src="assets/campus/hyderabad-640.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Line illustration of the main building at BITS Hyderabad">
         </picture>
         <div class="campus-body"><h3>Hyderabad</h3><p class="small muted">The newest of the three, near Hyderabad.</p></div>
       </div>
