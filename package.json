@@ -1,5 +1,5 @@
 {
-  "name": "bitsat-mock-test",
+  "name": "bitsatprep",
   "version": "1.0.0",
   "private": true,
   "description": "Free BITSAT mock tests with analysis and a mistake notebook. The site itself is plain files in public/. These two packages are used only by the optional AI helper in netlify/functions/coach.mjs.",

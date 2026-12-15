@@ -1,5 +1,5 @@
 /*
- * Optional AI helper for BitsatMockTest. Served at /api/coach.
+ * Optional AI helper for BitsatPrep. Served at /api/coach.
  *
  * It does two things, both for a student who has just finished a mock test:
  *   kind "explain"  - explains one question in a different way from the site's solution

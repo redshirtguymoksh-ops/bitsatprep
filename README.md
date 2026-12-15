@@ -1,8 +1,8 @@
-# BitsatMockTest
+# BitsatPrep
 
 Free BITSAT mock tests with analysis and a mistake notebook. No login. A student's attempts are saved only in their own browser.
 
-Working name and domain: **BitsatMockTest / bitsatmocktest.com** (the domain is not bought yet).
+Name and domain: **BitsatPrep / www.bitsatprep.com**.
 
 ## What is in this folder
 
@@ -79,7 +79,7 @@ Only copy dates from the official BITS site or brochure, never from news sites.
 
 ## Change the name or domain
 
-Search for `bitsatmocktest.com` and `BitsatMockTest` in `public/*.html`, `public/robots.txt` and `public/sitemap.xml`, and replace them.
+Search for `bitsatprep.com`, `BitsatPrep` and `Bitsat<em>Prep</em>` in `public/*.html`, `public/robots.txt` and `public/sitemap.xml`, and replace them.
 
 ## Where it is live
 
