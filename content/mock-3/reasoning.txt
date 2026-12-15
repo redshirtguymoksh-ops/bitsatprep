@@ -1,0 +1,252 @@
+### L01
+TOPIC: Analogy
+LEVEL: easy
+Q: Author is related to Novel in the same way as Composer is related to
+A: Orchestra
+B: Piano
+C: Symphony
+D: Conductor
+ANS: C
+SOL: An author is the person who creates a novel, so the relationship is "creator : what the creator produces". A composer creates a symphony. An orchestra performs the music, a piano is an instrument it may be played on, and a conductor directs the performance; none of these is what the composer produces.
+
+### L02
+TOPIC: Classification
+LEVEL: easy
+Q: Three of the following four are alike in a certain way and one is different. Which is the odd one out?
+A: Copper
+B: Bronze
+C: Aluminium
+D: Zinc
+ANS: B
+SOL: Copper, aluminium and zinc are pure metals, each a chemical element. Bronze is an alloy, a mixture made mainly of copper and tin, so it is not an element. Bronze is the odd one out. All four are non-magnetic, so magnetism does not single out any of them.
+
+### L03
+TOPIC: Classification
+LEVEL: medium
+Q: Three of the following four numbers are alike in a certain way and one is different. Which is the odd one out?
+A: 253
+B: 187
+C: 362
+D: 374
+ANS: C
+SOL: In 253, 187 and 374 the middle digit is the sum of the two outer digits: \( 2 + 3 = 5 \), \( 1 + 7 = 8 \) and \( 3 + 4 = 7 \). Because of this, each of them is a multiple of 11: \( 253 = 11 \times 23 \), \( 187 = 11 \times 17 \) and \( 374 = 11 \times 34 \). In 362 the outer digits add up to 5, not 6, and 362 is not divisible by 11. So 362 is the odd one out. Simpler features do not single out any other number: two of the numbers are even and two are odd, and none of them is a perfect square or a multiple of 3.
+
+### L04
+TOPIC: Series Completion
+LEVEL: easy
+Q: Find the next number in the series: 2, 6, 12, 20, 30, ?
+A: 40
+B: 42
+C: 44
+D: 36
+ANS: B
+SOL: Each term is a number multiplied by the next number: \( 1 \times 2 = 2 \), \( 2 \times 3 = 6 \), \( 3 \times 4 = 12 \), \( 4 \times 5 = 20 \), \( 5 \times 6 = 30 \). The next term is \( 6 \times 7 = 42 \). The differences 4, 6, 8, 10 confirm it: the next difference is 12, and \( 30 + 12 = 42 \).
+
+### L05
+TOPIC: Series Completion
+LEVEL: medium
+Q: Find the next letter in the series: C, F, E, H, G, J, ?
+A: I
+B: K
+C: H
+D: L
+ANS: A
+SOL: Use letter positions (A = 1, B = 2, ..., Z = 26). The series is 3, 6, 5, 8, 7, 10. Two steps alternate: move 3 places forward, then 1 place back. After J (10) the next step is 1 place back, giving 9, which is I. The same answer comes from reading the odd-numbered terms on their own: C, E, G go up by 2, so the next one is I. K would come from moving forward again, which breaks the alternation.
+
+### L06
+TOPIC: Series Completion
+LEVEL: hard
+Q: Find the next number in the series: 0, 6, 24, 60, 120, ?
+A: 180
+B: 216
+C: 200
+D: 210
+ANS: D
+SOL: Each term is a cube minus the number itself: \( 1^3 - 1 = 0 \), \( 2^3 - 2 = 6 \), \( 3^3 - 3 = 24 \), \( 4^3 - 4 = 60 \), \( 5^3 - 5 = 120 \). The next term is \( 6^3 - 6 = 216 - 6 = 210 \). Equivalently, each term is the product of three consecutive numbers, and \( 5 \times 6 \times 7 = 210 \). Check with differences: 6, 18, 36, 60 have differences 12, 18, 24, so the next is 30, the next difference is 90, and \( 120 + 90 = 210 \). 216 is the trap: it is \( 6^3 \) without subtracting 6.
+
+### L07
+TOPIC: Coding–Decoding
+LEVEL: easy
+Q: In a certain code, CAT is written as 24. How is DOG written in that code?
+A: 26
+B: 24
+C: 25
+D: 27
+ANS: A
+SOL: Use letter positions (A = 1, B = 2, ..., Z = 26). For CAT: C = 3, A = 1 and T = 20, and \( 3 + 1 + 20 = 24 \), so the code is the sum of the positions of the letters. For DOG: D = 4, O = 15 and G = 7, and \( 4 + 15 + 7 = 26 \).
+
+### L08
+TOPIC: Coding–Decoding
+LEVEL: medium
+Q: In a certain code, GARDEN is written as AGDRNE. How is PLANET written in that code?
+A: PLNAET
+B: LPANTE
+C: TENALP
+D: LPNATE
+ANS: D
+SOL: Split GARDEN into pairs of letters: GA, RD, EN. Each pair is written in reverse order: AG, DR, NE, which gives AGDRNE. Split PLANET the same way: PL, AN, ET. Reversing each pair gives LP, NA, TE, so the code is LPNATE. TENALP reverses the whole word, PLNAET swaps only the middle pair, and LPANTE leaves the middle pair unswapped.
+
+### L09
+TOPIC: Blood Relations
+LEVEL: easy
+Q: Introducing a woman, Vikram (a man) says, "Her mother is the only daughter of my mother." How is the woman related to Vikram?
+A: Sister
+B: Niece
+C: Daughter
+D: Cousin
+ANS: B
+SOL: Vikram is a man, so the only daughter of his mother is his sister. The woman's mother is therefore Vikram's sister, which makes the woman his sister's daughter, that is, his niece.
+
+### L10
+TOPIC: Blood Relations
+LEVEL: medium
+Q: Q and S are the only two children of R. T is the husband of R. P is the husband of Q. How is P related to T?
+A: Son-in-law
+B: Son
+C: Brother-in-law
+D: Nephew
+ANS: A
+SOL: R's husband is T, so T is the father of R's children, Q and S. P is Q's husband, so P is married to T's daughter. The husband of one's daughter is one's son-in-law, so P is T's son-in-law. P is S's brother-in-law, not T's, which is the trap in option C.
+
+### L11
+TOPIC: Direction Sense
+LEVEL: easy
+Q: Meena walks 10 m towards the north. She turns right and walks 6 m, then turns right again and walks 10 m. Where is she now with respect to her starting point?
+A: 6 m to the west
+B: 16 m to the east
+C: 10 m to the north
+D: 6 m to the east
+ANS: D
+SOL: Walking north and turning right makes her face east; turning right again makes her face south. So she goes 10 m north, 6 m east and 10 m south. The north and south walks cancel, leaving her 6 m to the east of her starting point.
+
+### L12
+TOPIC: Direction Sense
+LEVEL: medium
+Q: Rakesh walks 7 km towards the west. He turns left and walks 5 km, turns left again and walks 7 km, and then turns right and walks 3 km. How far and in which direction is his starting point from where he is now?
+A: 8 km to the south
+B: 2 km to the north
+C: 8 km to the north
+D: 15 km to the north
+ANS: C
+SOL: Facing west, a left turn makes him face south; another left turn makes him face east; a right turn then makes him face south again. So he walks 7 km west, 5 km south, 7 km east and 3 km south. The west and east walks cancel, and he has gone \( 5 + 3 = 8 \) km south. He is 8 km south of his starting point, so the starting point is 8 km to the north of him. Option A gives his own position from the start, which answers the reverse question.
+
+### L13
+TOPIC: Logical Deduction
+LEVEL: easy
+Q: Statements: All doctors are graduates. All graduates are readers. Conclusions: I. All doctors are readers. II. All readers are graduates. Taking the statements to be true, which of the conclusions logically follows?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Both I and II follow
+D: Neither I nor II follows
+ANS: A
+SOL: Every doctor is a graduate and every graduate is a reader, so every doctor is a reader; conclusion I follows. "All graduates are readers" does not mean that all readers are graduates, because there may be readers who never graduated. So conclusion II does not follow, and only I follows.
+
+### L14
+TOPIC: Logical Deduction
+LEVEL: medium
+Q: Statements: All books are pages. Some pages are pens. Conclusions: I. Some books are pens. II. No book is a pen. Taking the statements to be true, which of the following is correct?
+A: Only conclusion I follows
+B: Only conclusion II follows
+C: Either conclusion I or conclusion II follows
+D: Neither I nor II follows
+ANS: C
+SOL: The pages that are pens may or may not include some books, so neither conclusion is certain on its own. But the two conclusions are about the same two groups and cover every possibility: either at least one book is a pen (I), or no book is a pen (II). Exactly one of them must be true, so the correct choice is "either I or II follows". Option D would be right only if the two conclusions did not cover every case between them.
+
+### L15
+TOPIC: Arrangement
+LEVEL: medium
+Q: Six friends, Arjun, Bhumi, Chetna, Dhruv, Ishaan and Farah, sit in a row of six chairs, all facing south. Dhruv sits at the western end of the row. Bhumi sits immediately to the right of Ishaan. Exactly two people sit between Arjun and Dhruv. Neither Ishaan nor Chetna sits at an end of the row. Who sits at the eastern end of the row?
+A: Ishaan
+B: Farah
+C: Chetna
+D: Dhruv
+ANS: B
+SOL: Everyone faces south, so each person's right hand points west and left hand points east. Number the chairs 1 to 6 from the friends' left (the eastern end) to their right (the western end). Dhruv is at the western end, chair 6, and Arjun has two people between him and Dhruv, so Arjun is in chair 3. Ishaan and Bhumi sit side by side with Bhumi on Ishaan's right, so they take chairs 1 and 2 or chairs 4 and 5; chairs 1 and 2 would put Ishaan at an end, so they are in chairs 4 and 5. Farah and Chetna fill chairs 1 and 2, and Chetna is not at an end, so Chetna is in chair 2 and Farah in chair 1, the eastern end. Choosing Dhruv mixes up east and west, forgetting that the row faces south.
+
+### L16
+TOPIC: Arrangement
+LEVEL: easy
+Q: Among five friends, P is taller than Q but shorter than R. S is shorter than Q. T is taller than R. No two friends are of the same height. Who is the third tallest?
+A: R
+B: Q
+C: T
+D: P
+ANS: D
+SOL: From the first statement, R is taller than P and P is taller than Q. S is shorter than Q, so S comes below Q. T is taller than R, so T comes above R. The full order from tallest to shortest is T, R, P, Q, S, so the third tallest is P.
+
+### L17
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: 1 August 2026 is a Saturday. On which date does the last Monday of August 2026 fall?
+A: 31 August
+B: 30 August
+C: 24 August
+D: 29 August
+ANS: A
+SOL: If 1 August is a Saturday, then 2 August is a Sunday and 3 August is a Monday. Mondays come every 7 days, so they fall on 3, 10, 17, 24 and 31 August. August has 31 days, so 31 August is the last Monday. Stopping at 24 August misses the fifth Monday, and 30 August is a Sunday.
+
+### L18
+TOPIC: Calendar & Clock
+LEVEL: medium
+Q: A wall clock is seen in a mirror hanging on the opposite wall, and its reflection appears to show the time 4:20. What is the actual time shown by the clock?
+A: 8:40
+B: 7:40
+C: 7:20
+D: 8:20
+ANS: B
+SOL: A mirror swaps left and right, so a hand that is a certain angle clockwise from 12 appears the same angle anticlockwise from 12. The shortcut is that the actual time and the mirror time add up to 12:00, so the actual time is \( 11{:}60 - 4{:}20 = 7{:}40 \). Check with angles: at 7:40 the minute hand is at 240 degrees and the hour hand at \( 7 \times 30 + 20 = 230 \) degrees from the 12. In the mirror these become 120 degrees and 130 degrees, which is exactly where the hands are at 4:20 (minute hand at the 4, hour hand a third of the way from 4 to 5).
+
+### L19
+TOPIC: Cubes & Dice
+LEVEL: medium
+Q: A solid cube of side 5 cm is painted blue on all six faces and then cut into 125 small cubes of side 1 cm each. How many of the small cubes have paint on exactly two faces?
+A: 24
+B: 54
+C: 60
+D: 36
+ANS: D
+SOL: A small cube has exactly two painted faces when it lies on an edge of the big cube but not at a corner. Each edge has 5 small cubes; leaving out the 2 corner cubes leaves 3. The cube has 12 edges, so there are \( 12 \times 3 = 36 \) such cubes. 54 is the number with exactly one painted face (\( 6 \times 3 \times 3 \)), 24 comes from wrongly using 2 cubes per edge, and 60 from counting all 5 cubes on every edge, corners included (each corner cube actually has three painted faces).
+
+### L20
+TOPIC: Statement & Conclusion
+LEVEL: medium
+Q: Statement: An advertisement for a music app reads, "Learn to play the guitar in just 30 days with our daily video lessons." Assumptions: I. Some people want to learn to play the guitar. II. It is possible to learn to play the guitar to some level in 30 days of daily lessons. Which of the assumptions is implicit in the statement?
+A: Only assumption I is implicit
+B: Only assumption II is implicit
+C: Both I and II are implicit
+D: Neither I nor II is implicit
+ANS: C
+SOL: An advertisement is written to attract buyers, so it takes for granted that there are people who want what it offers; I is implicit. Its promise of learning "in just 30 days" makes sense only if the advertiser believes such progress is possible in that time; II is also implicit. Both assumptions are implicit.
+
+### LB1
+TOPIC: Arrangement
+LEVEL: hard
+Q: Six friends, Neel, Ojas, Prisha, Rhea, Sana and Tara, sit at equal distances around a circular table, all facing away from the centre. Ojas sits second to the right of Neel. Rhea sits immediately to the left of Neel. Sana sits immediately to the left of Rhea. Prisha is not an immediate neighbour of Neel. Who sits immediately to the right of Prisha?
+A: Ojas
+B: Sana
+C: Tara
+D: Rhea
+ANS: B
+SOL: Number the seats 1 to 6 going round in the direction of each person's right hand (for people facing away from the centre, this is clockwise when the table is seen from above), with Neel in seat 1. Ojas is second to Neel's right, in seat 3. Rhea is immediately to Neel's left, in seat 6, and Sana is immediately to Rhea's left, in seat 5. Seats 2 and 4 are left for Prisha and Tara; seat 2 is next to Neel, so Prisha is in seat 4 and Tara in seat 2. Going round to the right the order is Neel, Tara, Ojas, Prisha, Sana, Rhea, so the person immediately to Prisha's right is Sana. Ojas is the person on her left, which is the trap.
+
+### LB2
+TOPIC: Calendar & Clock
+LEVEL: hard
+Q: At what time between 5 o'clock and 6 o'clock are the hour hand and the minute hand of a clock exactly together (one on top of the other)?
+A: \( 27\frac{3}{11} \) minutes past 5
+B: 25 minutes past 5
+C: \( 26\frac{4}{11} \) minutes past 5
+D: \( 32\frac{8}{11} \) minutes past 5
+ANS: A
+SOL: At 5:00 the hour hand is at 150 degrees from the 12 and the minute hand is at 0 degrees. The minute hand moves 6 degrees per minute and the hour hand 0.5 degree per minute, so the minute hand gains 5.5 degrees every minute. It must gain 150 degrees to catch up, which takes \( 150 \div 5.5 = \frac{300}{11} = 27\frac{3}{11} \) minutes. 25 minutes past 5 forgets that the hour hand keeps moving after 5:00, and at \( 32\frac{8}{11} \) minutes past 5 the minute hand is already 30 degrees ahead of the hour hand.
+
+### LB3
+TOPIC: Logical Deduction
+LEVEL: hard
+Q: A vase was broken by exactly one of four children. Pallavi says, "Qadir broke it." Qadir says, "Shreya broke it." Ronit says, "I did not break it." Shreya says, "Qadir is lying." If exactly one of these four statements is true, who broke the vase?
+A: Pallavi
+B: Qadir
+C: Ronit
+D: Shreya
+ANS: C
+SOL: Qadir's statement and Shreya's statement contradict each other, so exactly one of them is true. Since only one statement in all is true, Pallavi's and Ronit's statements must both be false. Ronit's statement "I did not break it" being false means Ronit broke the vase. Check: with Ronit as the culprit, Pallavi is wrong, Qadir is wrong, Ronit is lying, and Shreya's claim that Qadir is lying is true, so exactly one statement is true. Testing the others fails: if Pallavi or Shreya broke it, two statements are true, and if Qadir broke it, three are true.

@@ -1,0 +1,472 @@
+### M01
+TOPIC: Sets, Relations & Functions
+LEVEL: easy
+Q: Let \( A \) be a set with 3 elements and \( B \) a set with 4 elements. The number of one-one functions from \( A \) to \( B \) is
+A: \( 64 \)
+B: \( 81 \)
+C: \( 24 \)
+D: \( 4 \)
+ANS: C
+SOL: A one-one function sends the 3 elements of \( A \) to 3 different elements of \( B \). The first element has 4 choices, the second 3 and the third 2, so the number is \( 4 \times 3 \times 2 = 24 \). Trap: \( 4^3 = 64 \) counts all functions from \( A \) to \( B \), \( 3^4 = 81 \) counts functions from \( B \) to \( A \), and \( \binom{4}{3} = 4 \) only chooses the set of images without deciding which element goes where.
+
+### M02
+TOPIC: Sets, Relations & Functions
+LEVEL: medium
+Q: The range of the function \( f(x) = \dfrac{x^2 + x + 1}{x^2 + 1} \), \( x \in \mathbb{R} \), is
+A: \( \left[\dfrac{1}{2}, \dfrac{3}{2}\right] \)
+B: \( \left(\dfrac{1}{2}, \dfrac{3}{2}\right) \)
+C: \( \left[\dfrac{1}{3}, 3\right] \)
+D: \( \left[0, \dfrac{3}{2}\right] \)
+ANS: A
+SOL: Write \( f(x) = 1 + \frac{x}{x^2 + 1} \). For real \( x \), \( x^2 + 1 \ge 2|x| \), so \( \frac{x}{x^2 + 1} \) lies between \( -\frac{1}{2} \) and \( \frac{1}{2} \), with \( -\frac{1}{2} \) reached at \( x = -1 \) and \( \frac{1}{2} \) at \( x = 1 \). Hence the range is \( \left[\frac{1}{2}, \frac{3}{2}\right] \) (check: \( f(-1) = \frac{1}{2} \), \( f(1) = \frac{3}{2} \)). Trap: the end values are actually reached, so the open interval is wrong; \( \left[\frac{1}{3}, 3\right] \) is the range of the different function \( \frac{x^2 - x + 1}{x^2 + x + 1} \).
+
+### M03
+TOPIC: Complex Numbers
+LEVEL: easy
+Q: The value of \( \dfrac{(1 + i)^{6}}{(1 - i)^{4}} \), where \( i = \sqrt{-1} \), is
+A: \( -2i \)
+B: \( 2 \)
+C: \( -2 \)
+D: \( 2i \)
+ANS: D
+SOL: \( (1 + i)^2 = 2i \), so \( (1 + i)^6 = (2i)^3 = 8i^3 = -8i \). Also \( (1 - i)^2 = -2i \), so \( (1 - i)^4 = (-2i)^2 = -4 \). Hence the value is \( \frac{-8i}{-4} = 2i \). Trap: taking \( i^3 = i \) gives \( (1 + i)^6 = 8i \) and the wrong answer \( -2i \).
+
+### M04
+TOPIC: Complex Numbers
+LEVEL: medium
+Q: If \( \omega \) is a non-real cube root of unity, then \( \left(3 + 5\omega + 3\omega^2\right)^{4} \) equals
+A: \( 16 \)
+B: \( 16\omega \)
+C: \( 16\omega^2 \)
+D: \( -16\omega \)
+ANS: B
+SOL: Since \( 1 + \omega + \omega^2 = 0 \), we have \( 3 + 5\omega + 3\omega^2 = 3(1 + \omega + \omega^2) + 2\omega = 2\omega \). So the expression is \( (2\omega)^4 = 16\omega^4 = 16\omega^3 \cdot \omega = 16\omega \). Trap: \( \omega^4 \) is \( \omega \), not \( \omega^2 \) or 1, because only \( \omega^3 = 1 \).
+
+### M05
+TOPIC: Quadratic Equations
+LEVEL: easy
+Q: One root of the equation \( x^2 - 12x + k = 0 \) is three times the other. The value of \( k \) is
+A: \( 36 \)
+B: \( 27 \)
+C: \( 9 \)
+D: \( 18 \)
+ANS: B
+SOL: Let the roots be \( a \) and \( 3a \). Their sum is \( 4a = 12 \), so \( a = 3 \) and the roots are 3 and 9. Their product is \( k = 27 \). Trap: 9 is the larger root, not the product, and \( k = 36 \) makes the two roots equal (both 6).
+
+### M06
+TOPIC: Quadratic Equations
+LEVEL: hard
+Q: Let \( \alpha \) and \( \beta \) be the roots of \( x^2 - x - 1 = 0 \). The value of \( \alpha^{10} + \beta^{10} \) is
+A: \( 76 \)
+B: \( 199 \)
+C: \( 55 \)
+D: \( 123 \)
+ANS: D
+SOL: Since \( \alpha^2 = \alpha + 1 \), multiplying by \( \alpha^{n-2} \) gives \( \alpha^n = \alpha^{n-1} + \alpha^{n-2} \), and the same holds for \( \beta \). So \( a_n = \alpha^n + \beta^n \) satisfies \( a_n = a_{n-1} + a_{n-2} \). Here \( a_1 = \alpha + \beta = 1 \) and \( a_2 = (\alpha + \beta)^2 - 2\alpha\beta = 1 + 2 = 3 \). The terms are \( 1, 3, 4, 7, 11, 18, 29, 47, 76, 123 \), so \( a_{10} = 123 \). Trap: 76 and 199 are the 9th and 11th terms (an off-by-one slip), and 55 is the 10th Fibonacci number, which starts from 1, 1 instead of 1, 3.
+
+### M07
+TOPIC: Sequences & Series
+LEVEL: easy
+Q: Three geometric means are inserted between 2 and 162. The middle one of these three means is
+A: \( 18 \)
+B: \( 54 \)
+C: \( 82 \)
+D: \( 6 \)
+ANS: A
+SOL: The five numbers \( 2, ar, ar^2, ar^3, 162 \) form a GP with \( a = 2 \) and \( 2r^4 = 162 \), so \( r^4 = 81 \) and \( r = \pm 3 \). The middle mean is \( ar^2 = 2 \times 9 = 18 \), the same for both signs of \( r \) (it is also \( \sqrt{2 \times 162} \)). Trap: 82 is the arithmetic mean of 2 and 162, and 6 and 54 are the other two geometric means.
+
+### M08
+TOPIC: Sequences & Series
+LEVEL: medium
+Q: The value of \( \displaystyle\sum_{k=1}^{24} \dfrac{1}{\sqrt{k} + \sqrt{k + 1}} \) is
+A: \( 5 \)
+B: \( 2\sqrt{6} - 1 \)
+C: \( 4 \)
+D: \( -4 \)
+ANS: C
+SOL: Rationalising, \( \frac{1}{\sqrt{k} + \sqrt{k + 1}} = \frac{\sqrt{k + 1} - \sqrt{k}}{(k + 1) - k} = \sqrt{k + 1} - \sqrt{k} \). The sum telescopes: \( (\sqrt{2} - \sqrt{1}) + (\sqrt{3} - \sqrt{2}) + \dots + (\sqrt{25} - \sqrt{24}) = \sqrt{25} - 1 = 4 \). Trap: forgetting the \( -\sqrt{1} \) gives 5, stopping at \( \sqrt{24} \) gives \( 2\sqrt{6} - 1 \), and writing each term as \( \sqrt{k} - \sqrt{k + 1} \) gives \( -4 \).
+
+### M09
+TOPIC: Permutations & Combinations
+LEVEL: easy
+Q: The number of ways in which 5 people can sit around a round table so that two particular people always sit next to each other is
+A: \( 12 \)
+B: \( 24 \)
+C: \( 48 \)
+D: \( 6 \)
+ANS: A
+SOL: Tie the two particular people together as one unit. Then 4 units sit around the table in \( (4 - 1)! = 6 \) ways, and the two people can swap places within their unit in 2 ways. Total \( = 6 \times 2 = 12 \). Trap: 6 forgets the swap, and 48 uses \( 4! \) as if the seats were in a row.
+
+### M10
+TOPIC: Permutations & Combinations
+LEVEL: medium
+Q: Three different numbers are chosen from \( \{1, 2, 3, \dots, 15\} \). The number of ways of choosing them so that their sum is even is
+A: \( 224 \)
+B: \( 196 \)
+C: \( 455 \)
+D: \( 231 \)
+ANS: D
+SOL: The set has 7 even numbers and 8 odd numbers. A sum of three numbers is even when all three are even, or exactly two are odd. All even: \( \binom{7}{3} = 35 \). Two odd and one even: \( \binom{8}{2} \times 7 = 196 \). Total \( = 35 + 196 = 231 \). Trap: 196 is only the second case, 224 counts the choices with an odd sum, and \( \binom{15}{3} = 455 \) counts every choice.
+
+### M11
+TOPIC: Binomial Theorem
+LEVEL: medium
+Q: The coefficient of \( x^4 \) in the expansion of \( \left(1 + x + x^2\right)(1 - x)^{6} \) is
+A: \( 15 \)
+B: \( 10 \)
+C: \( -10 \)
+D: \( 50 \)
+ANS: B
+SOL: The coefficients of \( x^2, x^3, x^4 \) in \( (1 - x)^6 \) are \( 15, -20, 15 \). Multiplying by \( 1 + x + x^2 \), the coefficient of \( x^4 \) is \( 15 + (-20) + 15 = 10 \). (Shortcut: \( (1 + x + x^2)(1 - x) = 1 - x^3 \), so the product is \( (1 - x^3)(1 - x)^5 \), giving \( 5 - (-5) = 10 \).) Trap: dropping the minus sign of \( -20 \) gives 50, and 15 uses only the \( 1 \) from the first bracket.
+
+### M12
+TOPIC: Matrices & Determinants
+LEVEL: easy
+Q: If \( A \) and \( B \) are symmetric matrices of the same order, then the matrix \( AB - BA \) is always
+A: symmetric
+B: the zero matrix
+C: skew-symmetric
+D: the identity matrix
+ANS: C
+SOL: Using \( (XY)^T = Y^T X^T \) and \( A^T = A \), \( B^T = B \): \( (AB - BA)^T = B^T A^T - A^T B^T = BA - AB = -(AB - BA) \). So \( AB - BA \) is skew-symmetric. Trap: it is the zero matrix only when \( A \) and \( B \) commute, which is not true in general; for example \( A = \begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix} \), \( B = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix} \) give \( AB - BA = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix} \).
+
+### M13
+TOPIC: Matrices & Determinants
+LEVEL: medium
+Q: The set of all real values of \( x \) for which \( \begin{vmatrix} x & 1 & 1 \\ 1 & x & 1 \\ 1 & 1 & x \end{vmatrix} = 0 \) is
+A: \( \{1, -2\} \)
+B: \( \{-1, 2\} \)
+C: \( \{1\} \)
+D: \( \{1, 2\} \)
+ANS: A
+SOL: Add all columns to the first: every entry of the first column becomes \( x + 2 \). Taking it out and subtracting the first row from the others gives \( (x + 2)\begin{vmatrix} 1 & 1 & 1 \\ 0 & x - 1 & 0 \\ 0 & 0 & x - 1 \end{vmatrix} = (x + 2)(x - 1)^2 \). This is zero for \( x = 1 \) and \( x = -2 \). Trap: stopping after spotting \( x = 1 \) (two equal rows) misses the factor \( x + 2 \), and \( \{-1, 2\} \) is a sign slip.
+
+### M14
+TOPIC: Trigonometry
+LEVEL: easy
+Q: The value of \( \tan 75^\circ - \tan 15^\circ \) is
+A: \( 4 \)
+B: \( \sqrt{3} \)
+C: \( 2 \)
+D: \( 2\sqrt{3} \)
+ANS: D
+SOL: \( \tan 75^\circ = \tan(45^\circ + 30^\circ) = \frac{1 + \frac{1}{\sqrt{3}}}{1 - \frac{1}{\sqrt{3}}} = 2 + \sqrt{3} \), and similarly \( \tan 15^\circ = 2 - \sqrt{3} \). So the difference is \( 2\sqrt{3} \). Trap: 4 is the sum \( \tan 75^\circ + \tan 15^\circ \), not the difference.
+
+### M15
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The value of \( \sin 10^\circ \sin 50^\circ \sin 70^\circ \) is
+A: \( \dfrac{1}{4} \)
+B: \( \dfrac{1}{8} \)
+C: \( \dfrac{\sqrt{3}}{8} \)
+D: \( \dfrac{1}{16} \)
+ANS: B
+SOL: Use \( \sin\theta \sin(60^\circ - \theta)\sin(60^\circ + \theta) = \frac{1}{4}\sin 3\theta \). With \( \theta = 10^\circ \), the angles are \( 10^\circ, 50^\circ, 70^\circ \), so the product is \( \frac{1}{4}\sin 30^\circ = \frac{1}{8} \). Trap: \( \frac{1}{4} \) forgets to multiply by \( \sin 30^\circ \), and \( \frac{\sqrt{3}}{8} \) is the value of \( \sin 20^\circ \sin 40^\circ \sin 80^\circ \).
+
+### M16
+TOPIC: Trigonometry
+LEVEL: medium
+Q: The set of all real solutions of \( \tan^{-1}(2x) + \tan^{-1}(3x) = \dfrac{\pi}{4} \) is
+A: \( \{-1\} \)
+B: \( \left\{\dfrac{1}{6}, -1\right\} \)
+C: \( \left\{\dfrac{1}{6}\right\} \)
+D: \( \left\{-\dfrac{1}{6}\right\} \)
+ANS: C
+SOL: Taking tan of both sides, \( \frac{2x + 3x}{1 - 6x^2} = 1 \), so \( 6x^2 + 5x - 1 = 0 \), that is \( (6x - 1)(x + 1) = 0 \), giving \( x = \frac{1}{6} \) or \( x = -1 \). For \( x = -1 \) both inverse tangents are negative, so their sum is negative (it is \( -\frac{3\pi}{4} \)) and cannot be \( \frac{\pi}{4} \). For \( x = \frac{1}{6} \): \( \tan^{-1}\frac{1}{3} + \tan^{-1}\frac{1}{2} = \frac{\pi}{4} \). So only \( x = \frac{1}{6} \) works. Trap: taking tan of both sides can add false roots, so every root must be checked; keeping both gives option B.
+
+### M17
+TOPIC: Straight Lines & Circles
+LEVEL: easy
+Q: The equation of the line through \( (2, 3) \) that is perpendicular to the line \( 3x - 4y + 5 = 0 \) is
+A: \( 3x - 4y + 6 = 0 \)
+B: \( 4x - 3y + 1 = 0 \)
+C: \( 4x + 3y + 17 = 0 \)
+D: \( 4x + 3y = 17 \)
+ANS: D
+SOL: A line perpendicular to \( 3x - 4y + 5 = 0 \) has the form \( 4x + 3y = c \). It passes through \( (2, 3) \), so \( c = 8 + 9 = 17 \), giving \( 4x + 3y = 17 \). Trap: A is the parallel line through \( (2, 3) \), B also passes through \( (2, 3) \) but has slope \( \frac{4}{3} \) instead of \( -\frac{4}{3} \), and C has the sign of the constant wrong.
+
+### M18
+TOPIC: Straight Lines & Circles
+LEVEL: medium
+Q: The radii of all the circles that touch both coordinate axes and pass through the point \( (2, 1) \) are
+A: \( 1 \) and \( 5 \)
+B: \( 5 \) only
+C: \( 1 \) only
+D: \( \sqrt{5} \) only
+ANS: A
+SOL: The point \( (2, 1) \) is in the first quadrant, so such a circle has centre \( (r, r) \) and radius \( r \). Passing through \( (2, 1) \): \( (2 - r)^2 + (1 - r)^2 = r^2 \), that is \( r^2 - 6r + 5 = 0 \), so \( r = 1 \) or \( r = 5 \). Both work: centre \( (1, 1) \) radius 1, and centre \( (5, 5) \) radius 5. Trap: a quadratic in \( r \) gives two circles here, so "only" is wrong; \( \sqrt{5} \) is just the distance of \( (2, 1) \) from the origin.
+
+### M19
+TOPIC: Conic Sections
+LEVEL: easy
+Q: The directrix of the parabola \( (y - 2)^2 = 8(x + 1) \) is
+A: \( x = 1 \)
+B: \( x = -2 \)
+C: \( x = -3 \)
+D: \( x = 3 \)
+ANS: C
+SOL: Comparing with \( Y^2 = 4aX \), where \( X = x + 1 \) and \( Y = y - 2 \), gives \( a = 2 \). The vertex is \( (-1, 2) \) and the parabola opens to the right, so the directrix is \( X = -a \), that is \( x + 1 = -2 \), or \( x = -3 \). Trap: \( x = 1 \) is the line through the focus \( (1, 2) \), and \( x = -2 \) is the directrix of \( y^2 = 8x \), forgetting the shift.
+
+### M20
+TOPIC: Conic Sections
+LEVEL: medium
+Q: The line \( y = 2x + c \) touches the ellipse \( \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1 \). The value of \( c \) is
+A: \( \pm\sqrt{55} \)
+B: \( \pm\sqrt{73} \)
+C: \( \pm 5 \)
+D: \( \pm 2\sqrt{13} \)
+ANS: B
+SOL: The line \( y = mx + c \) touches \( \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \) when \( c^2 = a^2 m^2 + b^2 \). Here \( c^2 = 16 \times 4 + 9 = 73 \), so \( c = \pm\sqrt{73} \). (Check: putting \( y = 2x + c \) into the ellipse gives \( 73x^2 + 64cx + 16c^2 - 144 = 0 \), whose discriminant is zero exactly when \( c^2 = 73 \).) Trap: \( a^2 m^2 - b^2 = 55 \) is the condition for a hyperbola, and \( 2\sqrt{13} \) swaps \( a^2 \) and \( b^2 \).
+
+### M21
+TOPIC: 3D Geometry
+LEVEL: easy
+Q: A line makes angles of \( 60^\circ \) and \( 45^\circ \) with the positive x-axis and the positive y-axis. The acute angle it makes with the z-axis is
+A: \( 45^\circ \)
+B: \( 60^\circ \)
+C: \( 30^\circ \)
+D: \( 75^\circ \)
+ANS: B
+SOL: The direction cosines satisfy \( \cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1 \), so \( \frac{1}{4} + \frac{1}{2} + \cos^2\gamma = 1 \) and \( \cos^2\gamma = \frac{1}{4} \). Then \( \cos\gamma = \pm\frac{1}{2} \), and the acute angle is \( 60^\circ \). Trap: 75 degrees comes from wrongly making the three angles add up to \( 180^\circ \).
+
+### M22
+TOPIC: 3D Geometry
+LEVEL: medium
+Q: The shortest distance between the lines \( \dfrac{x - 1}{1} = \dfrac{y + 1}{2} = \dfrac{z - 2}{2} \) and \( \dfrac{x}{2} = \dfrac{y - 1}{3} = \dfrac{z - 2}{2} \) is
+A: \( 6 \)
+B: \( \dfrac{2}{3} \)
+C: \( 4 \)
+D: \( 2 \)
+ANS: D
+SOL: The lines pass through \( P(1, -1, 2) \) and \( Q(0, 1, 2) \) with directions \( \vec{d_1} = (1, 2, 2) \) and \( \vec{d_2} = (2, 3, 2) \). Then \( \vec{d_1} \times \vec{d_2} = (4 - 6, 4 - 2, 3 - 4) = (-2, 2, -1) \), of length 3, and \( \overrightarrow{PQ} = (-1, 2, 0) \). Shortest distance \( = \frac{|\overrightarrow{PQ} \cdot (\vec{d_1} \times \vec{d_2})|}{|\vec{d_1} \times \vec{d_2}|} = \frac{|2 + 4 + 0|}{3} = 2 \). Trap: 6 forgets to divide by 3, and \( \frac{2}{3} \) divides by \( |\vec{d_1} \times \vec{d_2}|^2 = 9 \) instead of by its length.
+
+### M23
+TOPIC: Vectors
+LEVEL: easy
+Q: Which of the following is a unit vector perpendicular to both \( \hat{i} + \hat{j} \) and \( \hat{j} + \hat{k} \)?
+A: \( \dfrac{\hat{i} - \hat{j} + \hat{k}}{\sqrt{3}} \)
+B: \( \dfrac{\hat{i} + \hat{j} + \hat{k}}{\sqrt{3}} \)
+C: \( \dfrac{\hat{i} - \hat{j} + \hat{k}}{3} \)
+D: \( \dfrac{\hat{i} + \hat{j} - \hat{k}}{\sqrt{3}} \)
+ANS: A
+SOL: \( (\hat{i} + \hat{j}) \times (\hat{j} + \hat{k}) = \hat{i}(1 - 0) - \hat{j}(1 - 0) + \hat{k}(1 - 0) = \hat{i} - \hat{j} + \hat{k} \), whose length is \( \sqrt{3} \). So a unit vector perpendicular to both is \( \frac{\hat{i} - \hat{j} + \hat{k}}{\sqrt{3}} \). Check: its dot product with \( \hat{i} + \hat{j} \) and with \( \hat{j} + \hat{k} \) is 0. Trap: C has the right direction but length \( \frac{\sqrt{3}}{3} \), not 1; B and D have dot product 2 with \( \hat{i} + \hat{j} \).
+
+### M24
+TOPIC: Vectors
+LEVEL: medium
+Q: The diagonals of a parallelogram are the vectors \( 3\hat{i} + 2\hat{j} + 2\hat{k} \) and \( \hat{i} - 2\hat{j} + 2\hat{k} \). The area of the parallelogram is
+A: \( 12 \)
+B: \( 3 \)
+C: \( 6 \)
+D: \( 24 \)
+ANS: C
+SOL: If the diagonals are \( \vec{d_1} \) and \( \vec{d_2} \), the area is \( \frac{1}{2}|\vec{d_1} \times \vec{d_2}| \). Here \( \vec{d_1} \times \vec{d_2} = (2 \cdot 2 - 2(-2))\hat{i} - (3 \cdot 2 - 2 \cdot 1)\hat{j} + (3(-2) - 2 \cdot 1)\hat{k} = 8\hat{i} - 4\hat{j} - 8\hat{k} \), whose length is \( \sqrt{64 + 16 + 64} = 12 \). Area \( = \frac{12}{2} = 6 \). Trap: 12 uses the formula for adjacent sides, \( |\vec{a} \times \vec{b}| \), with the diagonals in place of the sides.
+
+### M25
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: easy
+Q: The value of \( \lim_{x \to 2} \dfrac{x^5 - 32}{x^3 - 8} \) is
+A: \( 4 \)
+B: \( \dfrac{5}{3} \)
+C: \( \dfrac{20}{3} \)
+D: \( 80 \)
+ANS: C
+SOL: Divide the top and bottom by \( x - 2 \) and use \( \lim_{x \to a} \frac{x^n - a^n}{x - a} = na^{n-1} \): the limit is \( \frac{5 \cdot 2^4}{3 \cdot 2^2} = \frac{80}{12} = \frac{20}{3} \). Trap: \( \frac{5}{3} \) keeps only the powers and forgets the factors \( 2^4 \) and \( 2^2 \), and 80 handles only the numerator.
+
+### M26
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: medium
+Q: The function \( f(x) = \dfrac{\sqrt{1 + x} - \sqrt[3]{1 + x}}{x} \) for \( x \ne 0 \), \( x > -1 \), is continuous at \( x = 0 \). Then \( f(0) \) equals
+A: \( \dfrac{1}{6} \)
+B: \( \dfrac{5}{6} \)
+C: \( 0 \)
+D: \( -\dfrac{1}{6} \)
+ANS: A
+SOL: Split the fraction: \( f(x) = \frac{(1 + x)^{1/2} - 1}{x} - \frac{(1 + x)^{1/3} - 1}{x} \). As \( x \to 0 \), \( \frac{(1 + x)^{n} - 1}{x} \to n \), so the limit is \( \frac{1}{2} - \frac{1}{3} = \frac{1}{6} \). For continuity, \( f(0) = \frac{1}{6} \). Trap: adding the two parts gives \( \frac{5}{6} \), and reversing the order of subtraction gives \( -\frac{1}{6} \).
+
+### M27
+TOPIC: Limits, Continuity & Differentiability
+LEVEL: hard
+Q: A differentiable function \( f \) satisfies \( f(x + y) = f(x) + f(y) + 2xy \) for all real \( x, y \), and \( f'(0) = 5 \). Then \( f(3) \) equals
+A: \( 15 \)
+B: \( 11 \)
+C: \( 33 \)
+D: \( 24 \)
+ANS: D
+SOL: Putting \( x = y = 0 \) gives \( f(0) = 2f(0) \), so \( f(0) = 0 \). Then \( f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \frac{f(h) + 2xh}{h} = f'(0) + 2x = 5 + 2x \). Integrating, \( f(x) = 5x + x^2 + C \), and \( f(0) = 0 \) gives \( C = 0 \). So \( f(3) = 15 + 9 = 24 \). Check: \( f(x) = x^2 + 5x \) satisfies the given equation. Trap: 11 is \( f'(3) \), 15 ignores the \( 2xy \) term, and 33 comes from wrongly taking \( f(x) = 5x + 2x^2 \).
+
+### M28
+TOPIC: Applications of Derivatives
+LEVEL: easy
+Q: The slope of the normal to the curve \( y = x^3 - 3x + 2 \) at the point \( (2, 4) \) is
+A: \( 9 \)
+B: \( -\dfrac{1}{9} \)
+C: \( \dfrac{1}{9} \)
+D: \( -9 \)
+ANS: B
+SOL: \( \frac{dy}{dx} = 3x^2 - 3 \), which is \( 12 - 3 = 9 \) at \( x = 2 \). This is the slope of the tangent, so the slope of the normal is \( -\frac{1}{9} \). Trap: 9 is the tangent slope; the normal slope is the negative reciprocal, not just the reciprocal \( \frac{1}{9} \) or the negative \( -9 \).
+
+### M29
+TOPIC: Applications of Derivatives
+LEVEL: medium
+Q: A wire of length 20 cm is bent into the shape of a sector of a circle (two radii and the arc between them). The greatest possible area of the sector is
+A: \( 25 \) cm\( ^2 \)
+B: \( \dfrac{100}{\pi} \) cm\( ^2 \)
+C: \( 50 \) cm\( ^2 \)
+D: \( 20 \) cm\( ^2 \)
+ANS: A
+SOL: Let the radius be \( r \) and the arc length \( l \). Then \( 2r + l = 20 \), and the area is \( \frac{1}{2}rl = \frac{1}{2}r(20 - 2r) = 10r - r^2 \). Its derivative \( 10 - 2r \) is zero at \( r = 5 \), and the second derivative \( -2 \) is negative, so this is a maximum. The greatest area is \( 50 - 25 = 25 \) cm\( ^2 \). Trap: \( \frac{100}{\pi} \) is the area if the whole wire were bent into a circle, which is not a sector with two radii.
+
+### M30
+TOPIC: Integral Calculus
+LEVEL: easy
+Q: The value of \( \displaystyle\int_0^{\pi/4} \tan^2 x \, dx \) is
+A: \( \dfrac{\pi}{4} - 1 \)
+B: \( 1 + \dfrac{\pi}{4} \)
+C: \( 1 - \dfrac{\pi}{4} \)
+D: \( \dfrac{1}{3} \)
+ANS: C
+SOL: Write \( \tan^2 x = \sec^2 x - 1 \). Then \( \int_0^{\pi/4} (\sec^2 x - 1) dx = \left[\tan x - x\right]_0^{\pi/4} = 1 - \frac{\pi}{4} \). Trap: \( \frac{\pi}{4} - 1 \) is negative, which is impossible for a positive integrand; \( \frac{1}{3} \) treats \( \tan^2 x \) like \( x^2 \).
+
+### M31
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The value of \( \displaystyle\int_2^3 \dfrac{dx}{x^2 - 1} \) is
+A: \( \ln\dfrac{3}{2} \)
+B: \( \dfrac{1}{2}\ln\dfrac{2}{3} \)
+C: \( \ln\dfrac{8}{3} \)
+D: \( \dfrac{1}{2}\ln\dfrac{3}{2} \)
+ANS: D
+SOL: Using partial fractions, \( \frac{1}{x^2 - 1} = \frac{1}{2}\left(\frac{1}{x - 1} - \frac{1}{x + 1}\right) \), so the integral is \( \frac{1}{2}\left[\ln\frac{x - 1}{x + 1}\right]_2^3 = \frac{1}{2}\left(\ln\frac{1}{2} - \ln\frac{1}{3}\right) = \frac{1}{2}\ln\frac{3}{2} \). Trap: forgetting the \( \frac{1}{2} \) gives \( \ln\frac{3}{2} \), writing the fraction upside down gives \( \frac{1}{2}\ln\frac{2}{3} \) (which is negative, impossible here), and \( \ln\frac{8}{3} \) wrongly integrates \( \frac{1}{x^2 - 1} \) as \( \ln(x^2 - 1) \).
+
+### M32
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \displaystyle\int_0^2 \left[x^2\right] dx \), where \( [t] \) denotes the greatest integer less than or equal to \( t \), is
+A: \( \dfrac{8}{3} \)
+B: \( 5 - \sqrt{2} - \sqrt{3} \)
+C: \( 6 - \sqrt{2} - \sqrt{3} \)
+D: \( 1 \)
+ANS: B
+SOL: On \( [0, 2) \), \( [x^2] \) is 0 for \( 0 \le x < 1 \), 1 for \( 1 \le x < \sqrt{2} \), 2 for \( \sqrt{2} \le x < \sqrt{3} \) and 3 for \( \sqrt{3} \le x < 2 \). So the integral is \( 1(\sqrt{2} - 1) + 2(\sqrt{3} - \sqrt{2}) + 3(2 - \sqrt{3}) = 5 - \sqrt{2} - \sqrt{3} \). Trap: \( \frac{8}{3} \) ignores the greatest integer function, D computes \( \int_0^2 [x]^2 dx \) instead, and C drops the \( -1 \) from the first piece.
+
+### M33
+TOPIC: Integral Calculus
+LEVEL: medium
+Q: The area of the region enclosed between the curves \( y = x^2 \) and \( y = 2|x| \) is
+A: \( \dfrac{8}{3} \)
+B: \( \dfrac{4}{3} \)
+C: \( \dfrac{16}{3} \)
+D: \( 4 \)
+ANS: A
+SOL: For \( x \ge 0 \) the curves meet where \( x^2 = 2x \), at \( x = 0 \) and \( x = 2 \), and the line is above the parabola in between. That half has area \( \int_0^2 (2x - x^2) dx = 4 - \frac{8}{3} = \frac{4}{3} \). The region is symmetric about the y-axis, so the total area is \( \frac{8}{3} \). Trap: \( \frac{4}{3} \) is only the right half, and 4 is only \( \int_0^2 2x dx \).
+
+### M34
+TOPIC: Differential Equations
+LEVEL: easy
+Q: The general solution of the differential equation \( \dfrac{dy}{dx} = e^{x - y} \) is (here \( C \) is an arbitrary constant)
+A: \( e^{-y} = e^{-x} + C \)
+B: \( e^{x + y} = C \)
+C: \( e^{y} = e^{x} + C \)
+D: \( y = x + C \)
+ANS: C
+SOL: Write \( \frac{dy}{dx} = \frac{e^x}{e^y} \) and separate the variables: \( e^y dy = e^x dx \). Integrating gives \( e^y = e^x + C \). Trap: A is the solution of \( \frac{dy}{dx} = e^{y - x} \), and \( y = x + C \) satisfies the equation only when \( C = 0 \).
+
+### M35
+TOPIC: Differential Equations
+LEVEL: medium
+Q: Let \( y(x) \) be the solution of \( x\dfrac{dy}{dx} = x + y \) for \( x > 0 \), with \( y(1) = 0 \). Then \( y\left(e^2\right) \) equals
+A: \( e^2 \)
+B: \( 2e \)
+C: \( e^2 + 1 \)
+D: \( 2e^2 \)
+ANS: D
+SOL: The equation is \( \frac{dy}{dx} - \frac{y}{x} = 1 \), which is linear with integrating factor \( e^{-\ln x} = \frac{1}{x} \). So \( \frac{d}{dx}\left(\frac{y}{x}\right) = \frac{1}{x} \), giving \( \frac{y}{x} = \ln x + c \). The condition \( y(1) = 0 \) gives \( c = 0 \), so \( y = x\ln x \) and \( y(e^2) = e^2 \times 2 = 2e^2 \). Trap: taking \( \ln e^2 \) as 1 gives \( e^2 \), and \( 2e \) mixes up \( e^2 \) with \( 2e \).
+
+### M36
+TOPIC: Probability
+LEVEL: easy
+Q: A card is drawn at random from a well-shuffled pack of 52 playing cards. The probability that it is a king or a heart is
+A: \( \dfrac{17}{52} \)
+B: \( \dfrac{4}{13} \)
+C: \( \dfrac{1}{4} \)
+D: \( \dfrac{1}{13} \)
+ANS: B
+SOL: \( P(\text{king or heart}) = P(\text{king}) + P(\text{heart}) - P(\text{king of hearts}) = \frac{4}{52} + \frac{13}{52} - \frac{1}{52} = \frac{16}{52} = \frac{4}{13} \). Trap: \( \frac{17}{52} \) counts the king of hearts twice.
+
+### M37
+TOPIC: Probability
+LEVEL: medium
+Q: A fair die is thrown 4 times. The probability of getting a six exactly twice is
+A: \( \dfrac{25}{216} \)
+B: \( \dfrac{25}{1296} \)
+C: \( \dfrac{1}{36} \)
+D: \( \dfrac{1}{6} \)
+ANS: A
+SOL: The number of sixes follows a binomial distribution with \( n = 4 \) and \( p = \frac{1}{6} \). So \( P(X = 2) = \binom{4}{2}\left(\frac{1}{6}\right)^2\left(\frac{5}{6}\right)^2 = 6 \times \frac{25}{1296} = \frac{25}{216} \). Trap: \( \frac{25}{1296} \) forgets the \( \binom{4}{2} = 6 \) orders in which the two sixes can come, and \( \frac{1}{36} \) ignores the other two throws.
+
+### M38
+TOPIC: Statistics
+LEVEL: easy
+Q: The mean deviation about the mean of the observations \( 2, 4, 6, 8, 10 \) is
+A: \( 8 \)
+B: \( 2\sqrt{2} \)
+C: \( 3 \)
+D: \( 2.4 \)
+ANS: D
+SOL: The mean is \( \frac{30}{5} = 6 \). The absolute deviations from 6 are \( 4, 2, 0, 2, 4 \), whose sum is 12. Mean deviation \( = \frac{12}{5} = 2.4 \). Trap: 8 is the variance and \( 2\sqrt{2} \) the standard deviation, and 3 divides by 4 instead of 5.
+
+### M39
+TOPIC: Linear Programming
+LEVEL: easy
+Q: The feasible region of a linear programming problem is the quadrilateral with corner points \( O(0, 0) \), \( A(5, 0) \), \( B(4, 2) \) and \( C(0, 6) \). If the maximum value of \( Z = ax + 2y \), where \( a > 0 \), is attained at both \( B \) and \( C \), then \( a \) equals
+A: \( 1 \)
+B: \( 3 \)
+C: \( 2 \)
+D: \( 4 \)
+ANS: C
+SOL: The maximum is attained at both \( B \) and \( C \), so \( Z(B) = Z(C) \): \( 4a + 4 = 12 \), giving \( a = 2 \). Check that this is really the maximum: with \( a = 2 \), \( Z \) is 0 at \( O \), 10 at \( A \), and 12 at both \( B \) and \( C \). Trap: \( a = 4 \) comes from equating \( Z(A) = 5a \) with \( Z(B) \), which is the wrong pair of corners.
+
+### M40
+TOPIC: Mathematical Reasoning
+LEVEL: medium
+Q: The negation of the statement "If Asha practises daily, then she clears the exam" is
+A: If Asha does not practise daily, then she does not clear the exam.
+B: Asha practises daily and she does not clear the exam.
+C: If Asha does not clear the exam, then she does not practise daily.
+D: Asha does not practise daily or she clears the exam.
+ANS: B
+SOL: Let \( p \): Asha practises daily, and \( q \): she clears the exam. The statement is \( p \rightarrow q \), and its negation is \( p \land \sim q \): "Asha practises daily and she does not clear the exam." Trap: C is the contrapositive and D is \( \sim p \lor q \); both mean the same as the original statement, not its negation. A is the inverse, which is not the negation either.
+
+### MB1
+TOPIC: Binomial Theorem
+LEVEL: hard
+Q: The value of \( \displaystyle\sum_{r=0}^{10} \dfrac{\binom{10}{r}}{r + 1} \) is
+A: \( \dfrac{2047}{11} \)
+B: \( \dfrac{2048}{11} \)
+C: \( \dfrac{1024}{11} \)
+D: \( \dfrac{2047}{10} \)
+ANS: A
+SOL: Use \( \frac{1}{r + 1}\binom{10}{r} = \frac{1}{11}\binom{11}{r + 1} \). So the sum is \( \frac{1}{11}\left[\binom{11}{1} + \binom{11}{2} + \dots + \binom{11}{11}\right] = \frac{2^{11} - 1}{11} = \frac{2047}{11} \). (Equivalently, integrate \( (1 + x)^{10} \) from 0 to 1.) Trap: \( \frac{2048}{11} \) wrongly includes \( \binom{11}{0} = 1 \), which does not appear in the sum.
+
+### MB2
+TOPIC: Applications of Derivatives
+LEVEL: hard
+Q: The number of real solutions of the equation \( e^{x} = x^2 \) is
+A: \( 3 \)
+B: \( 2 \)
+C: \( 0 \)
+D: \( 1 \)
+ANS: D
+SOL: For \( x < 0 \): as \( x \) goes from \( -\infty \) to 0, \( x^2 \) falls from very large to 0 while \( e^x \) rises from near 0 to 1, so the curves cross exactly once (between \( -1 \) and 0). For \( x > 0 \): let \( h(x) = \frac{e^x}{x^2} \); then \( h'(x) = \frac{e^x(x - 2)}{x^3} \), so \( h \) is least at \( x = 2 \), where \( h(2) = \frac{e^2}{4} \approx 1.85 > 1 \). So \( e^x > x^2 \) for every \( x > 0 \), and \( x = 0 \) is not a solution. Hence there is exactly 1 real solution. Trap: 3 is the answer for \( 2^x = x^2 \) (roots 2, 4 and one negative root); because \( e > 2 \), the curve \( e^x \) stays above \( x^2 \) for all positive \( x \).
+
+### MB3
+TOPIC: Integral Calculus
+LEVEL: hard
+Q: The value of \( \displaystyle\int_0^1 x(1 - x)^{9} dx \) is
+A: \( \dfrac{1}{90} \)
+B: \( \dfrac{1}{10} \)
+C: \( \dfrac{1}{110} \)
+D: \( \dfrac{1}{99} \)
+ANS: C
+SOL: Use \( \int_0^a f(x) dx = \int_0^a f(a - x) dx \): replacing \( x \) by \( 1 - x \) gives \( \int_0^1 (1 - x)x^9 dx = \int_0^1 \left(x^9 - x^{10}\right) dx = \frac{1}{10} - \frac{1}{11} = \frac{1}{110} \). Trap: \( \frac{1}{10} \) keeps only the first part, and \( \frac{1}{90} = \frac{1}{9} - \frac{1}{10} \) uses the wrong powers.

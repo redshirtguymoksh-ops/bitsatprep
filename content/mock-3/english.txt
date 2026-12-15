@@ -1,0 +1,112 @@
+### E01
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that correctly completes the sentence: My uncle _____ in the same bank since 2015.
+A: works
+B: is working
+C: worked
+D: has been working
+ANS: D
+SOL: "Since 2015" marks an action that began in the past and is still going on now. Such an action takes the present perfect or present perfect continuous, so "has been working" is correct. "Works" and "is working" are present tenses and cannot be used with "since" in standard English, and "worked" is the simple past, which shows a finished action and does not fit "since" either.
+
+### E02
+TOPIC: Grammar
+LEVEL: medium
+Q: The sentence below is divided into four parts, marked (A) to (D). Which part contains a grammatical error? Leave for the station early (A) / lest you (B) / will miss (C) / the last train. (D)
+A: Leave for the station early
+B: lest you
+C: will miss
+D: the last train.
+ANS: C
+SOL: "Lest" means "for fear that" or "so that ... not". It is followed by "should" or by the plain form of the verb, never by "will": "lest you should miss" or "lest you miss". So part (C) is wrong. Note also that "lest" already carries the idea of "not", so "lest you should not miss" would be a second error. Parts (A), (B) and (D) are correct.
+
+### E03
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that best replaces the part in capital letters. If the sentence is correct as it is, choose "No improvement". The guest INSISTED TO PAY for the meal himself.
+A: insisted on paying
+B: insisted for paying
+C: insisted to be paying
+D: No improvement
+ANS: A
+SOL: The verb "insist" is followed by the preposition "on", and a verb after a preposition takes the -ing form, so the correct phrase is "insisted on paying". "Insist" is not followed directly by "to" and a verb, so the original sentence and option C are wrong, and "insist for" is not used in standard English, so B is wrong. D cannot be right because the sentence has an error.
+
+### E04
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the word closest in meaning to the word in capital letters: The auditor was METICULOUS, checking every single entry in the accounts twice.
+A: careless
+B: painstaking
+C: hurried
+D: generous
+ANS: B
+SOL: "Meticulous" means showing great care and attention to every small detail, which is what checking every entry twice shows. "Painstaking" has the same meaning. "Careless" and "hurried" are close to the opposite, and "generous" means willing to give freely, which has nothing to do with care over detail.
+
+### E05
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the word opposite in meaning to the word in capital letters: The fame that comes from a single viral video is usually EPHEMERAL; within a few weeks, most people have forgotten it.
+A: brief
+B: lasting
+C: popular
+D: sudden
+ANS: B
+SOL: "Ephemeral" means lasting for a very short time, as the second half of the sentence shows. Its opposite is "lasting". "Brief" means the same as ephemeral, so it is a synonym, not an antonym. "Popular" describes how widely something is liked and "sudden" describes how quickly something happens; neither is about how long it lasts.
+
+### E06
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the one word that can replace the phrase: government of a country by its richest people
+A: aristocracy
+B: autocracy
+C: plutocracy
+D: bureaucracy
+ANS: C
+SOL: "Plutocracy" comes from the Greek "ploutos", meaning wealth, and means rule by the rich. "Aristocracy" is rule by a noble class whose rank is usually inherited by birth, not by wealth as such. "Autocracy" is rule by one person with unlimited power, and "bureaucracy" is a system run by appointed officials and their many rules.
+
+### E07
+TOPIC: Reading Comprehension
+LEVEL: easy
+CONTEXT: For most of history, loading a cargo ship was slow and costly work. Sacks, barrels and crates of every shape had to be carried aboard one at a time and packed by hand, so a ship could spend nearly as long tied up in port as it did at sea. Goods were also easily damaged or stolen along the way. In 1956 an American trucking businessman, Malcom McLean, tried a simpler idea: put the cargo into large steel boxes that could be lifted straight from a truck onto a ship and off again at the other end, without ever being opened. The box itself was not new; what mattered was treating the box, rather than the goods inside it, as the thing to be moved. Even so, the idea spread only slowly at first, because ports, railways and shipping lines used boxes of different sizes that did not fit one another's cranes and wagons. Once a few standard sizes were agreed internationally, a container could travel from a factory to a distant shop by truck, train and ship without its contents being touched. The cost of loading fell sharply, and ships could be turned round in hours instead of days. Not everyone gained. Thousands of dockworkers lost their jobs, and old harbours in crowded city centres, with no room for huge stacks of boxes, lost their trade to new ports built on open land.
+Q: According to the passage, why did the use of containers spread only slowly at first?
+A: Dockworkers refused to load and unload them.
+B: Different ports, railways and shipping lines used boxes of sizes that did not fit one another's equipment.
+C: Steel boxes were too expensive for most companies to build.
+D: Most cargo ships of the time were too small to carry them.
+ANS: B
+SOL: The passage states the reason directly: the idea spread slowly "because ports, railways and shipping lines used boxes of different sizes that did not fit one another's cranes and wagons". Dockworkers are mentioned only as people who later lost their jobs, not as refusing to handle the boxes. The passage says nothing about the cost of building steel boxes or the size of ships, so C and D have no support.
+
+### E08
+TOPIC: Reading Comprehension
+LEVEL: medium
+CONTEXT: For most of history, loading a cargo ship was slow and costly work. Sacks, barrels and crates of every shape had to be carried aboard one at a time and packed by hand, so a ship could spend nearly as long tied up in port as it did at sea. Goods were also easily damaged or stolen along the way. In 1956 an American trucking businessman, Malcom McLean, tried a simpler idea: put the cargo into large steel boxes that could be lifted straight from a truck onto a ship and off again at the other end, without ever being opened. The box itself was not new; what mattered was treating the box, rather than the goods inside it, as the thing to be moved. Even so, the idea spread only slowly at first, because ports, railways and shipping lines used boxes of different sizes that did not fit one another's cranes and wagons. Once a few standard sizes were agreed internationally, a container could travel from a factory to a distant shop by truck, train and ship without its contents being touched. The cost of loading fell sharply, and ships could be turned round in hours instead of days. Not everyone gained. Thousands of dockworkers lost their jobs, and old harbours in crowded city centres, with no room for huge stacks of boxes, lost their trade to new ports built on open land.
+Q: The passage says that what mattered was "treating the box, rather than the goods inside it, as the thing to be moved". This means that
+A: the cargo was handled as one sealed unit instead of item by item
+B: the boxes were worth more than the goods carried in them
+C: McLean cared more about selling boxes than about carrying goods
+D: goods no longer needed to be packed before a journey
+ANS: A
+SOL: Before containers, each sack, barrel and crate was carried aboard "one at a time". McLean's boxes were lifted from truck to ship "without ever being opened", so the workers moved one box and never handled the separate goods inside. That is what A says. The passage never compares the value of the boxes and the goods (B) or says McLean sold boxes (C). D is contradicted, because the cargo still had to be put into the boxes.
+
+### E09
+TOPIC: Reading Comprehension
+LEVEL: hard
+CONTEXT: For most of history, loading a cargo ship was slow and costly work. Sacks, barrels and crates of every shape had to be carried aboard one at a time and packed by hand, so a ship could spend nearly as long tied up in port as it did at sea. Goods were also easily damaged or stolen along the way. In 1956 an American trucking businessman, Malcom McLean, tried a simpler idea: put the cargo into large steel boxes that could be lifted straight from a truck onto a ship and off again at the other end, without ever being opened. The box itself was not new; what mattered was treating the box, rather than the goods inside it, as the thing to be moved. Even so, the idea spread only slowly at first, because ports, railways and shipping lines used boxes of different sizes that did not fit one another's cranes and wagons. Once a few standard sizes were agreed internationally, a container could travel from a factory to a distant shop by truck, train and ship without its contents being touched. The cost of loading fell sharply, and ships could be turned round in hours instead of days. Not everyone gained. Thousands of dockworkers lost their jobs, and old harbours in crowded city centres, with no room for huge stacks of boxes, lost their trade to new ports built on open land.
+Q: Which of the following statements is best supported by the passage?
+A: McLean was the first person to think of carrying goods in steel boxes.
+B: Containers took longer to load than loose cargo but saved money in other ways.
+C: The old city-centre harbours lost their trade mainly because of protests by dockworkers.
+D: Before standard sizes were agreed, goods moving between trucks, trains and ships were often handled again on the way.
+ANS: D
+SOL: The passage says that boxes of different sizes did not fit one another's cranes and wagons, and that only after sizes were standardised could a container go by truck, train and ship "without its contents being touched". This implies that before standardisation the contents often did have to be touched, that is unloaded and handled again, when changing from one kind of transport to another; so D is a valid inference. A is contradicted by "The box itself was not new". B is contradicted because loading costs fell and ships were turned round in hours instead of days. C is unsupported: the old harbours lost trade because they had "no room for huge stacks of boxes", and no protests are mentioned.
+
+### E10
+TOPIC: Composition
+LEVEL: medium
+Q: The four sentences below, labelled P, Q, R and S, form a coherent paragraph when placed in the correct order. Choose that order. P: In a sealed pressure cooker, however, the steam cannot escape, so the pressure inside keeps rising. Q: In an open pan, water boils at about 100 degrees Celsius and gets no hotter, no matter how long it is heated. R: The food therefore cooks in hotter water and is ready much sooner. S: Under this higher pressure, the water does not boil until it is well above 100 degrees.
+A: QSPR
+B: PQSR
+C: QPSR
+D: SQPR
+ANS: C
+SOL: Q must come first: it states the ordinary case and points back to nothing. P follows, because "however" sets the sealed cooker against the open pan in Q. S comes next, since "this higher pressure" refers to the rising pressure described in P. R is last: "therefore" draws the result of S, that the food sits in hotter water and cooks faster. The order is QPSR. QSPR fails because S would mention "this higher pressure" before any pressure has been introduced, and orders starting with P or S leave "however" or "this" with nothing to refer to.

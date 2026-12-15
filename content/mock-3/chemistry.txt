@@ -1,0 +1,362 @@
+### C01
+TOPIC: Mole Concept & States of Matter
+LEVEL: easy
+Q: 28 g of \( \mathrm{N_2} \) and 10 g of \( \mathrm{H_2} \) are mixed and allowed to react completely according to \( \mathrm{N_2 + 3H_2 \to 2NH_3} \). What mass of ammonia is formed? (N = 14, H = 1)
+A: 17 g
+B: 56.7 g
+C: 38 g
+D: 34 g
+ANS: D
+SOL: Moles of \( \mathrm{N_2} = \frac{28}{28} = 1.0 \) and moles of \( \mathrm{H_2} = \frac{10}{2} = 5.0 \). One mole of \( \mathrm{N_2} \) needs only 3 mol of \( \mathrm{H_2} \), so hydrogen is in excess and \( \mathrm{N_2} \) is the limiting reagent. It gives 2 mol of \( \mathrm{NH_3} \), that is \( 2 \times 17 = 34 \) g. Option B (56.7 g) wrongly bases the yield on hydrogen, which is in excess, and option C (38 g) simply adds the two masses, ignoring the 4 g of hydrogen left unreacted.
+
+### C02
+TOPIC: Atomic Structure
+LEVEL: easy
+Q: What is the maximum number of electrons in an atom that can have the quantum numbers \( n = 3 \) and \( m_l = 0 \)?
+A: 2
+B: 3
+C: 6
+D: 18
+ANS: C
+SOL: For \( n = 3 \), \( l \) can be 0, 1 or 2. Each of these subshells (3s, 3p, 3d) has exactly one orbital with \( m_l = 0 \), so there are 3 such orbitals. Each orbital holds 2 electrons (spins \( +\frac{1}{2} \) and \( -\frac{1}{2} \)), giving 6 electrons. Option B counts orbitals instead of electrons, and option D (18) is the total for the whole third shell, ignoring the condition \( m_l = 0 \).
+
+### C03
+TOPIC: Atomic Structure
+LEVEL: medium
+Q: A lamp emits 33 W of power as monochromatic light of wavelength 600 nm. About how many photons does it emit per second? (\( h = 6.6 \times 10^{-34} \) J s, \( c = 3.0 \times 10^{8} \) m/s)
+A: \( 1.0 \times 10^{20} \)
+B: \( 1.0 \times 10^{19} \)
+C: \( 1.0 \times 10^{21} \)
+D: \( 1.0 \times 10^{18} \)
+ANS: A
+SOL: Energy of one photon \( E = \frac{hc}{\lambda} = \frac{6.6 \times 10^{-34} \times 3.0 \times 10^{8}}{600 \times 10^{-9}} = 3.3 \times 10^{-19} \) J. The lamp gives out 33 J every second, so the number of photons per second = \( \frac{33}{3.3 \times 10^{-19}} = 1.0 \times 10^{20} \). Option B comes from taking 600 nm as \( 600 \times 10^{-10} \) m (confusing nm with Å), which makes each photon ten times too energetic.
+
+### C04
+TOPIC: Thermodynamics
+LEVEL: easy
+Q: An ideal gas, kept in a thermally insulated container, expands into an evacuated space (free expansion). Which set of statements is correct for the gas? (w is the work done on the gas.)
+A: \( q = 0 \), \( w = 0 \), \( \Delta U = 0 \) and \( \Delta S = 0 \)
+B: \( q = 0 \), \( w < 0 \), \( \Delta U < 0 \) and the gas cools
+C: \( q > 0 \), \( w < 0 \), \( \Delta U = 0 \) and \( \Delta S > 0 \)
+D: \( q = 0 \), \( w = 0 \), \( \Delta U = 0 \) and \( \Delta S > 0 \)
+ANS: D
+SOL: The container is insulated, so \( q = 0 \). The gas expands against zero external pressure, so \( w = -p_{\text{ext}}\Delta V = 0 \). Then \( \Delta U = q + w = 0 \), and for an ideal gas this means the temperature does not change. The expansion is spontaneous and irreversible in an isolated system, so the entropy increases (\( \Delta S > 0 \)). Option A wrongly takes \( \Delta S = 0 \); option C describes a reversible isothermal expansion, which needs heat from the surroundings; option B assumes work is done against an external pressure.
+
+### C05
+TOPIC: Thermodynamics
+LEVEL: medium
+Q: An ideal gas expands isothermally from 2.0 L to 10.0 L against a constant external pressure of 1.5 atm. The work done on the gas is (1 L atm = 101.3 J)
+A: \( +1.22 \) kJ
+B: \( -12.0 \) J
+C: \( -1.52 \) kJ
+D: \( -1.22 \) kJ
+ANS: D
+SOL: For an irreversible expansion against a constant external pressure, \( w = -p_{\text{ext}}\Delta V = -1.5 \times (10.0 - 2.0) = -12.0 \) L atm. Converting, \( -12.0 \times 101.3 = -1216 \) J, about \( -1.22 \) kJ. The sign is negative because the gas does work on the surroundings. Option A has the wrong sign, option B forgets to convert L atm into joules, and option C multiplies by the final volume (10.0 L) instead of the change in volume.
+
+### C06
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: A 0.010 M aqueous solution of a weak monobasic acid HA has a pH of 4.0 at 298 K. The dissociation constant \( K_a \) of HA is approximately
+A: \( 1.0 \times 10^{-4} \)
+B: \( 1.0 \times 10^{-6} \)
+C: \( 1.0 \times 10^{-8} \)
+D: \( 1.0 \times 10^{-2} \)
+ANS: B
+SOL: pH = 4.0 gives \( [\mathrm{H^+}] = [\mathrm{A^-}] = 1.0 \times 10^{-4} \) M. Then \( K_a = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]} = \frac{(1.0 \times 10^{-4})^2}{0.010 - 0.0001} \approx \frac{1.0 \times 10^{-8}}{0.010} = 1.0 \times 10^{-6} \). Option A is just \( [\mathrm{H^+}] \), option C forgets to divide by the acid concentration, and option D is the degree of dissociation \( \alpha = \frac{10^{-4}}{10^{-2}} \), not \( K_a \).
+
+### C07
+TOPIC: Equilibrium & Solutions
+LEVEL: medium
+Q: 18 g of glucose (\( \mathrm{C_6H_{12}O_6} \), molar mass 180 g/mol) is dissolved in 180 g of water at \( 100^\circ\text{C} \). The vapour pressure of pure water at this temperature is 760 mm Hg. The vapour pressure of the solution is (H = 1, O = 16)
+A: 684 mm Hg
+B: 7.5 mm Hg
+C: about 752 mm Hg
+D: 768 mm Hg
+ANS: C
+SOL: Moles of glucose = \( \frac{18}{180} = 0.10 \); moles of water = \( \frac{180}{18} = 10 \). By Raoult's law, the relative lowering of vapour pressure equals the mole fraction of the solute: \( \frac{\Delta p}{760} = \frac{0.10}{10.10} = 0.0099 \), so \( \Delta p \approx 7.5 \) mm Hg and \( p = 760 - 7.5 \approx 752 \) mm Hg. Option B is only the lowering, option D adds it instead of subtracting (a non-volatile solute always lowers the vapour pressure), and option A uses the mass ratio 18/180 instead of the mole fraction.
+
+### C08
+TOPIC: Electrochemistry
+LEVEL: hard
+Q: The conductivity of a 0.010 M solution of acetic acid at 298 K is \( 1.56 \times 10^{-4} \text{ S cm}^{-1} \). The limiting molar ionic conductivities are \( \lambda^\circ(\mathrm{H^+}) = 350 \) and \( \lambda^\circ(\mathrm{CH_3COO^-}) = 40 \text{ S cm}^2 \text{ mol}^{-1} \). The dissociation constant of acetic acid is closest to
+A: \( 4.0 \times 10^{-4} \)
+B: \( 1.7 \times 10^{-5} \)
+C: \( 1.6 \times 10^{-3} \)
+D: \( 1.7 \times 10^{-7} \)
+ANS: B
+SOL: Molar conductivity \( \Lambda_m = \frac{\kappa \times 1000}{C} = \frac{1.56 \times 10^{-4} \times 1000}{0.010} = 15.6 \text{ S cm}^2 \text{ mol}^{-1} \). By Kohlrausch's law, \( \Lambda_m^\circ = 350 + 40 = 390 \text{ S cm}^2 \text{ mol}^{-1} \), so the degree of dissociation \( \alpha = \frac{15.6}{390} = 0.040 \). Then \( K_a = \frac{C\alpha^2}{1 - \alpha} = \frac{0.010 \times (0.040)^2}{0.96} = 1.7 \times 10^{-5} \). Option A is \( C\alpha \) (the \( \mathrm{H^+} \) concentration) and option C is \( \alpha^2 \) without the concentration.
+
+### C09
+TOPIC: Chemical Kinetics
+LEVEL: medium
+Q: The rate constant of a reaction at 400 K is 10 times its value at 300 K. Assuming the Arrhenius equation holds, the activation energy of the reaction is about (\( R = 8.314 \text{ J K}^{-1} \text{ mol}^{-1} \))
+A: 10.0 kJ/mol
+B: 23.0 kJ/mol
+C: 46.0 kJ/mol
+D: 230 kJ/mol
+ANS: B
+SOL: \( \text{log}\frac{k_2}{k_1} = \frac{E_a}{2.303R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right) \). Here \( \text{log } 10 = 1 \) and \( \frac{1}{300} - \frac{1}{400} = \frac{1}{1200} \), so \( E_a = 2.303 \times 8.314 \times 1200 = 22977 \) J/mol, about 23.0 kJ/mol. Option A (10.0) forgets the factor 2.303 that converts log to ln.
+
+### C10
+TOPIC: Surface Chemistry
+LEVEL: easy
+Q: In which of the following colloidal systems is the dispersed phase a liquid and the dispersion medium a gas?
+A: Milk
+B: Pumice stone
+C: Gold sol
+D: Fog
+ANS: D
+SOL: Fog is tiny droplets of water (liquid) dispersed in air (gas), so it is a liquid-in-gas aerosol. Milk is liquid in liquid (an emulsion), pumice stone is gas in solid (a solid foam), and gold sol is solid in liquid.
+
+### C11
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: easy
+Q: Which of the following halogens has the most negative electron gain enthalpy?
+A: Fluorine
+B: Bromine
+C: Chlorine
+D: Iodine
+ANS: C
+SOL: Electron gain enthalpy generally becomes less negative down the group, but fluorine is an exception. Its 2p subshell is very small and crowded, so the added electron suffers strong repulsion from the electrons already present. As a result chlorine, not fluorine, releases the most energy on gaining an electron. Choosing fluorine applies the general trend without this exception.
+
+### C12
+TOPIC: Periodicity & Chemical Bonding
+LEVEL: medium
+Q: Which option arranges \( \mathrm{CH_4} \), \( \mathrm{NH_3} \), \( \mathrm{H_2O} \) and \( \mathrm{H_2S} \) in decreasing order of bond angle?
+A: \( \mathrm{NH_3 > CH_4 > H_2O > H_2S} \)
+B: \( \mathrm{CH_4 > H_2O > NH_3 > H_2S} \)
+C: \( \mathrm{H_2S > H_2O > NH_3 > CH_4} \)
+D: \( \mathrm{CH_4 > NH_3 > H_2O > H_2S} \)
+ANS: D
+SOL: \( \mathrm{CH_4} \) has four bond pairs and no lone pair (\( 109.5^\circ \)). \( \mathrm{NH_3} \) has one lone pair, which squeezes the bonds to about \( 107^\circ \), and \( \mathrm{H_2O} \) has two lone pairs, giving about \( 104.5^\circ \). In \( \mathrm{H_2S} \) the central S atom is larger and less electronegative than O, so the bonding pairs are farther from it and repel each other less, and the angle falls to about \( 92^\circ \). Option C is the reverse order; option B ignores that more lone pairs mean a smaller angle.
+
+### C13
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: easy
+Q: Temporary hardness of water, which can be removed simply by boiling, is caused by the presence of
+A: chlorides and sulphates of calcium and magnesium
+B: hydrogencarbonates of calcium and magnesium
+C: carbonates of sodium and potassium
+D: nitrates of sodium and potassium
+ANS: B
+SOL: On boiling, soluble \( \mathrm{Ca(HCO_3)_2} \) and \( \mathrm{Mg(HCO_3)_2} \) decompose, for example \( \mathrm{Ca(HCO_3)_2 \to CaCO_3 + H_2O + CO_2} \), and the insoluble carbonate (or hydroxide, for magnesium) is filtered off. Chlorides and sulphates of calcium and magnesium (option A) cause permanent hardness, which boiling cannot remove. Sodium and potassium salts do not make water hard at all.
+
+### C14
+TOPIC: Hydrogen & s-Block Elements
+LEVEL: medium
+Q: Which of the following carbonates decomposes at the lowest temperature on heating?
+A: \( \mathrm{MgCO_3} \)
+B: \( \mathrm{CaCO_3} \)
+C: \( \mathrm{SrCO_3} \)
+D: \( \mathrm{BaCO_3} \)
+ANS: A
+SOL: The thermal stability of group 2 carbonates increases down the group. The small \( \mathrm{Mg^{2+}} \) ion has the highest charge density, so it polarises (distorts) the large carbonate ion most strongly and helps it break up into \( \mathrm{MgO} \) and \( \mathrm{CO_2} \). \( \mathrm{BaCO_3} \), with the largest cation, is the most stable and needs the highest temperature, so choosing D reverses the trend.
+
+### C15
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: In a molecule of diborane, \( \mathrm{B_2H_6} \), the number of terminal (two-centre two-electron) B–H bonds and the number of three-centre two-electron (B–H–B) bridge bonds are, respectively,
+A: 4 and 2
+B: 2 and 4
+C: 6 and 0
+D: 3 and 3
+ANS: A
+SOL: Each boron atom is bonded to two terminal hydrogen atoms by ordinary two-electron bonds, giving 4 terminal B–H bonds in all. The remaining two hydrogen atoms bridge the two boron atoms, each one held by a three-centre bond containing only two electrons (a "banana" bond), so there are 2 bridge bonds. Option C treats diborane like ethane with six normal bonds, but boron has too few valence electrons for that.
+
+### C16
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: Which of the following group 15 hydrides is the strongest reducing agent?
+A: \( \mathrm{NH_3} \)
+B: \( \mathrm{SbH_3} \)
+C: \( \mathrm{PH_3} \)
+D: \( \mathrm{AsH_3} \)
+ANS: B
+SOL: Down group 15 the central atom gets larger, so the E–H bond gets longer and weaker and the hydride gives up hydrogen more easily. Reducing character therefore increases in the order \( \mathrm{NH_3 < PH_3 < AsH_3 < SbH_3} \), and among the options \( \mathrm{SbH_3} \) is the strongest reducing agent. Ammonia, with the strongest E–H bond, is the weakest.
+
+### C17
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: easy
+Q: A transition element is one that has an incompletely filled d subshell in its atom or in any of its common ions. On this basis, which of the following d-block metals is NOT regarded as a transition element?
+A: Zinc
+B: Scandium
+C: Copper
+D: Iron
+ANS: A
+SOL: Zinc has the configuration \( [\mathrm{Ar}]3d^{10}4s^2 \), and its only common ion \( \mathrm{Zn^{2+}} \) is \( 3d^{10} \), so its d subshell is always full. Scandium (\( 3d^1 \)) and iron (\( 3d^6 \)) have partly filled d subshells in the atom. Copper is the trap: the atom is \( 3d^{10}4s^1 \), but its common ion \( \mathrm{Cu^{2+}} \) is \( 3d^9 \), so copper counts as a transition element.
+
+### C18
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: medium
+Q: The coordination number and the oxidation state of iron in \( \mathrm{K_3[Fe(C_2O_4)_3]} \) are, respectively,
+A: 6 and +3
+B: 3 and +3
+C: 6 and +6
+D: 3 and +6
+ANS: A
+SOL: The oxalate ion \( \mathrm{C_2O_4^{2-}} \) is a bidentate ligand that binds through two oxygen atoms, so three oxalate ions give a coordination number of \( 3 \times 2 = 6 \). The complex ion carries a charge of \( -3 \) (balancing three \( \mathrm{K^+} \)), so \( x + 3(-2) = -3 \) and \( x = +3 \). Options B and D count ligands instead of donor atoms, and option C confuses the coordination number with the oxidation state.
+
+### C19
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: hard
+Q: The complex ion \( \mathrm{[Co(NH_3)_6]^{3+}} \) is diamagnetic. The number of unpaired electrons on cobalt and the crystal field stabilisation energy of the ion (ignoring pairing energy) are, respectively, (Co: Z = 27)
+A: 4 and \( -0.4\,\Delta_o \)
+B: 0 and \( -2.4\,\Delta_o \)
+C: 0 and \( -0.4\,\Delta_o \)
+D: 4 and \( -2.4\,\Delta_o \)
+ANS: B
+SOL: \( \mathrm{Co^{3+}} \) is \( 3d^6 \). Since the ion is diamagnetic, all six electrons are paired in the lower \( t_{2g} \) set (\( t_{2g}^6 e_g^0 \), low spin), so there are 0 unpaired electrons. Each \( t_{2g} \) electron contributes \( -0.4\,\Delta_o \), so CFSE = \( 6 \times (-0.4\,\Delta_o) = -2.4\,\Delta_o \). Option A is the high-spin arrangement \( t_{2g}^4 e_g^2 \) (\( 4(-0.4) + 2(+0.6) = -0.4\,\Delta_o \), 4 unpaired), which would make the ion paramagnetic; options C and D mix the two arrangements.
+
+### C20
+TOPIC: Metallurgy
+LEVEL: easy
+Q: Germanium of very high purity, needed for semiconductor devices, is obtained by which refining method?
+A: van Arkel method
+B: Mond process
+C: Liquation
+D: Zone refining
+ANS: D
+SOL: Zone refining works because impurities are more soluble in the melt than in the solid metal. A moving heater melts a narrow zone of the rod, pure metal crystallises behind it, and the impurities are swept along to one end. It is used for Ge, Si, B, Ga and In. The van Arkel method is used for Zr and Ti, the Mond process for Ni, and liquation for low-melting metals such as tin.
+
+### C21
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: How many structural isomers (alcohols and ethers together; ignore stereoisomers) have the molecular formula \( \mathrm{C_4H_{10}O} \)?
+A: 7
+B: 4
+C: 6
+D: 8
+ANS: A
+SOL: Alcohols: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol (4). Ethers: methoxypropane, 2-methoxypropane and ethoxyethane (3). Total = 7. Option B counts only the alcohols; option C misses one ether (usually 2-methoxypropane) or one branched alcohol.
+
+### C22
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: easy
+Q: In Kolbe's electrolysis of an aqueous solution of sodium ethanoate, \( \mathrm{CH_3COONa} \), the hydrocarbon formed at the anode is
+A: methane
+B: ethene
+C: ethane
+D: butane
+ANS: C
+SOL: At the anode the ethanoate ion loses an electron and then \( \mathrm{CO_2} \), giving methyl radicals, which pair up: \( \mathrm{2CH_3COO^- \to CH_3{-}CH_3 + 2CO_2 + 2e^-} \). So ethane is formed (hydrogen is released at the cathode). The product has twice the number of carbons in the alkyl group, not in the whole acid, so butane would need sodium propanoate. Methane is the trap from decarboxylation with soda lime, which is a different reaction.
+
+### C23
+TOPIC: Organic Principles & Hydrocarbons
+LEVEL: medium
+Q: Which of the following species is aromatic according to Hückel's \( (4n + 2)\pi \) rule?
+A: Cyclopentadienyl cation, \( \mathrm{C_5H_5^+} \)
+B: Cycloocta-1,3,5,7-tetraene
+C: Cyclopentadienyl anion, \( \mathrm{C_5H_5^-} \)
+D: Cyclohepta-1,3,5-triene
+ANS: C
+SOL: An aromatic species must be cyclic, planar and fully conjugated, with \( (4n + 2) \) \( \pi \) electrons. In the cyclopentadienyl anion the two double bonds supply 4 \( \pi \) electrons and the lone pair on the negative carbon supplies 2 more, giving 6 (\( n = 1 \)) delocalised over all five \( sp^2 \) carbons. The cation has only 4 \( \pi \) electrons, cyclooctatetraene has 8 and is not planar, and cycloheptatriene contains an \( sp^3 \) \( \mathrm{CH_2} \) carbon that breaks the conjugation.
+
+### C24
+TOPIC: Haloalkanes & Haloarenes
+LEVEL: medium
+Q: Chlorobenzene is much less reactive than chloroethane towards nucleophilic substitution. The main reason is that
+A: chlorine is more electronegative when it is attached to a benzene ring
+B: the C–Cl bond in chlorobenzene is longer and weaker than in chloroethane
+C: the phenyl cation formed by loss of \( \mathrm{Cl^-} \) is strongly stabilised by resonance
+D: the lone pair on chlorine is delocalised into the ring, giving the C–Cl bond partial double-bond character
+ANS: D
+SOL: In chlorobenzene a lone pair on chlorine is in resonance with the ring, so the C–Cl bond gains partial double-bond character and is harder to break; the carbon is also \( sp^2 \) rather than \( sp^3 \). Option B is the opposite of the truth: the C–Cl bond in chlorobenzene is shorter and stronger. Option C is also false, since the phenyl cation is very unstable, which is another reason the \( \mathrm{S_N1} \) path does not work. Electronegativity (option A) is a property of the element and is not the cause.
+
+### C25
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: easy
+Q: Phenol is heated with chloroform and aqueous sodium hydroxide, and the mixture is then acidified (Reimer–Tiemann reaction). The main organic product is
+A: salicylic acid (2-hydroxybenzoic acid)
+B: salicylaldehyde (2-hydroxybenzaldehyde)
+C: benzaldehyde
+D: chlorobenzene
+ANS: B
+SOL: In the Reimer–Tiemann reaction a –CHO group is introduced into the ring, mainly at the ortho position to the –OH group, giving 2-hydroxybenzaldehyde (salicylaldehyde). Salicylic acid is the trap: it is made from sodium phenoxide and \( \mathrm{CO_2} \) in Kolbe's reaction, which introduces –COOH, not –CHO. The –OH group is kept, so benzaldehyde and chlorobenzene are wrong.
+
+### C26
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: easy
+Q: Which of the following carbonyl compounds is the most reactive towards nucleophilic addition (for example, addition of HCN)?
+A: Methanal
+B: Ethanal
+C: Propanone
+D: Benzaldehyde
+ANS: A
+SOL: Nucleophilic addition depends on how positive and how open the carbonyl carbon is. Methanal (HCHO) has no alkyl group: nothing pushes electrons towards the carbonyl carbon (+I effect) and nothing blocks the nucleophile, so it is the most reactive. Ethanal has one methyl group and propanone has two, so they are less reactive, and in benzaldehyde resonance with the ring reduces the positive character of the carbonyl carbon.
+
+### C27
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: medium
+Q: Which option arranges ammonia, aniline, ethanamine and 4-nitroaniline in increasing order of basic strength in aqueous solution?
+A: aniline < 4-nitroaniline < ammonia < ethanamine
+B: ammonia < aniline < 4-nitroaniline < ethanamine
+C: 4-nitroaniline < aniline < ammonia < ethanamine
+D: 4-nitroaniline < aniline < ethanamine < ammonia
+ANS: C
+SOL: In aniline the nitrogen lone pair is partly delocalised into the benzene ring, so aniline is a much weaker base than ammonia. A para \( \mathrm{-NO_2} \) group withdraws electrons strongly and pulls the lone pair further into the ring, so 4-nitroaniline is weaker still. The ethyl group in ethanamine pushes electrons towards nitrogen (+I effect), making it a stronger base than ammonia. Option A puts the nitro compound above aniline, and option D puts ammonia above ethanamine.
+
+### C28
+TOPIC: Oxygen & Nitrogen Organic Compounds
+LEVEL: hard
+Q: Aniline is treated with \( \mathrm{NaNO_2} \) and dilute HCl at 273–278 K to give A. A is treated with CuCN/KCN to give B. B is heated with dilute acid until it is completely hydrolysed, giving C. The sodium salt of C is heated with soda lime (NaOH + CaO) to give D. D is
+A: toluene
+B: phenol
+C: benzene
+D: benzoic acid
+ANS: C
+SOL: A is benzenediazonium chloride. The Sandmeyer reaction with CuCN replaces \( \mathrm{-N_2^+} \) by –CN, so B is benzonitrile, \( \mathrm{C_6H_5CN} \). Complete acid hydrolysis turns –CN into –COOH, so C is benzoic acid. Heating sodium benzoate with soda lime removes the carboxyl carbon as \( \mathrm{CO_2} \) (decarboxylation), so D is benzene. Option D stops one step early, option B is what forms if the diazonium salt is warmed with water, and toluene would require the –CN carbon to stay as \( \mathrm{-CH_3} \).
+
+### C29
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: easy
+Q: Nylon-6,6 is made by condensation polymerisation of
+A: hexamethylenediamine and adipic acid
+B: caprolactam
+C: ethylene glycol and terephthalic acid
+D: phenol and methanal
+ANS: A
+SOL: Nylon-6,6 is a polyamide formed from hexamethylenediamine, \( \mathrm{H_2N(CH_2)_6NH_2} \), and adipic acid, \( \mathrm{HOOC(CH_2)_4COOH} \); the two 6s refer to the six carbon atoms in each monomer. Caprolactam gives nylon-6, ethylene glycol with terephthalic acid gives the polyester Terylene (Dacron), and phenol with methanal gives Bakelite.
+
+### C30
+TOPIC: Experimental Chemistry
+LEVEL: easy
+Q: In Lassaigne's test, the sodium fusion extract of an organic compound is boiled with iron(II) sulphate and then acidified with concentrated sulphuric acid. A Prussian blue colour confirms the presence of
+A: sulphur
+B: chlorine
+C: phosphorus
+D: nitrogen
+ANS: D
+SOL: During sodium fusion, nitrogen (together with carbon) in the compound forms sodium cyanide. The cyanide converts iron(II) into hexacyanidoferrate(II), which reacts with iron(III) formed in the test to give Prussian blue, \( \mathrm{Fe_4[Fe(CN)_6]_3} \). Sulphur is detected instead as sodium sulphide (violet colour with sodium nitroprusside), and halogens as silver halide precipitates with \( \mathrm{AgNO_3} \).
+
+### CB1
+TOPIC: Equilibrium & Solutions
+LEVEL: hard
+Q: For the equilibrium \( \mathrm{PCl_5(g) \rightleftharpoons PCl_3(g) + Cl_2(g)} \), \( K_p = 1.0 \) atm at a certain temperature. Pure \( \mathrm{PCl_5} \) is allowed to reach equilibrium at this temperature with the total pressure held at 3.0 atm. The percentage of \( \mathrm{PCl_5} \) that dissociates is
+A: 25%
+B: 50%
+C: 58%
+D: 33%
+ANS: B
+SOL: Start with 1 mol of \( \mathrm{PCl_5} \); at equilibrium there are \( 1 - \alpha \), \( \alpha \) and \( \alpha \) mol, a total of \( 1 + \alpha \). The partial pressures are \( \frac{1 - \alpha}{1 + \alpha}P \), \( \frac{\alpha}{1 + \alpha}P \) and \( \frac{\alpha}{1 + \alpha}P \), so \( K_p = \frac{\alpha^2 P}{1 - \alpha^2} \). Then \( \frac{3.0\alpha^2}{1 - \alpha^2} = 1.0 \) gives \( 4\alpha^2 = 1 \), so \( \alpha = 0.50 \), that is 50%. (Check: each partial pressure is 1.0 atm.) Option C (58%) comes from the shortcut \( K_p = \alpha^2 P \), which ignores the change in the total number of moles.
+
+### CB2
+TOPIC: p-, d-, f-Block & Coordination Compounds
+LEVEL: hard
+Q: Peroxodisulphuric acid, \( \mathrm{H_2S_2O_8} \), has the structure \( \mathrm{HO{-}SO_2{-}O{-}O{-}SO_2{-}OH} \). The oxidation state of each sulphur atom in it is
+A: +7
+B: +8
+C: +5
+D: +6
+ANS: D
+SOL: Six of the eight oxygen atoms have oxidation state \( -2 \), but the two oxygen atoms of the peroxide (O–O) link have \( -1 \) each. So \( 2(+1) + 2x + 6(-2) + 2(-1) = 0 \), giving \( 2x = 12 \) and \( x = +6 \). The trap is +7, which comes from treating all eight oxygen atoms as \( -2 \); sulphur cannot exceed +6 because it has only six valence electrons.
+
+### CB3
+TOPIC: Biomolecules, Polymers & Environmental Chemistry
+LEVEL: medium
+Q: How many different dipeptides can be formed from glycine and L-alanine, if each dipeptide contains two amino acid units and each unit may be either of these two amino acids?
+A: 2
+B: 3
+C: 4
+D: 6
+ANS: C
+SOL: A peptide has a direction: one end has a free \( \mathrm{-NH_2} \) group (N-terminal) and the other a free –COOH group (C-terminal). So Gly-Ala and Ala-Gly are different compounds. The possible dipeptides are Gly-Gly, Ala-Ala, Gly-Ala and Ala-Gly, a total of 4. Option B treats Gly-Ala and Ala-Gly as the same, and option A counts only the mixed dipeptides as if they were one pair.

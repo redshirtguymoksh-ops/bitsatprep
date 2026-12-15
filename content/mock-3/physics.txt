@@ -1,0 +1,362 @@
+### P01
+TOPIC: Units & Measurement
+LEVEL: easy
+Q: In a new system of units, force (F), velocity (V) and time (T) are chosen as the fundamental quantities. The dimensions of mass in this system are
+A: \( [F V T^{-1}] \)
+B: \( [F V^{-2}] \)
+C: \( [F V^{-1} T] \)
+D: \( [F V^{-1} T^{2}] \)
+ANS: C
+SOL: Acceleration is velocity per unit time, so its dimensions are \( [V T^{-1}] \). From F = ma, mass = force / acceleration = \( \frac{[F]}{[V T^{-1}]} = [F V^{-1} T] \). Option A turns the acceleration upside down, option D treats acceleration as \( [V T^{-2}] \) (mixing it up with length per time squared), and option B, \( \frac{F}{V^2} \), has the dimensions of mass per unit length, not mass.
+
+### P02
+TOPIC: Kinematics
+LEVEL: easy
+Q: A particle moves along the x-axis so that its position is \( x = 4t - t^2 \), where x is in metres and t in seconds. The total distance it travels between t = 0 and t = 3 s is
+A: 3 m
+B: 5 m
+C: 4 m
+D: 21 m
+ANS: B
+SOL: The velocity is \( v = 4 - 2t \), which is zero at t = 2 s, so the particle turns back then. Positions: x(0) = 0, x(2) = 8 - 4 = 4 m, x(3) = 12 - 9 = 3 m. Distance = 4 m out + 1 m back = 5 m. 3 m is the displacement, not the distance; 4 m is only the outward part; 21 m comes from a sign slip (\( 4t + t^2 \)).
+
+### P03
+TOPIC: Kinematics
+LEVEL: medium
+Q: A body moves in a straight line with uniform acceleration. It covers 10 m during the 3rd second of its motion and 14 m during the 5th second. Its initial speed (at t = 0) is
+A: 2 m/s
+B: 3 m/s
+C: 4 m/s
+D: 5 m/s
+ANS: D
+SOL: The distance covered in the nth second is \( s_n = u + \frac{a}{2}(2n - 1) \). So \( 10 = u + 2.5a \) and \( 14 = u + 4.5a \). Subtracting, \( 2a = 4 \), so \( a = 2 \text{ m/s}^2 \), and \( u = 10 - 5 = 5 \text{ m/s} \). 2 m/s is the acceleration, not the speed. Using \( s_n = u + an \) gives 4 m/s, and using \( s_n = u + a(n + \frac{1}{2}) \) gives 3 m/s; the nth second runs from t = n - 1 to t = n, so its middle is at \( n - \frac{1}{2} \).
+
+### P04
+TOPIC: Newton's Laws of Motion
+LEVEL: hard
+Q: A 5 kg block is placed at rest on a rough plane inclined at \( 37^\circ \) to the horizontal. The coefficient of static friction between the block and the plane is 0.8. A force of 10 N is then applied to the block, directed up the incline and parallel to its surface. Take \( g = 10 \text{ m/s}^2 \), \( \text{sin } 37^\circ = 0.6 \) and \( \text{cos } 37^\circ = 0.8 \). The friction force exerted by the plane on the block is
+A: 20 N, directed up the incline
+B: 32 N, directed up the incline
+C: 22 N, directed up the incline
+D: 20 N, directed down the incline
+ANS: A
+SOL: Along the incline, gravity pulls the block down with \( mg \text{ sin } 37^\circ = 50 \times 0.6 = 30 \text{ N} \), and the applied force pushes it up with 10 N, so 20 N of friction up the incline is needed to keep it at rest. The most static friction can give is \( \mu N = 0.8 \times 50 \times 0.8 = 32 \text{ N} \), which is more than 20 N, so the block stays at rest and friction is exactly 20 N, up the incline. 32 N is only the upper limit of static friction, not its actual value; 22 N wrongly subtracts 10 N from that limit; friction acts down the incline only when the push exceeds 30 N.
+
+### P05
+TOPIC: Newton's Laws of Motion
+LEVEL: medium
+Q: A hollow vertical cylinder of radius 2 m spins about its vertical axis. A small block of mass 2 kg is pressed against the inside of its wall and turns with it; there is no floor under the block. The coefficient of static friction between the block and the wall is 0.5. Taking \( g = 10 \text{ m/s}^2 \), the least angular speed of the cylinder for which the block does not slide down is about
+A: 1.6 rad/s
+B: 2.2 rad/s
+C: 3.2 rad/s
+D: 4.5 rad/s
+ANS: C
+SOL: The wall's normal force supplies the centripetal force: \( N = m\omega^2 r \). Friction, at most \( \mu N \), must hold up the weight: \( \mu m\omega^2 r \geq mg \), so \( \omega_{\text{min}} = \sqrt{\frac{g}{\mu r}} = \sqrt{\frac{10}{0.5 \times 2}} = \sqrt{10} \approx 3.2 \text{ rad/s} \). The mass cancels. 1.6 rad/s puts \( \mu \) on the wrong side (\( \sqrt{\frac{\mu g}{r}} \)), 2.2 rad/s leaves out \( \mu \), and 4.5 rad/s uses 1 m (half of the given radius) for r.
+
+### P06
+TOPIC: Work & Energy
+LEVEL: easy
+Q: A particle of mass 2 kg starts from rest at x = 0 on a smooth horizontal surface. The only horizontal force on it acts along the x-axis and has magnitude \( F = (2 + 6x) \text{ N} \), with x in metres. The speed of the particle when it reaches x = 2 m is
+A: 2.0 m/s
+B: 4.0 m/s
+C: 5.3 m/s
+D: 5.7 m/s
+ANS: B
+SOL: The work done is \( W = \int_0^2 (2 + 6x)\,dx = [2x + 3x^2]_0^2 = 4 + 12 = 16 \text{ J} \). By the work-energy theorem \( \frac{1}{2} \times 2 \times v^2 = 16 \), so \( v = 4.0 \text{ m/s} \). 2.0 m/s counts only the constant 2 N part of the force; 5.3 m/s multiplies the final force (14 N) by the distance, as if the force were constant; 5.7 m/s forgets the \( \frac{1}{2} \) in the kinetic energy.
+
+### P07
+TOPIC: Impulse & Momentum
+LEVEL: medium
+Q: A body of mass 3 kg at rest explodes into three pieces of 1 kg each. Two of the pieces fly off at right angles to each other, with speeds 12 m/s and 16 m/s. The total kinetic energy released in the explosion is
+A: 400 J
+B: 200 J
+C: 592 J
+D: 800 J
+ANS: A
+SOL: The total momentum stays zero, so the third piece must carry momentum equal and opposite to the resultant of the other two: \( \sqrt{12^2 + 16^2} = 20 \text{ kg m/s} \), giving it a speed of 20 m/s. Total kinetic energy = \( \frac{1}{2}(12^2 + 16^2 + 20^2) = 72 + 128 + 200 = 400 \text{ J} \). 200 J leaves out the third piece, 592 J gives the third piece 28 m/s by adding the speeds instead of the momentum vectors, and 800 J forgets the \( \frac{1}{2} \).
+
+### P08
+TOPIC: Rotational Motion
+LEVEL: hard
+Q: A uniform disc is spun about its own axis with angular speed \( \omega_0 \). Keeping the axis horizontal, it is gently lowered onto a rough horizontal floor so that it touches the floor with its centre at rest. It skids at first, and later rolls without slipping. Its angular speed once pure rolling begins is
+A: \( \frac{\omega_0}{2} \)
+B: \( \frac{\omega_0}{\sqrt{3}} \)
+C: zero
+D: \( \frac{\omega_0}{3} \)
+ANS: D
+SOL: Take angular momentum about a fixed point on the floor along the line of contact. Friction acts along the floor line, so it has no torque about this point; the weight and the normal force are equal and opposite along the same vertical line, so their torques cancel. Angular momentum about the point is therefore conserved. At the start it is \( \frac{1}{2}MR^2\omega_0 \) (the centre is at rest). During rolling (v = \( \omega R \)) it is \( \frac{1}{2}MR^2\omega + MvR = \frac{3}{2}MR^2\omega \). So \( \omega = \frac{\omega_0}{3} \). \( \frac{\omega_0}{\sqrt{3}} \) wrongly assumes kinetic energy is conserved (friction does negative work while the disc skids), \( \frac{\omega_0}{2} \) is the result for a ring, and friction cannot stop the disc because it also speeds up the centre.
+
+### P09
+TOPIC: Gravitation
+LEVEL: easy
+Q: A planet has the same average density as the Earth but twice its radius. The escape speed from the Earth's surface is 11.2 km/s. The escape speed from the surface of this planet is
+A: 11.2 km/s
+B: 15.8 km/s
+C: 22.4 km/s
+D: 44.8 km/s
+ANS: C
+SOL: \( v_e = \sqrt{\frac{2GM}{R}} \) and \( M = \frac{4}{3}\pi R^3\rho \), so \( v_e = R\sqrt{\frac{8\pi G\rho}{3}} \), which is proportional to R when the density is the same. Twice the radius gives \( 2 \times 11.2 = 22.4 \text{ km/s} \). 15.8 km/s (a factor \( \sqrt{2} \)) wrongly takes the escape speed to grow as \( \sqrt{R} \), and 44.8 km/s takes it to grow as \( R^2 \); with the density fixed the mass grows as \( R^3 \), which makes the escape speed simply proportional to R.
+
+### P10
+TOPIC: Gravitation
+LEVEL: medium
+Q: A body is projected vertically upward from the surface of the Earth with a speed equal to half the escape speed. R is the radius of the Earth; ignore air resistance and the Earth's rotation. The greatest height above the surface that the body reaches is
+A: \( \frac{R}{3} \)
+B: \( \frac{R}{4} \)
+C: \( \frac{R}{2} \)
+D: R
+ANS: A
+SOL: With \( v_e^2 = \frac{2GM}{R} \), the launch speed gives \( v^2 = \frac{GM}{2R} \). Energy conservation to the highest point, at distance r from the centre: \( \frac{1}{2}mv^2 - \frac{GMm}{R} = -\frac{GMm}{r} \), i.e. \( \frac{1}{4R} - \frac{1}{R} = -\frac{1}{r} \), so \( r = \frac{4R}{3} \) and the height is \( \frac{R}{3} \). Using \( h = \frac{v^2}{2g} \) with g constant gives \( \frac{R}{4} \); it is too small because g weakens with height, letting the body climb further.
+
+### P11
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: easy
+Q: The surface tension of a soap solution is 0.03 N/m. The work done against surface tension in blowing a soap bubble of radius 1 cm, starting from a negligibly small size, is about
+A: \( 3.8 \times 10^{-5} \text{ J} \)
+B: \( 7.5 \times 10^{-5} \text{ J} \)
+C: \( 5.0 \times 10^{-5} \text{ J} \)
+D: \( 1.5 \times 10^{-4} \text{ J} \)
+ANS: B
+SOL: Work = surface tension multiplied by the new surface area. A soap bubble is a thin film with two surfaces (inside and outside), so the area created is \( 2 \times 4\pi r^2 \). \( W = 0.03 \times 8\pi \times (0.01)^2 \approx 7.5 \times 10^{-5} \text{ J} \). Counting one surface gives \( 3.8 \times 10^{-5} \text{ J} \). Multiplying the excess pressure \( \frac{4T}{r} \) by the volume gives \( 5.0 \times 10^{-5} \text{ J} \), which is not how the surface energy is found. \( 1.5 \times 10^{-4} \text{ J} \) uses the diameter, 2 cm, as the radius.
+
+### P12
+TOPIC: Mechanics of Solids & Fluids
+LEVEL: medium
+Q: Water (density \( 1000 \text{ kg/m}^3 \), treated as an ideal fluid) flows steadily through a horizontal pipe. At section P the cross-section area is \( 4 \text{ cm}^2 \) and the speed is 1 m/s. At section Q the area is \( 1 \text{ cm}^2 \). The pressure at P minus the pressure at Q is
+A: 1500 Pa
+B: 15000 Pa
+C: 8000 Pa
+D: 7500 Pa
+ANS: D
+SOL: Continuity: \( A_Pv_P = A_Qv_Q \), so \( v_Q = 4 \times 1 = 4 \text{ m/s} \). Bernoulli for a horizontal pipe: \( P_P - P_Q = \frac{1}{2}\rho(v_Q^2 - v_P^2) = \frac{1}{2} \times 1000 \times (16 - 1) = 7500 \text{ Pa} \). 8000 Pa ignores the speed at P, 15000 Pa forgets the \( \frac{1}{2} \), and 1500 Pa takes the speed to scale with the square root of the area ratio (2 m/s) instead of the area ratio itself.
+
+### P13
+TOPIC: Heat & Thermodynamics
+LEVEL: easy
+Q: A brass plate has a circular hole of diameter 2.000 cm at \( 20^\circ\text{C} \). The coefficient of linear expansion of brass is \( 2 \times 10^{-5} \) per \( ^\circ\text{C} \). The plate is heated uniformly to \( 120^\circ\text{C} \). The diameter of the hole becomes
+A: 2.004 cm
+B: 1.996 cm
+C: 2.000 cm
+D: 2.008 cm
+ANS: A
+SOL: A hole in a plate expands exactly as if it were filled with the same metal, so its diameter grows with the linear coefficient: \( 2.000 \times (1 + 2 \times 10^{-5} \times 100) = 2.004 \text{ cm} \). The hole does not shrink (that is the common trap, picturing the metal expanding inwards). 2.008 cm uses the areal coefficient \( 2\alpha \) for a length.
+
+### P14
+TOPIC: Heat & Thermodynamics
+LEVEL: easy
+Q: Hydrogen (molar mass 2 g/mol) and oxygen (molar mass 32 g/mol), both behaving as ideal gases, are at the same temperature. The ratio of the root-mean-square speed of hydrogen molecules to that of oxygen molecules is
+A: 1 : 4
+B: 1 : 1
+C: 4 : 1
+D: 16 : 1
+ANS: C
+SOL: \( v_{\text{rms}} = \sqrt{\frac{3RT}{M}} \), so at the same temperature the ratio is \( \sqrt{\frac{32}{2}} = \sqrt{16} = 4 \). The lighter molecules move faster. 1 : 1 is the ratio of their average translational kinetic energies, 16 : 1 forgets the square root, and 1 : 4 is upside down.
+
+### P15
+TOPIC: Oscillations
+LEVEL: easy
+Q: A block attached to a light spring oscillates on a smooth horizontal surface with period T. The spring is cut into two equal halves, and the same block is attached to one of the halves and set oscillating. The new period is
+A: \( \frac{T}{2} \)
+B: \( \frac{T}{\sqrt{2}} \)
+C: \( \sqrt{2}T \)
+D: T
+ANS: B
+SOL: The spring constant is inversely proportional to the length of the spring, so each half has spring constant 2k. Since \( T = 2\pi\sqrt{\frac{m}{k}} \), doubling k divides the period by \( \sqrt{2} \). \( \frac{T}{2} \) forgets the square root, and \( \sqrt{2}T \) wrongly halves the spring constant (a shorter spring is stiffer, not softer).
+
+### P16
+TOPIC: Oscillations
+LEVEL: medium
+Q: A simple pendulum has a period of 2.0 s for small oscillations when hung in a stationary room. It is hung from the roof of a car that moves along a straight level road with a constant acceleration of \( 7.5 \text{ m/s}^2 \). Taking \( g = 10 \text{ m/s}^2 \), its period for small oscillations inside the car is about
+A: 1.51 s
+B: 2.00 s
+C: 2.24 s
+D: 1.79 s
+ANS: D
+SOL: In the car's frame the bob feels gravity g downward and a pseudo-force giving an acceleration a horizontally, so the effective gravity is \( \sqrt{g^2 + a^2} = \sqrt{100 + 56.25} = 12.5 \text{ m/s}^2 \). The period scales as \( \frac{1}{\sqrt{g_{\text{eff}}}} \): \( T' = 2.0\sqrt{\frac{10}{12.5}} \approx 1.79 \text{ s} \). 1.51 s adds g and a directly, which is right only for vertical acceleration; 2.24 s puts the ratio upside down; 2.00 s ignores the acceleration.
+
+### P17
+TOPIC: Waves
+LEVEL: easy
+Q: A stretched wire fixed at both ends has a fundamental frequency of 200 Hz. The tension in the wire is increased by 44%, with its length and mass unchanged. The new fundamental frequency is
+A: 167 Hz
+B: 220 Hz
+C: 240 Hz
+D: 288 Hz
+ANS: C
+SOL: \( f = \frac{1}{2L}\sqrt{\frac{T}{\mu}} \), so f is proportional to \( \sqrt{T} \). The tension becomes 1.44 times, so f becomes \( \sqrt{1.44} = 1.2 \) times: 240 Hz. 288 Hz takes f proportional to T, 220 Hz uses the rough rule "half the percentage" (good only for small changes), and 167 Hz divides by 1.2 instead of multiplying.
+
+### P18
+TOPIC: Waves
+LEVEL: medium
+Q: A source emitting sound of frequency 450 Hz moves at 34 m/s directly towards a stationary listener. The air is still and the speed of sound in air is 340 m/s. The frequency heard by the listener is
+A: 500 Hz
+B: 495 Hz
+C: 409 Hz
+D: 450 Hz
+ANS: A
+SOL: For a moving source and a stationary listener, \( f' = f\frac{v}{v - v_s} = 450 \times \frac{340}{306} = 500 \text{ Hz} \). 495 Hz uses the formula for a moving listener, \( f\left(1 + \frac{v_s}{v}\right) \); the two are not the same because a moving source changes the wavelength in the air. 409 Hz is the value for a source moving away.
+
+### P19
+TOPIC: Electrostatics
+LEVEL: easy
+Q: An isolated hollow metal sphere of radius 10 cm is given a charge so that the potential at its surface is 50 V (taking the potential at infinity as zero). The potential and the magnitude of the electric field at the centre of the sphere are
+A: 0 V and 0 V/m
+B: 50 V and 0 V/m
+C: 0 V and 500 V/m
+D: 50 V and 500 V/m
+ANS: B
+SOL: The charge sits on the outer surface. Inside, the electric field is zero, so no work is needed to move a charge from the surface to the centre: the potential everywhere inside equals the surface value, 50 V. Zero field does not mean zero potential. 500 V/m (that is \( \frac{V}{R} \)) is the field just outside the surface, not inside.
+
+### P20
+TOPIC: Electrostatics
+LEVEL: medium
+Q: A parallel-plate capacitor with air between its plates has capacitance \( C_0 \) and plate separation d. A dielectric slab of dielectric constant 4, thickness \( \frac{d}{2} \) and the same area as the plates is placed between the plates, parallel to them. The new capacitance is
+A: \( 1.6C_0 \)
+B: \( 2C_0 \)
+C: \( 2.5C_0 \)
+D: \( 4C_0 \)
+ANS: A
+SOL: With a slab of thickness t, \( C = \frac{\epsilon_0A}{d - t + \frac{t}{K}} = \frac{\epsilon_0A}{\frac{d}{2} + \frac{d}{8}} = \frac{8}{5}C_0 = 1.6C_0 \). (Equivalently, an air capacitor of gap \( \frac{d}{2} \), i.e. \( 2C_0 \), in series with a dielectric one of \( 8C_0 \).) \( 2.5C_0 \) averages K over the gap as if the parts were side by side in parallel; \( 2C_0 \) is the answer for a metal slab of that thickness; \( 4C_0 \) is for a slab filling the whole gap.
+
+### P21
+TOPIC: Electrostatics
+LEVEL: hard
+Q: A point charge +q is placed at the centre of the cavity inside an isolated, uncharged, thick metal spherical shell. The charge is then moved to a point off the centre, still inside the cavity and not touching the metal. Nothing else is nearby. Consider the electric field at points outside the shell. After the charge is moved, this field
+A: becomes stronger on the side of the shell nearer to the charge and weaker on the far side
+B: becomes zero, because the metal shell screens the charge completely
+C: is that of a point charge q located at the charge's new position
+D: is unchanged: magnitude \( \frac{kq}{r^2} \), pointing radially outward from the centre of the shell (r measured from that centre)
+ANS: D
+SOL: Charge \( -q \) gathers on the inner surface of the shell, unevenly, in exactly the way needed to make the field zero everywhere in the metal and beyond: the charge in the cavity plus this induced charge produce no field outside the inner surface. The balancing +q sits on the outer surface. With nothing nearby, the outer surface is an isolated sphere, so this +q spreads uniformly whatever happens inside the cavity. The outside field is therefore always that of +q at the centre of the shell. The shell does not block the field completely (option B): its outer charge still makes a field outside. Options A and C wrongly let the position of the inner charge show through the metal.
+
+### P22
+TOPIC: Current Electricity
+LEVEL: easy
+Q: Two wires P and Q are made of the same metal and joined end to end, so that the same steady current flows through both. The diameter of P is half the diameter of Q. The ratio of the drift speed of electrons in P to that in Q is
+A: 1 : 4
+B: 2 : 1
+C: 4 : 1
+D: 1 : 1
+ANS: C
+SOL: \( I = neAv_d \). The current and n (same metal) are the same in both wires, so \( v_d \) is inversely proportional to the area. P has half the diameter, so a quarter of the area, and four times the drift speed: 4 : 1. The same current does not mean the same drift speed (1 : 1); 2 : 1 uses the diameter instead of the area; 1 : 4 is upside down.
+
+### P23
+TOPIC: Current Electricity
+LEVEL: medium
+Q: Ten identical cells, each of emf 1.5 V and internal resistance \( 0.5 \text{ } \Omega \), are connected in series to an external resistor of \( 5 \text{ } \Omega \). By mistake, two of the cells are connected the wrong way round. The current in the circuit is
+A: 1.2 A
+B: 0.9 A
+C: 1.0 A
+D: 1.5 A
+ANS: B
+SOL: Each reversed cell does not just drop out, it cancels one correctly connected cell. The net emf is \( (8 - 2) \times 1.5 = 9 \text{ V} \). All ten internal resistances are still in the circuit: \( 10 \times 0.5 = 5 \text{ } \Omega \). So \( I = \frac{9}{5 + 5} = 0.9 \text{ A} \). 1.2 A uses 12 V (as if the two reversed cells contributed nothing), 1.0 A also drops their internal resistance, and 1.5 A ignores the mistake altogether.
+
+### P24
+TOPIC: Magnetic Effect of Current
+LEVEL: medium
+Q: A charged particle enters a region of uniform magnetic field with a velocity making an angle of \( 60^\circ \) with the direction of the field. Ignore gravity. It moves along a helix. The ratio of the pitch of the helix to its radius is
+A: \( 2\pi\sqrt{3} \)
+B: \( 2\pi \)
+C: \( \frac{\pi}{\sqrt{3}} \)
+D: \( \frac{2\pi}{\sqrt{3}} \)
+ANS: D
+SOL: The velocity component perpendicular to the field, \( v \text{ sin } 60^\circ \), makes the circle: radius \( r = \frac{mv \text{ sin } 60^\circ}{qB} \), period \( T = \frac{2\pi m}{qB} \). The parallel component \( v \text{ cos } 60^\circ \) carries the particle along: pitch \( p = v \text{ cos } 60^\circ \times T \). So \( \frac{p}{r} = \frac{2\pi \text{ cos } 60^\circ}{\text{sin } 60^\circ} = \frac{2\pi}{\sqrt{3}} \approx 3.6 \). \( 2\pi\sqrt{3} \) swaps sin and cos, and \( \frac{\pi}{\sqrt{3}} \) uses half a period.
+
+### P25
+TOPIC: Magnetic Effect of Current
+LEVEL: easy
+Q: At a certain place, the horizontal component of the Earth's magnetic field is \( \sqrt{3} \) times its vertical component. The angle of dip at that place is
+A: \( 30^\circ \)
+B: \( 60^\circ \)
+C: \( 45^\circ \)
+D: about \( 35^\circ \)
+ANS: A
+SOL: The angle of dip \( \delta \) is the angle the total field makes with the horizontal, so \( \text{tan } \delta = \frac{B_V}{B_H} = \frac{1}{\sqrt{3}} \), giving \( \delta = 30^\circ \). \( 60^\circ \) uses \( \frac{B_H}{B_V} \) (the angle from the vertical), and about \( 35^\circ \) comes from wrongly writing \( \text{sin } \delta = \frac{B_V}{B_H} \).
+
+### P26
+TOPIC: Electromagnetic Induction
+LEVEL: medium
+Q: A metal rod of length 0.5 m rotates in a horizontal plane at 20 rad/s about a vertical axis through one of its ends. A uniform vertical magnetic field of 0.4 T acts throughout. The emf induced between the two ends of the rod is
+A: 4.0 V
+B: 1.0 V
+C: 2.0 V
+D: 0.5 V
+ANS: B
+SOL: Different parts of the rod move at different speeds, from 0 at the axis to \( \omega L \) at the free end. Adding up \( Bv\,dr \) along the rod gives \( \varepsilon = \frac{1}{2}B\omega L^2 = \frac{1}{2} \times 0.4 \times 20 \times 0.25 = 1.0 \text{ V} \). 2.0 V uses the speed of the free end for the whole rod, 4.0 V drops one factor of L (\( B\omega L \)), and 0.5 V takes the speed of the midpoint but only half the length.
+
+### P27
+TOPIC: Optics
+LEVEL: easy
+Q: A ray of light travelling in glass (refractive index \( \frac{3}{2} \)) strikes a flat boundary between the glass and water (refractive index \( \frac{4}{3} \)). The critical angle for this boundary is
+A: \( \text{sin}^{-1}\left(\frac{2}{3}\right) \)
+B: \( \text{sin}^{-1}\left(\frac{3}{4}\right) \)
+C: \( \text{sin}^{-1}\left(\frac{8}{9}\right) \)
+D: There is no critical angle, because light cannot be totally reflected at a boundary with water.
+ANS: C
+SOL: Total internal reflection needs light going from a denser to a rarer medium, and glass is optically denser than water, so a critical angle exists: \( \text{sin } C = \frac{n_{\text{water}}}{n_{\text{glass}}} = \frac{4/3}{3/2} = \frac{8}{9} \) (about \( 63^\circ \)). \( \text{sin}^{-1}\left(\frac{2}{3}\right) \) is the critical angle for glass to air, and \( \text{sin}^{-1}\left(\frac{3}{4}\right) \) is for water to air.
+
+### P28
+TOPIC: Optics
+LEVEL: medium
+Q: A thin convex lens made of glass of refractive index 1.5 has a focal length of 20 cm in air. It is completely immersed in a transparent liquid of refractive index 1.25. Its focal length in the liquid is
+A: 20 cm
+B: 25 cm
+C: 40 cm
+D: 50 cm
+ANS: D
+SOL: By the lens-maker's formula the power is proportional to \( \left(\frac{n_{\text{glass}}}{n_{\text{medium}}} - 1\right) \). In air this factor is 0.5; in the liquid it is \( \frac{1.5}{1.25} - 1 = 0.2 \). So \( f' = 20 \times \frac{0.5}{0.2} = 50 \text{ cm} \). 40 cm uses the difference \( 1.5 - 1.25 = 0.25 \) without dividing by the liquid's index, 25 cm just multiplies by 1.25, and the focal length does change because the lens bends light less in a denser surrounding.
+
+### P29
+TOPIC: Modern Physics
+LEVEL: medium
+Q: A metal surface has a work function of 2.0 eV. Light whose photons each have energy 4.0 eV falls on it. The wavelength of the light is now halved, with nothing else changed. The new stopping potential is
+A: 6.0 V
+B: 4.0 V
+C: 8.0 V
+D: 2.0 V
+ANS: A
+SOL: Halving the wavelength doubles the photon energy to 8.0 eV. The maximum kinetic energy of the electrons is \( 8.0 - 2.0 = 6.0 \text{ eV} \), so the stopping potential is 6.0 V. The old stopping potential was 2.0 V; doubling it to 4.0 V is the trap, because the work function is subtracted once, not scaled. 8.0 V forgets the work function altogether.
+
+### P30
+TOPIC: Electronic Devices
+LEVEL: medium
+Q: In a transistor connected in common-emitter mode, the emitter current is 5.0 mA and the base current is 2% of the emitter current. The current gain \( \beta \) (collector current divided by base current) is
+A: 0.98
+B: 50
+C: 49
+D: 51
+ANS: C
+SOL: Base current \( I_B = 0.02 \times 5.0 = 0.1 \text{ mA} \). Since \( I_E = I_B + I_C \), the collector current is \( 5.0 - 0.1 = 4.9 \text{ mA} \). So \( \beta = \frac{4.9}{0.1} = 49 \). 0.98 is \( \alpha = \frac{I_C}{I_E} \), 50 divides the emitter current (not the collector current) by the base current, and 51 adds the base current instead of subtracting it.
+
+### PB1
+TOPIC: Heat & Thermodynamics
+LEVEL: hard
+Q: An ideal monatomic gas is taken through a process in which its pressure is directly proportional to its volume. Its molar heat capacity for this process is (R is the gas constant)
+A: R
+B: 2R
+C: \( \frac{3}{2}R \)
+D: \( \frac{5}{2}R \)
+ANS: B
+SOL: With P = kV, the work done by n moles is \( W = \int kV\,dV = \frac{1}{2}(P_2V_2 - P_1V_1) = \frac{1}{2}nR\Delta T \). The change in internal energy is \( \frac{3}{2}nR\Delta T \). So \( Q = \frac{3}{2}nR\Delta T + \frac{1}{2}nR\Delta T = 2nR\Delta T \), and the molar heat capacity is 2R. \( \frac{3}{2}R \) is the constant-volume value, \( \frac{5}{2}R \) is the constant-pressure value, and R comes from subtracting the work instead of adding it.
+
+### PB2
+TOPIC: Electromagnetic Induction
+LEVEL: hard
+Q: The current in a circuit is \( i = 3 + 4\,\text{sin}(\omega t) \) amperes: a steady 3 A with an alternating part of peak value 4 A added to it. The rms value of this current, taken over a whole cycle, is about
+A: 5.0 A
+B: 5.8 A
+C: 3.0 A
+D: 4.1 A
+ANS: D
+SOL: The rms value is the square root of the mean of \( i^2 \). \( i^2 = 9 + 24\,\text{sin}(\omega t) + 16\,\text{sin}^2(\omega t) \). Over a whole cycle the mean of \( \text{sin}(\omega t) \) is 0 and the mean of \( \text{sin}^2(\omega t) \) is \( \frac{1}{2} \), so the mean of \( i^2 \) is \( 9 + 8 = 17 \) and \( i_{\text{rms}} = \sqrt{17} \approx 4.1 \text{ A} \). 5.0 A forgets the \( \frac{1}{2} \) (\( \sqrt{9 + 16} \)), 5.8 A adds the two rms values (\( 3 + \frac{4}{\sqrt{2}} \)) as if rms values simply added, and 3.0 A is the average current, not the rms.
+
+### PB3
+TOPIC: Modern Physics
+LEVEL: hard
+Q: A nucleus of mass number 200, at rest, decays by emitting an alpha particle. The total kinetic energy released in the decay is 5.0 MeV. Taking the masses of the particles to be proportional to their mass numbers, the kinetic energy of the alpha particle is
+A: 4.9 MeV
+B: 5.0 MeV
+C: 0.1 MeV
+D: 2.5 MeV
+ANS: A
+SOL: The parent is at rest, so the alpha particle (mass number 4) and the daughter nucleus (mass number 196) fly apart with equal and opposite momenta. For equal momenta, kinetic energy \( \frac{p^2}{2m} \) is inversely proportional to mass, so the energy is shared in the ratio 196 : 4. The alpha particle gets \( 5.0 \times \frac{196}{200} = 4.9 \text{ MeV} \). 5.0 MeV forgets the recoil of the daughter, 0.1 MeV is the daughter's share, and 2.5 MeV wrongly splits the energy equally.

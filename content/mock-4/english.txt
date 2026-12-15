@@ -1,0 +1,112 @@
+### E01
+TOPIC: Grammar
+LEVEL: easy
+Q: Choose the option that correctly completes the sentence: Neither the captain nor the other players _____ happy with the umpire's decision.
+A: was
+B: is
+C: were
+D: has been
+ANS: C
+SOL: When two subjects are joined by "neither ... nor", the verb agrees with the subject closer to it. Here the nearer subject is "the other players", which is plural, so the verb must be plural: "were". "Was", "is" and "has been" are all singular forms and do not agree with "players".
+
+### E02
+TOPIC: Grammar
+LEVEL: medium
+Q: The sentence below is divided into four parts, marked (A) to (D). Which part contains a grammatical error? Each of the students (A) / have been given (B) / a separate locker (C) / in the new building. (D)
+A: Each of the students
+B: have been given
+C: a separate locker
+D: in the new building.
+ANS: B
+SOL: The subject of the sentence is "Each", which is always singular; "of the students" only says which group is meant. A singular subject needs a singular verb, so part (B) should read "has been given". The other three parts are correct.
+
+### E03
+TOPIC: Grammar
+LEVEL: medium
+Q: Choose the option that best replaces the part in capital letters. If the sentence is correct as it is, choose "No improvement". The climate of Shimla is cooler THAN DELHI.
+A: than that of Delhi
+B: than those of Delhi
+C: than of Delhi
+D: No improvement
+ANS: A
+SOL: A comparison must be between like things. The sentence compares the climate of Shimla with Delhi itself, a city, which is illogical. The correct form is "than that of Delhi", where "that" stands for "the climate", a singular noun. "Those" is plural and does not match "climate", and "than of Delhi" leaves out the noun altogether, so B and C are wrong.
+
+### E04
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the word closest in meaning to the word in capital letters: The minister gave such an AMBIGUOUS reply that reporters could not tell whether he supported the plan or opposed it.
+A: rude
+B: unclear
+C: lengthy
+D: confident
+ANS: B
+SOL: "Ambiguous" means open to more than one meaning, and so not clear. The sentence confirms this: the reporters could not tell which side the minister was on. "Unclear" is closest. A reply could be rude, lengthy or confident and still be perfectly clear, so the other options do not match.
+
+### E05
+TOPIC: Vocabulary
+LEVEL: medium
+Q: Choose the word opposite in meaning to the word in capital letters: The new manager was known to be FRUGAL; she never spent money on anything she did not truly need.
+A: thrifty
+B: honest
+C: strict
+D: extravagant
+ANS: D
+SOL: "Frugal" means careful and sparing with money, as the second half of the sentence shows. Its opposite is "extravagant", which means spending far more than is necessary. "Thrifty" is a synonym of frugal, not an antonym, and "honest" and "strict" are unrelated to how a person spends money.
+
+### E06
+TOPIC: Vocabulary
+LEVEL: easy
+Q: Choose the option that best explains the idiom in capital letters: Missing the bus turned out to be A BLESSING IN DISGUISE, because that bus was stuck in a traffic jam for three hours.
+A: a piece of bad luck that ruins one's plans
+B: a reward given for hard work
+C: something that seems unfortunate at first but turns out to be good
+D: a secret kept hidden from friends
+ANS: C
+SOL: "A blessing in disguise" is something that looks like bad luck at first but later proves to be helpful. Missing the bus seemed unlucky, but it saved the speaker from three hours in a traffic jam. Option A describes only the first, unlucky appearance and leaves out the good outcome, and B and D have nothing to do with the idiom.
+
+### E07
+TOPIC: Reading Comprehension
+LEVEL: easy
+CONTEXT: For most of history, a lighthouse was only as good as its flame. Early towers burned wood or coal in the open, and later ones used oil lamps backed by polished metal mirrors. Even with mirrors, much of the light escaped upwards or was lost, and the crew of a ship might not see the beam until they were dangerously close to the rocks. A glass lens could have gathered the light into a strong beam, but a lens large enough to do so would have been enormously thick and heavy, and its glass would have soaked up much of the light it was meant to send out. In the 1820s the French physicist Augustin Fresnel found a way round the problem. He noticed that a lens bends light only at its surfaces; the glass in between does little except add weight. He therefore kept the curved surfaces but cut away most of the bulk, building his lens from a series of thin rings of glass arranged around a central disc. Each ring was shaped so that it bent light in the same direction as the part of the curve it replaced. The result was far thinner and lighter than an ordinary lens of the same power, yet it sent out a much brighter beam. Within a few decades the design had spread to lighthouses in many countries, and the same idea survives today in the flat plastic sheets sold as magnifiers for reading small print.
+Q: According to the passage, why was a single large glass lens unsuitable for a lighthouse?
+A: It would have been very thick and heavy, and its glass would have absorbed much of the light.
+B: It would have cracked from the heat of the flame.
+C: It would have bent the light in the wrong direction.
+D: It would have cost more than most lighthouses could afford.
+ANS: A
+SOL: The fourth sentence says that a lens large enough to gather the light "would have been enormously thick and heavy, and its glass would have soaked up much of the light it was meant to send out". This matches A. The passage says nothing about heat cracking the glass or about cost, and it never claims that a lens bends light in the wrong direction.
+
+### E08
+TOPIC: Reading Comprehension
+LEVEL: medium
+CONTEXT: For most of history, a lighthouse was only as good as its flame. Early towers burned wood or coal in the open, and later ones used oil lamps backed by polished metal mirrors. Even with mirrors, much of the light escaped upwards or was lost, and the crew of a ship might not see the beam until they were dangerously close to the rocks. A glass lens could have gathered the light into a strong beam, but a lens large enough to do so would have been enormously thick and heavy, and its glass would have soaked up much of the light it was meant to send out. In the 1820s the French physicist Augustin Fresnel found a way round the problem. He noticed that a lens bends light only at its surfaces; the glass in between does little except add weight. He therefore kept the curved surfaces but cut away most of the bulk, building his lens from a series of thin rings of glass arranged around a central disc. Each ring was shaped so that it bent light in the same direction as the part of the curve it replaced. The result was far thinner and lighter than an ordinary lens of the same power, yet it sent out a much brighter beam. Within a few decades the design had spread to lighthouses in many countries, and the same idea survives today in the flat plastic sheets sold as magnifiers for reading small print.
+Q: Fresnel noticed that "a lens bends light only at its surfaces". Why was this observation important to his design?
+A: It showed that mirrors were better than lenses for lighthouses.
+B: It meant that a brighter lamp was needed behind the lens.
+C: It proved that thin rings of glass were stronger than a solid lens.
+D: It meant that most of the glass inside a lens could be removed without losing its power to bend light.
+ANS: D
+SOL: If only the surfaces bend the light, the glass in between "does little except add weight". Fresnel could therefore cut away that bulk and keep only the shaped surfaces, which still bent light as the full lens would. This is option D. The passage does not prefer mirrors to lenses (A), does not say a brighter lamp was needed (B), and says nothing about the strength of the glass rings (C).
+
+### E09
+TOPIC: Reading Comprehension
+LEVEL: hard
+CONTEXT: For most of history, a lighthouse was only as good as its flame. Early towers burned wood or coal in the open, and later ones used oil lamps backed by polished metal mirrors. Even with mirrors, much of the light escaped upwards or was lost, and the crew of a ship might not see the beam until they were dangerously close to the rocks. A glass lens could have gathered the light into a strong beam, but a lens large enough to do so would have been enormously thick and heavy, and its glass would have soaked up much of the light it was meant to send out. In the 1820s the French physicist Augustin Fresnel found a way round the problem. He noticed that a lens bends light only at its surfaces; the glass in between does little except add weight. He therefore kept the curved surfaces but cut away most of the bulk, building his lens from a series of thin rings of glass arranged around a central disc. Each ring was shaped so that it bent light in the same direction as the part of the curve it replaced. The result was far thinner and lighter than an ordinary lens of the same power, yet it sent out a much brighter beam. Within a few decades the design had spread to lighthouses in many countries, and the same idea survives today in the flat plastic sheets sold as magnifiers for reading small print.
+Q: Which of the following statements is best supported by the passage?
+A: Fresnel's design made the lighthouse lamp itself burn more brightly.
+B: Part of the new lens's advantage came from there being less glass for the light to pass through.
+C: Ships could see the beam of a Fresnel lens from twice as far away as the beam of an older lighthouse.
+D: The idea behind the lens was used in plastic magnifiers before it was used in lighthouses.
+ANS: B
+SOL: The passage says that the glass of a thick lens "would have soaked up much of the light", and that Fresnel's lens, with most of that glass cut away, sent out "a much brighter beam" than an ordinary lens of the same power. Putting these together, less glass meant less light lost, which supports B. A is wrong because the change was in the lens, not the lamp. C gives a figure the passage never states. D reverses the order: the design spread to lighthouses first and "survives today" in magnifiers.
+
+### E10
+TOPIC: Composition
+LEVEL: medium
+Q: The four sentences below, labelled P, Q, R and S, form a coherent paragraph when placed in the correct order. Choose that order. P: Light travels nearly a million times faster than sound. Q: By counting the seconds between the flash and the rumble, one can therefore estimate how far away the storm is. R: So when lightning strikes a few kilometres away, its flash reaches us almost at once. S: The thunder, however, which is produced at the same instant, takes about three seconds to cover each kilometre.
+A: PSRQ
+B: RPSQ
+C: PRSQ
+D: SPRQ
+ANS: C
+SOL: P must open the paragraph, because it states a general fact and does not point back to anything. R follows, since "So" draws a result from P and introduces the lightning and its flash. S comes next: "however" sets the thunder against the flash, and "at the same instant" means at the same moment as that flash, which only makes sense after R. Q ends the paragraph because "therefore" draws the practical conclusion from the gap between flash and thunder described in R and S. The order is PRSQ.
