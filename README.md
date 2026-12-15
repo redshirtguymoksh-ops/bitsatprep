@@ -52,16 +52,20 @@ python3 tools/build_mocks.py
 node tools/check_math.js
 ```
 
-To add **Mock Test 2**:
+Five mocks are live (`mock-1` to `mock-5`). To add **Mock Test 6**:
 
-1. Copy the folder `content/mock-1` and name the copy `content/mock-2`.
-2. In `content/mock-2/mock.json`, change `"id"` to `"mock-2"` and `"title"` to `"BITSAT Mock Test 2"`.
+1. Copy the folder `content/mock-5` and name the copy `content/mock-6`.
+2. In `content/mock-6/mock.json`, change `"id"` to `"mock-6"` and `"title"` to `"BITSAT Mock Test 6"`.
 3. Replace the questions in the five text files. Keep the same counts: 30, 30, 10, 20, 40, plus 3 bonus each for Physics, Chemistry, Reasoning and Maths.
 4. Run the two commands above.
-5. In `public/assets/js/core.js`, find `BMT.MOCK_LIST` and add the line `{ id: 'mock-2', title: 'BITSAT Mock Test 2' }`.
-6. In `public/index.html`, find the section with `id="mocks"` and copy the Mock Test 1 card, changing `mock-1` to `mock-2`.
+5. In `public/assets/js/core.js`, find `BMT.MOCK_LIST` and add the line `{ id: 'mock-6', title: 'BITSAT Mock Test 6' }`.
+6. In `public/index.html`, find the section with `id="mocks"` and copy the Mock Test 5 card, changing `mock-5` to `mock-6`. Add a footer link on each page the same way.
+7. Rebuild the topic-practice list so it includes the new questions: `python3 tools/build_practice.py`
 
-Every answer key should be solved again by someone who has not seen the key before the mock goes up.
+Every answer key is solved again by someone who has not seen the key before the mock goes up. Two helpers:
+
+- `python3 tools/check_section.py content/mock-6/physics.txt P 30 PB 3` checks one section's format, counts and answer spread.
+- `python3 tools/strip_answers.py mock-6 SOME_FOLDER` makes copies with the answers and solutions removed, for the blind check. The mock goes live only when every blind answer matches the key.
 
 ## Keep the BITSAT 2027 dates page current
 
