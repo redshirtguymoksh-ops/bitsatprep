@@ -36,7 +36,9 @@ Facts on this site come from the official BITSAT-2026 brochure, the official BIT
 - BITSAT vs JEE Main (Paper 1, 2027 bulletin): 130 questions vs 75 in 3 hours (about 83 s vs 144 s each); +3/−1 vs +4/−1; BITSAT adds English Proficiency (10) and Logical Reasoning (20); BITSAT is in English only; BITS does not use JEE Main scores
 - BITS Pilani is a private Deemed to be University (Institution of Eminence); BITSAT is a computer-based test taken at a test centre
 - Cutoffs 2026-27, B.E. Computer Science: Pilani 308, Goa 274, Hyderabad 272 (out of 390). Lowest on the list: 200 (B. Pharm)
+- [Today's 5 questions](https://bitsatprep.com/practice.html?daily=1): one question from each part of the paper, with solutions and a practice streak
 
 ## About
 
+- [Mentorship](https://bitsatprep.com/mentorship.html): planned mentorship from BITS alumni; requests were not open on 17 December 2026. Includes a tool that turns a student's mock results into a one-page note
 - [About BitsatPrep](https://bitsatprep.com/about.html)

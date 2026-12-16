@@ -14,7 +14,32 @@
     return a;
   }
 
+  /* ---------------- today's 5: one question from each part ---------------- */
+  // Same five all day on this device. They come from mocks you have already taken,
+  // or from the last mock on the list if you have not taken one, so the next papers stay fresh.
+  function daily(hub, box) {
+    hub.hidden = true;
+    var P = BMT.progress, taken = {};
+    P.fullMocks().forEach(function (a) { taken[a.mockId] = 1; });
+    var ids = BMT.MOCK_LIST.map(function (m) { return m.id; }).filter(function (id) { return taken[id]; });
+    if (!ids.length) ids = [BMT.MOCK_LIST[BMT.MOCK_LIST.length - 1].id];
+    Promise.all(ids.map(function (id) { return BMT.loadMock(id).catch(function () { return null; }); })).then(function (mocks) {
+      var first = [], pool = [], seed = 0;
+      BMT.dayKey().split('').forEach(function (c) { seed = (seed * 31 + c.charCodeAt(0)) >>> 0; });
+      Object.keys(SUBJECTS).forEach(function (sid, i) {
+        var part = [];
+        mocks.forEach(function (mock) { if (mock) mock.sections.forEach(function (sec) { if (sec.id === sid) sec.questions.forEach(function (q) { part.push({ mock: mock, q: q }); }); }); });
+        pool = pool.concat(part);
+        if (part.length) first.push(part[(seed + i * 7) % part.length]);
+      });
+      if (!first.length) { hub.hidden = false; box.appendChild(el('p', { class: 'note', text: "Today's questions did not load. Check your connection and try again, or pick a topic below." })); return; }
+      document.title = "Today's 5 BITSAT questions | BitsatPrep";
+      run(box, pool, "Today's 5", { size: 5, daily: true, first: BMT.param('daily') === 'more' ? null : first });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    if (BMT.param('daily')) return daily(BMT.$('#hub'), BMT.$('#quiz'));
     var s = BMT.param('s'), t = BMT.param('t');
     if (!s) return;                       // no subject: show the static topic list
     var hub = BMT.$('#hub'), box = BMT.$('#quiz');
@@ -45,11 +70,12 @@
     });
   });
 
-  function run(box, pool, label) {
-    var set, idx, right, wrongIds;
+  function run(box, pool, label, opts) {
+    var set, idx, right, wrongIds, size = (opts && opts.size) || SET_SIZE, first = opts && opts.first, isDaily = !!(opts && opts.daily);
 
     function start() {
-      set = shuffle(pool.slice()).slice(0, SET_SIZE);
+      set = first || shuffle(pool.slice()).slice(0, size);
+      first = null;
       idx = 0; right = 0; wrongIds = [];
       show();
     }
@@ -58,7 +84,7 @@
       return el('div', {}, [
         el('p', { class: 'crumbs' }, [el('a', { href: 'index.html', text: 'Home' }), ' › ', el('a', { href: 'practice.html', text: 'Topic practice' }), ' › ' + label]),
         el('h1', { text: label }),
-        el('p', { class: 'muted', text: 'Question ' + (idx + 1) + ' of ' + set.length + ' · ' + right + ' right so far' + (pool.length > set.length ? ' · ' + pool.length + ' questions in this topic, ' + set.length + ' per set' : '') })
+        el('p', { class: 'muted', text: 'Question ' + (idx + 1) + ' of ' + set.length + ' · ' + right + ' right so far' + (!isDaily && pool.length > set.length ? ' · ' + pool.length + ' questions in this topic, ' + set.length + ' per set' : '') })
       ]);
     }
 
@@ -68,7 +94,7 @@
       var item = set[idx], q = item.q, answered = false;
       box.appendChild(head());
       var card = el('div', { class: 'qcard' });
-      card.appendChild(el('div', { class: 'meta', style: 'margin-bottom:10px' }, [
+      card.appendChild(el('div', { class: 'meta', style: 'display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px' }, [
         el('span', { class: 'chip', text: q.topic }),
         el('span', { class: 'chip', text: q.level }),
         el('span', { class: 'chip blue', text: item.mock.title.replace('BITSAT ', '') + ' · ' + q.id })
@@ -108,13 +134,18 @@
     }
 
     function finish() {
+      window.scrollTo(0, 0);
       box.appendChild(el('p', { class: 'crumbs' }, [el('a', { href: 'index.html', text: 'Home' }), ' › ', el('a', { href: 'practice.html', text: 'Topic practice' }), ' › ' + label]));
       box.appendChild(el('h1', { text: right + ' of ' + set.length + ' right' }));
       box.appendChild(el('p', { class: 'lead', text: wrongIds.length
         ? 'The ' + wrongIds.length + ' you missed are in your mistake notebook. Try them again tomorrow, without looking at the solution first.'
         : 'Every answer right. Try a timed section test next to check your speed.' }));
+      if (BMT.progress) {
+        var s = BMT.progress.streak();
+        box.appendChild(el('div', { class: 'card panel-streak', style: 'margin-top:18px;max-width:30rem' }, [BMT.progress.weekDots(s), el('p', { class: 'small muted', text: BMT.progress.streakLine(s) })]));
+      }
       box.appendChild(el('p', { style: 'display:flex;gap:10px;flex-wrap:wrap;margin-top:18px' }, [
-        el('button', { class: 'btn btn-primary', type: 'button', text: pool.length > set.length ? 'Another set' : 'Try this set again', onclick: start }),
+        el('button', { class: 'btn btn-primary', type: 'button', text: isDaily ? '5 more' : pool.length > set.length ? 'Another set' : 'Try this set again', onclick: start }),
         wrongIds.length ? el('a', { class: 'btn btn-ghost', href: 'notebook.html', text: 'Open my mistake notebook' }) : null,
         el('a', { class: 'btn btn-ghost', href: 'practice.html', text: 'Pick another topic' }),
         el('a', { class: 'btn btn-quiet', href: 'index.html#mocks', text: 'Take a full mock' })
@@ -126,6 +157,7 @@
 
   // Same shape as BMT.syncNotebook, so the notebook page shows these too.
   function record(mockId, qid, ok, chosen) {
+    BMT.logActivity(1);
     var nb = BMT.store.getNotebook(), key = mockId + ':' + qid, e = nb[key], now = Date.now();
     if (ok) {
       if (e) { e.retries.push({ at: now, correct: true, via: 'practice' }); BMT.store.setNotebook(nb); }

@@ -210,7 +210,10 @@
         if (k === q.answer) { b.classList.add('correct'); b.appendChild(el('span', { class: 'tag', text: 'Correct answer' })); }
         else if (k === i) { b.classList.add('chosen-wrong'); b.appendChild(el('span', { class: 'tag', text: 'Your answer' })); }
       });
-      if (i !== null) update(x.key, function (e) { e.retries.push({ at: Date.now(), correct: right, via: 'notebook' }); });
+      if (i !== null) {
+        update(x.key, function (e) { e.retries.push({ at: Date.now(), correct: right, via: 'notebook' }); });
+        BMT.logActivity(1);
+      }
 
       after.appendChild(el('p', { class: 'note ' + (right ? 'info' : 'bad'), style: 'margin-top:12px', text: right ? 'Right this time. If you solved it properly and did not just remember the option, mark it as mastered.' : (i === null ? 'No problem. Read the solution, then try it again tomorrow without looking.' : 'Not yet. Read the solution, then try it again tomorrow without looking.') }));
       after.appendChild(el('div', { class: 'solution' }, [el('h4', { text: 'Solution' }), el('div', { rich: q.sol })]));
