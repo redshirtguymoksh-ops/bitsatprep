@@ -2,7 +2,7 @@
 
 > Free BITSAT practice site for 2027 aspirants: 5 full-length BITSAT mock tests on the real pattern (130 questions, 3 hours, +3/−1, 12 bonus questions), with instant analysis after each test, a mistake notebook and topic-wise practice. No login, no fee, no paid plan. Run by a BITS Pilani alumnus. Independent: not affiliated with BITS Pilani. Questions are original, not past BITSAT papers.
 
-Facts on this site come from the official BITSAT-2026 brochure and the official BITS cutoff list for 2026-27 (admissions.bits-pilani.ac.in). As of 15 December 2026, BITS had not published the BITSAT-2027 brochure or 2027 dates.
+Facts on this site come from the official BITSAT-2026 brochure, the official BITS cutoff list for 2026-27 (admissions.bits-pilani.ac.in) and, for JEE Main comparisons, NTA's JEE (Main) 2027 Information Bulletin. As of 16 December 2026, BITS had not published the BITSAT-2027 brochure or 2027 dates.
 
 ## Practice (free, no login)
 
@@ -15,6 +15,10 @@ Facts on this site come from the official BITSAT-2026 brochure and the official 
 
 ## Guides
 
+- [What is BITSAT](https://bitsatprep.com/what-is-bitsat.html): full form (BITS Admission Test), campuses, every programme, the admission process step by step, scholarships; short Hinglish summary
+- [BITSAT eligibility](https://bitsatprep.com/bitsat-eligibility.html): 75% aggregate in PCM and 60% in each subject, which class 12 years can apply, droppers, PCB, attempts, with worked examples
+- [BITSAT vs JEE Main](https://bitsatprep.com/bitsat-vs-jee-main.html): side-by-side from both official documents; 130 vs 75 questions, 83 vs 144 seconds a question
+- [BITSAT previous year papers](https://bitsatprep.com/bitsat-previous-year-papers.html): why no official paper exists (each candidate gets a different set from a question bank) and what to practise instead
 - [BITSAT syllabus 2027](https://bitsatprep.com/bitsat-syllabus.html): every official unit (Physics 18, Chemistry 14, Mathematics 12, English Proficiency, Logical Reasoning), subject weightage; BITS publishes no chapter-wise weightage
 - [BITSAT exam pattern and marking scheme](https://bitsatprep.com/bitsat-exam-pattern.html): 130 questions, 390 marks, +3/−1, how the 12 bonus questions work
 - [BITSAT cutoff 2026-27 and what is a good score](https://bitsatprep.com/bitsat-cutoff.html): official closing scores for every programme at Pilani, Goa and Hyderabad
@@ -27,6 +31,10 @@ Facts on this site come from the official BITSAT-2026 brochure and the official 
 
 - Paper: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20, Mathematics 40 (Biology for B.Pharm) = 130 questions, 390 marks, 3 hours
 - Marking: +3 correct, −1 wrong, 0 blank; 12 bonus questions only after answering all 130, same marking, no extra time
+- Eligibility (BITSAT-2026 brochure): class 12 with 75% aggregate in Physics, Chemistry and Mathematics and at least 60% in each; class 12 in the exam year or the year before; at most two attempts a year (Session 1 and Session 2), higher score counts; class 12 marks are not added to the score
+- BITSAT has no official previous year paper: the brochure says questions are picked at random from a large bank and different candidates get different sets. "PYQ" PDFs are memory-based
+- BITSAT vs JEE Main (Paper 1, 2027 bulletin): 130 questions vs 75 in 3 hours (about 83 s vs 144 s each); +3/−1 vs +4/−1; BITSAT adds English Proficiency (10) and Logical Reasoning (20); BITSAT is in English only; BITS does not use JEE Main scores
+- BITS Pilani is a private Deemed to be University (Institution of Eminence); BITSAT is a computer-based test taken at a test centre
 - Cutoffs 2026-27, B.E. Computer Science: Pilani 308, Goa 274, Hyderabad 272 (out of 390). Lowest on the list: 200 (B. Pharm)
 
 ## About

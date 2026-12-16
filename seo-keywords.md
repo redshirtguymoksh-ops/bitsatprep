@@ -39,11 +39,21 @@ Phrases below were first collected the same day from Google's search suggestions
 | Cutoff | bitsat cutoff · bitsat cutoff 2026 · bitsat cutoff 2026-27 · bitsat cutoff for cse · bitsat score vs branch · bitsat score for cse · bitsat score for bits pilani | `bitsat-cutoff.html` (new) |
 | Analysis | bitsat analysis · bitsat score analysis · how to analyse mock test | `how-to-analyse-a-mock-test.html` |
 
+## Added on 16 Dec 2026 (from 655 Google autocomplete phrases, India)
+
+| Group | Phrases students type | Page |
+|---|---|---|
+| Basics | what is bitsat · bitsat full form · bitsat is for which college · bits pilani private or government · bitsat online or offline · bitsat kya hai | `what-is-bitsat.html` |
+| Eligibility | bitsat eligibility criteria · bitsat 75 percent criteria · can droppers give bitsat · bitsat attempts · bitsat age limit · bitsat for pcb students | `bitsat-eligibility.html` |
+| vs JEE | bitsat vs jee mains · is bitsat tougher than jee mains · bitsat syllabus vs jee mains | `bitsat-vs-jee-main.html` |
+| Papers | bitsat previous year papers · bitsat pyq · bitsat question paper pdf · bitsat sample paper | `bitsat-previous-year-papers.html` |
+
+Still not covered, on purpose: BITS tuition fees and number of seats or applicants (not in the brochure, so we cannot verify them), and book recommendations.
+
 ## Big phrases not targeted yet, and why
 
 | Phrases | Why not yet | What would work |
 |---|---|---|
-| bitsat previous year question paper · bitsat pyqs · bitsat question paper pdf | BITS does not publish its papers. Pages that rank use memory-based papers. We will not pass those off as official. | An honest page: "Are there official BITSAT previous year papers?" pointing to our mocks. |
 | bitsat 2027 registration date · bitsat 2027 exam date | News that changes. A stale date hurts trust. | A dates page, only if someone will update it the day BITS announces. |
 | bitsat syllabus 2027 | Needs the official 2027 brochure, not out on 15 Dec 2026. | Write it from the brochure once published. |
 | bitsat mock test pdf · bitsat sample paper pdf | We run tests online. | A printable PDF of Mock Test 1 later. |
