@@ -36,7 +36,7 @@
     var wrap = el('div', { class: 'wrap' });
     wrap.appendChild(el('div', { class: 'page-head' }, [
       el('h1', { text: 'My analysis' }),
-      el('p', { class: 'muted', text: 'Every test you finish on this device is kept here, in your browser. No account needed.' })
+      el('p', { class: 'muted', text: 'Your streak, target and every test you finish are kept here, in this browser. No account needed.' })
     ]));
 
     var cur = BMT.store.getCurrent();
@@ -46,6 +46,8 @@
         el('a', { href: 'test.html', text: 'Resume it' })
       ]));
     }
+
+    if (BMT.progress && !BMT.progress.isNew()) wrap.appendChild(el('div', { class: 'progress-grid' }, [BMT.progress.panel(), BMT.progress.milestoneBlock()]));
 
     if (!attempts.length) {
       wrap.appendChild(el('div', { class: 'card empty' }, [
@@ -157,6 +159,8 @@
         kpi(attempt.mode === 'full' ? (attempt.bonusUnlocked ? 'Opened' : 'Not opened') : 'n/a', 'bonus round')
       ])
     ])]));
+
+    if (BMT.progress && attempt.summary) wrap.appendChild(BMT.progress.afterTest(attempt));
 
     // coach
     var coach = el('div', { class: 'coach' });

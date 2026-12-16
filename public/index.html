@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var t;try{t=localStorage.getItem('bmt:theme')}catch(e){}if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)})()</script>
 <title>Free BITSAT Mock Test 2027 with Analysis | No Login</title>
 <meta name="description" content="5 free full-length BITSAT mock tests for 2027 on the real pattern: 130 questions, 3 hours, +3/−1, bonus round. Instant analysis and a mistake notebook. No login.">
 <link rel="canonical" href="https://bitsatprep.com/">
@@ -22,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=20261216a">
+<link rel="stylesheet" href="assets/css/site.css?v=20261217a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,17 +97,32 @@
       <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#131a2b"/><path d="M8 17l5 5 11-12" fill="none" stroke="#ffd84d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Bitsat<em>Prep</em></span>
     </a>
-    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main">
       <a href="#mocks">Mock tests</a>
+      <a href="practice.html">Topic practice</a>
       <a href="analysis.html">My analysis</a>
       <a href="notebook.html">Mistake notebook</a>
-      <a href="bitsat-exam-pattern.html">Exam pattern</a>
-      <a href="bitsat-cutoff.html">Cutoffs</a>
-      <a href="practice.html">Topic practice</a>
-      <a href="bitsat-preparation-strategy.html">Prep guide</a>
+      <a href="mentorship.html">Mentorship</a>
+      <details class="nav-more"><summary>Guides</summary><div class="nav-menu">
+        <a href="what-is-bitsat.html">What is BITSAT</a>
+        <a href="bitsat-exam-pattern.html">Exam pattern</a>
+        <a href="bitsat-syllabus.html">Syllabus</a>
+        <a href="bitsat-cutoff.html">Cutoffs and good score</a>
+        <a href="bitsat-eligibility.html">Eligibility</a>
+        <a href="bitsat-2027-dates.html">2027 dates</a>
+        <a href="bitsat-preparation-strategy.html">How to prepare</a>
+        <a href="bitsat-study-plan.html">30 and 60-day plan</a>
+        <a href="how-to-analyse-a-mock-test.html">How to analyse a mock</a>
+        <a href="bitsat-vs-jee-main.html">BITSAT vs JEE Main</a>
+        <a href="bitsat-previous-year-papers.html">Previous year papers</a>
+      </div></details>
       <a class="btn btn-primary btn-sm" href="test.html?mock=mock-1">Start free mock</a>
     </nav>
+    <button class="theme-btn" type="button" aria-label="Switch between light and dark mode" title="Light or dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>
+    </button>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
@@ -134,7 +150,8 @@
 
     <div class="hero-side">
       <div id="resumeSlot"></div>
-    <div class="preview" aria-label="Illustration of the analysis screen">
+    <div id="panelSlot"></div>
+    <div class="preview" id="samplePreview" aria-label="Illustration of the analysis screen">
       <div class="preview-top">
         <div class="ring" style="--p:62"><div><div><b>241</b><span>out of 390</span></div></div></div>
         <div>
@@ -164,6 +181,34 @@
   </figure>
 </section>
 
+<!-- ============ PLAN ============ -->
+<section class="section" id="plan">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Keep going</p>
+      <h2>Pick a target. Show up daily. Book the next mock.</h2>
+      <p class="muted">One mock is easy to start and easy to put off. These three keep you moving between papers. They are saved on this device only.</p>
+    </div>
+    <div class="grid grid-3 plan-grid">
+      <div class="card plan-card">
+        <h3>1. Your target</h3>
+        <p>Choose the seat you want and see what it took last year.</p>
+        <div id="goalBox"><p class="small"><a href="bitsat-cutoff.html">See last year's official cutoffs →</a></p></div>
+      </div>
+      <div class="card plan-card">
+        <h3>2. Today's 5 questions</h3>
+        <p>One from each part of the paper, with a solution after each. About ten minutes.</p>
+        <div id="dailyBox"><p><a class="btn btn-primary" href="practice.html?daily=1">Start today's 5</a></p></div>
+      </div>
+      <div class="card plan-card">
+        <h3>3. Your next mock</h3>
+        <p>Choose a day and time now, and put it in your phone's calendar.</p>
+        <div id="slotBox"><p><a class="btn btn-ghost" href="#mocks">See the mocks</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ METHOD ============ -->
 <section class="section section-alt" id="method">
   <div class="wrap">
@@ -179,6 +224,7 @@
       <div class="step"><h3>Try them again</h3><p>A day later, re-attempt those questions cold. They leave the notebook only when you get them right.</p></div>
     </div>
 
+    <div class="story-grid">
     <div class="story">
       <div class="avatar" aria-hidden="true">B</div>
       <div>
@@ -186,6 +232,13 @@
         <p>I’m a BITS Pilani alumnus. For the last month or two before my BITSAT, I took a mock test every day, went through every question I got wrong, and revised those topics while I kept taking mocks.</p>
         <p>That loop helped me more than anything else, and it is what got me through BITSAT. This site is that loop, free, for anyone preparing now, built from what actually worked for me.</p>
       </div>
+    </div>
+    <div class="card mentor-card">
+      <h3>You do not have to prepare alone</h3>
+      <p>A score sheet shows what went wrong. Someone who has been through BITSAT can help you decide what to do about it. We are setting up mentorship from BITS alumni.</p>
+      <p>Requests are not open yet. You can already make a one-page note from your mocks, ready to show a mentor or a teacher.</p>
+      <a class="btn btn-ghost" href="mentorship.html">How mentorship will work</a>
+    </div>
     </div>
   </div>
 </section>
@@ -198,12 +251,12 @@
       <h2>Everything after the test is the point</h2>
     </div>
     <div class="grid grid-3">
-      <div class="card feature"><h3><span class="ico">⏱️</span>A proper test screen</h3><p>Timer, question list with colours for answered, skipped and marked, free movement between parts, and the bonus-question rule exactly as BITS describes it.</p></div>
-      <div class="card feature"><h3><span class="ico">📊</span>Analysis in seconds</h3><p>Score, accuracy and marks for each part, with a plain-English read of what the numbers mean and what to do first.</p></div>
-      <div class="card feature"><h3><span class="ico">🕳️</span>Time on every question</h3><p>One bar per question shows where your three hours went, so you can spot the questions that swallowed five minutes and gave nothing back.</p></div>
-      <div class="card feature"><h3><span class="ico">📌</span>Marks lost by topic</h3><p>Topics are ranked by the marks you left behind, so you know which chapter to open tonight instead of guessing.</p></div>
-      <div class="card feature"><h3><span class="ico">📓</span>Mistake notebook</h3><p>Wrong and blank questions are saved automatically. Tag the reason, add a one-line note, and re-attempt them in short revision rounds.</p></div>
-      <div class="card feature"><h3><span class="ico">🔓</span>No login, no payment</h3><p>Start in one click. Your attempts stay in your own browser. You can download a backup file if you change phone or laptop.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 13V8.5M9 2.5h6"/></svg></span>A proper test screen</h3><p>Timer, question list with colours for answered, skipped and marked, free movement between parts, and the bonus-question rule exactly as BITS describes it.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span>Analysis in seconds</h3><p>Score, accuracy and marks for each part, with a plain-English read of what the numbers mean and what to do first.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M5 18v-4M9 18V7M13 18v-8M17 18V4"/></svg></span>Time on every question</h3><p>One bar per question shows where your three hours went, so you can spot the questions that swallowed five minutes and gave nothing back.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h5"/></svg></span>Marks lost by topic</h3><p>Topics are ranked by the marks you left behind, so you know which chapter to open tonight instead of guessing.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM6 3v18M10 8h5M10 12h5"/></svg></span>Mistake notebook</h3><p>Wrong and blank questions are saved automatically. Tag the reason, add a one-line note, and re-attempt them in short revision rounds.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span>No login, no payment</h3><p>Start in one click. Your attempts stay in your own browser. You can download a backup file if you change phone or laptop.</p></div>
     </div>
   </div>
 </section>
@@ -217,111 +270,94 @@
       <p class="muted">Full-length papers on the pattern from the latest BITSAT brochure. No sign-up. Pick a quiet three hours and begin. <span class="small">Updated <time datetime="2026-12-15">15 December 2026</time>.</span></p>
     </div>
 
-    <div class="card mock-card">
-      <div>
-        <h3>BITSAT Mock Test 1</h3>
-        <p class="muted" style="margin:0">Full paper: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
-        <div class="meta">
-          <span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span>
+    <div class="mock-facts"><span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span></div>
+    <ol class="mock-list">
+      <li class="card mock-row" data-mock-row="mock-1">
+        <span class="mock-no" aria-hidden="true">1</span>
+        <div class="mock-main">
+          <h3>BITSAT Mock Test 1</h3>
+          <p class="muted">Start here. Full paper: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
+          <div class="small last-score" data-mock="mock-1"></div>
         </div>
-        <div class="small last-score" data-mock="mock-1" style="margin-top:10px"></div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-1">Start full mock</a>
-      </div>
-      <div class="sectionals">
-        <span class="small muted">No three hours today? Take a BITSAT section test from the same paper:</span>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=physics">Physics · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=maths">Maths · 40 Q · 56 min</a>
-      </div>
-    </div>
-
-    <div class="card mock-card" style="margin-top:14px">
-      <div>
-        <h3>BITSAT Mock Test 2</h3>
-        <p class="muted" style="margin:0">A new full paper with new questions: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
-        <div class="meta">
-          <span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span>
+        <a class="btn btn-primary" href="test.html?mock=mock-1">Start full mock</a>
+        <details class="mock-sections"><summary>No three hours today? Take one section</summary>
+          <div class="sectionals">
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=physics">Physics · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-1&amp;mode=maths">Maths · 40 Q · 56 min</a>
+          </div>
+        </details>
+      </li>
+      <li class="card mock-row" data-mock-row="mock-2">
+        <span class="mock-no" aria-hidden="true">2</span>
+        <div class="mock-main">
+          <h3>BITSAT Mock Test 2</h3>
+          <p class="muted">A new full paper with new questions, plus the bonus round.</p>
+          <div class="small last-score" data-mock="mock-2"></div>
         </div>
-        <div class="small last-score" data-mock="mock-2" style="margin-top:10px"></div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-2">Start full mock</a>
-      </div>
-      <div class="sectionals">
-        <span class="small muted">Section tests from this paper:</span>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=physics">Physics · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=maths">Maths · 40 Q · 56 min</a>
-      </div>
-    </div>
-
-    <div class="card mock-card" style="margin-top:14px">
-      <div>
-        <h3>BITSAT Mock Test 3</h3>
-        <p class="muted" style="margin:0">A new full paper with new questions: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
-        <div class="meta">
-          <span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span>
+        <a class="btn btn-primary" href="test.html?mock=mock-2">Start full mock</a>
+        <details class="mock-sections"><summary>No three hours today? Take one section</summary>
+          <div class="sectionals">
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=physics">Physics · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-2&amp;mode=maths">Maths · 40 Q · 56 min</a>
+          </div>
+        </details>
+      </li>
+      <li class="card mock-row" data-mock-row="mock-3">
+        <span class="mock-no" aria-hidden="true">3</span>
+        <div class="mock-main">
+          <h3>BITSAT Mock Test 3</h3>
+          <p class="muted">A new full paper with new questions, plus the bonus round.</p>
+          <div class="small last-score" data-mock="mock-3"></div>
         </div>
-        <div class="small last-score" data-mock="mock-3" style="margin-top:10px"></div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-3">Start full mock</a>
-      </div>
-      <div class="sectionals">
-        <span class="small muted">Section tests from this paper:</span>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=physics">Physics · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=maths">Maths · 40 Q · 56 min</a>
-      </div>
-    </div>
-
-    <div class="card mock-card" style="margin-top:14px">
-      <div>
-        <h3>BITSAT Mock Test 4</h3>
-        <p class="muted" style="margin:0">A new full paper with new questions: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
-        <div class="meta">
-          <span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span>
+        <a class="btn btn-primary" href="test.html?mock=mock-3">Start full mock</a>
+        <details class="mock-sections"><summary>No three hours today? Take one section</summary>
+          <div class="sectionals">
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=physics">Physics · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-3&amp;mode=maths">Maths · 40 Q · 56 min</a>
+          </div>
+        </details>
+      </li>
+      <li class="card mock-row" data-mock-row="mock-4">
+        <span class="mock-no" aria-hidden="true">4</span>
+        <div class="mock-main">
+          <h3>BITSAT Mock Test 4</h3>
+          <p class="muted">A new full paper with new questions, plus the bonus round.</p>
+          <div class="small last-score" data-mock="mock-4"></div>
         </div>
-        <div class="small last-score" data-mock="mock-4" style="margin-top:10px"></div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-4">Start full mock</a>
-      </div>
-      <div class="sectionals">
-        <span class="small muted">Section tests from this paper:</span>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=physics">Physics · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=maths">Maths · 40 Q · 56 min</a>
-      </div>
-    </div>
-
-    <div class="card mock-card" style="margin-top:14px">
-      <div>
-        <h3>BITSAT Mock Test 5</h3>
-        <p class="muted" style="margin:0">A new full paper with new questions: Physics, Chemistry, English Proficiency, Logical Reasoning and Mathematics, plus the bonus round.</p>
-        <div class="meta">
-          <span class="chip blue">130 questions</span><span class="chip blue">180 minutes</span><span class="chip blue">390 marks</span><span class="chip blue">+12 bonus questions</span><span class="chip good">Free</span>
+        <a class="btn btn-primary" href="test.html?mock=mock-4">Start full mock</a>
+        <details class="mock-sections"><summary>No three hours today? Take one section</summary>
+          <div class="sectionals">
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=physics">Physics · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-4&amp;mode=maths">Maths · 40 Q · 56 min</a>
+          </div>
+        </details>
+      </li>
+      <li class="card mock-row" data-mock-row="mock-5">
+        <span class="mock-no" aria-hidden="true">5</span>
+        <div class="mock-main">
+          <h3>BITSAT Mock Test 5</h3>
+          <p class="muted">A new full paper with new questions, plus the bonus round.</p>
+          <div class="small last-score" data-mock="mock-5"></div>
         </div>
-        <div class="small last-score" data-mock="mock-5" style="margin-top:10px"></div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-5">Start full mock</a>
-      </div>
-      <div class="sectionals">
-        <span class="small muted">Section tests from this paper:</span>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=physics">Physics · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
-        <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=maths">Maths · 40 Q · 56 min</a>
-      </div>
-    </div>
-
+        <a class="btn btn-primary" href="test.html?mock=mock-5">Start full mock</a>
+        <details class="mock-sections"><summary>No three hours today? Take one section</summary>
+          <div class="sectionals">
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=physics">Physics · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=chemistry">Chemistry · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=part3">English + Logical Reasoning · 30 Q · 42 min</a>
+            <a class="btn btn-ghost btn-sm" href="test.html?mock=mock-5&amp;mode=maths">Maths · 40 Q · 56 min</a>
+          </div>
+        </details>
+      </li>
+    </ol>
 
     <p class="note info" style="margin-top:14px"><b>Only 20 minutes?</b> Practise one topic at a time: 10 questions with a worked solution after each. <a href="practice.html">Topic-wise practice →</a></p>
     <p class="note info" style="margin-top:10px"><b>Not sure what to do each day?</b> A free 30-day timetable (and a 60-day version) that uses these mocks in the right order. <a href="bitsat-study-plan.html">30-day study plan →</a></p>
@@ -462,6 +498,7 @@
       <div>
         <h4>Prepare</h4>
         <ul>
+          <li><a href="mentorship.html">Mentorship from BITS alumni</a></li>
           <li><a href="bitsat-preparation-strategy.html">How to prepare for BITSAT</a></li>
           <li><a href="bitsat-study-plan.html">BITSAT 30/60-day study plan</a></li>
           <li><a href="how-to-analyse-a-mock-test.html">How to analyse a mock test</a></li>
@@ -474,7 +511,8 @@
   </div>
 </footer>
 
-<script src="assets/js/core.js?v=20261216a" defer></script>
-<script src="assets/js/home.js?v=20261215e" defer></script>
+<script src="assets/js/core.js?v=20261217a" defer></script>
+<script src="assets/js/progress.js?v=20261217a" defer></script>
+<script src="assets/js/home.js?v=20261217a" defer></script>
 </body>
 </html>

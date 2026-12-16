@@ -160,6 +160,7 @@
       el('span', { class: 'title', text: attempt.mockTitle + ' · ' + attempt.label }),
       el('span', { class: 'spacer' }),
       el('button', { class: 'btn btn-sm btn-ghost palette-toggle', type: 'button', text: '▦ Questions', onclick: togglePalette }),
+      el('button', { class: 'exam-theme', type: 'button', 'aria-label': 'Switch between light and dark mode', title: 'Light or dark mode', text: '\u25D0', onclick: BMT.toggleTheme }),
       ui.timer,
       el('button', { class: 'btn btn-sm btn-danger', type: 'button', id: 'submitBtn', text: 'Submit', onclick: confirmSubmit })
     ])]));
@@ -440,6 +441,7 @@
     attempt.summary = { marks: r.total.marks, max: r.total.max, correct: r.total.correct, wrong: r.total.wrong, skipped: r.total.skipped, accuracy: r.total.accuracy, timeUsed: Math.round(r.total.timeUsed) };
     var saved = BMT.store.saveAttempt(attempt);
     BMT.syncNotebook(mock, attempt, r);
+    BMT.logActivity(r.total.attempted);
     BMT.store.clearCurrent();
     leaving = true;
     if (!saved) { alert('Your browser storage is full or blocked, so this attempt could not be saved. The analysis may not open.'); }

@@ -54,15 +54,60 @@
     setNotebook: function (nb) { return write('notebook', nb); },
     exportAll: function () {
       return { app: 'bitsatprep', version: 1, exportedAt: new Date().toISOString(),
-        attempts: read('attempts', []), notebook: read('notebook', {}) };
+        attempts: read('attempts', []), notebook: read('notebook', {}), days: read('days', {}), goal: read('goal', null) };
     },
     importAll: function (data) {
       if (!data || (data.app !== 'bitsatprep' && data.app !== 'bitsatmocktest')) return false;
       if (Array.isArray(data.attempts)) write('attempts', data.attempts);
       if (data.notebook && typeof data.notebook === 'object') write('notebook', data.notebook);
+      if (data.days && typeof data.days === 'object') {
+        var days = read('days', {});
+        Object.keys(data.days).forEach(function (k) {
+          if (/^\d{4}-\d\d-\d\d$/.test(k)) days[k] = Math.max(days[k] || 0, Number(data.days[k]) || 0);
+        });
+        write('days', days);
+      }
+      if (data.goal && typeof data.goal.score === 'number') write('goal', data.goal);
       return true;
-    }
+    },
+    getDays: function () { return read('days', {}); },
+    getGoal: function () { return read('goal', null); },
+    setGoal: function (g) { return write('goal', g); },
+    getSlot: function () { return read('slot', null); },
+    setSlot: function (s) { return write('slot', s); }
   };
+
+  /* ---------------- practice days (for the streak) ---------------- */
+  BMT.dayKey = function (ts) {
+    var d = ts === undefined ? new Date() : new Date(ts), p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  };
+  // Adds n answered questions to today.
+  BMT.logActivity = function (n) {
+    if (!n) return;
+    var days = read('days', {}), k = BMT.dayKey();
+    days[k] = (days[k] || 0) + n;
+    write('days', days);
+  };
+
+  /* ---------------- light and dark mode ---------------- */
+  // The first paint is handled by the small script in each page's <head>.
+  BMT.toggleTheme = function () {
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('bmt:theme', next); } catch (e) { /* works for this page only */ }
+  };
+  // Print on white paper, whatever the screen theme is.
+  var screenTheme = null;
+  window.addEventListener('beforeprint', function () { screenTheme = document.documentElement.getAttribute('data-theme'); document.documentElement.setAttribute('data-theme', 'light'); });
+  window.addEventListener('afterprint', function () { if (screenTheme) document.documentElement.setAttribute('data-theme', screenTheme); });
+  if (window.matchMedia) {
+    var mq = matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) mq.addEventListener('change', function (e) {
+      var saved = null; try { saved = localStorage.getItem('bmt:theme'); } catch (x) { /* ignore */ }
+      if (!saved) document.documentElement.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+    });
+  }
 
   /* ---------------- small helpers ---------------- */
   BMT.$ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -322,7 +367,7 @@
       ['bitsat-cutoff.html', 'Cutoffs and good score'], ['bitsat-eligibility.html', 'Eligibility'],
       ['bitsat-2027-dates.html', '2027 dates and registration'], ['bitsat-previous-year-papers.html', 'Previous year papers'],
       ['bitsat-vs-jee-main.html', 'BITSAT vs JEE Main'], ['bitsat-preparation-strategy.html', 'How to prepare'],
-      ['bitsat-study-plan.html', '30 and 60-day study plan'], ['practice.html', 'Topic-wise practice']
+      ['bitsat-study-plan.html', '30 and 60-day study plan'], ['mentorship.html', 'Mentorship'], ['practice.html', 'Topic-wise practice']
     ].filter(function (g) { return g[0] !== here; }).slice(0, 8);
     var rail = el('aside', { class: 'rail', 'aria-label': 'More on this site' }, [
       el('div', { class: 'card rail-cta' }, [
@@ -349,8 +394,14 @@
     }
   });
 
-  /* ---------------- header menu (phones) ---------------- */
+  /* ---------------- header: theme switch, Guides menu, phone menu ---------------- */
   document.addEventListener('DOMContentLoaded', function () {
+    var tb = BMT.$('.theme-btn'); if (tb) tb.addEventListener('click', BMT.toggleTheme);
+    var more = BMT.$('.nav-more');
+    if (more) {
+      document.addEventListener('click', function (e) { if (more.open && !more.contains(e.target)) more.open = false; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && more.open) { more.open = false; more.querySelector('summary').focus(); } });
+    }
     var t = BMT.$('.nav-toggle'), nav = BMT.$('.nav');
     if (t && nav) t.addEventListener('click', function () {
       var open = nav.classList.toggle('open');

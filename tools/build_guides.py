@@ -23,6 +23,7 @@ TODAY_ISO, TODAY = '2026-12-16', '16 December 2026'
 tpl = open(os.path.join(ROOT, 'bitsat-syllabus.html'), encoding='utf-8').read()
 HEADER = re.search(r'<header class="site-header".*?</header>', tpl, re.S).group(0)
 FOOTER = tpl[tpl.index('<footer class="site-footer">'):]
+THEME = re.search(r'<script>\(function\(\)\{var t;.*?</script>', tpl).group(0)
 CSS_TAG = re.search(r'assets/css/site\.css\?v=[0-9a-z]+', tpl).group(0)
 
 
@@ -60,6 +61,7 @@ def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt)
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{THEME}
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
