@@ -305,6 +305,50 @@
     BMT.store.setNotebook(nb);
   };
 
+  /* ---------------- article side rails (wide screens) ----------------
+     Fills the space beside the reading column: a list of the page's sections on the
+     left and a mock-test card with related guides on the right. Built from the h2s. */
+  document.addEventListener('DOMContentLoaded', function () {
+    var main = BMT.$('main.article'), art = main && main.querySelector('article.wrap');
+    if (!main || !art || main.hasAttribute('data-no-rail')) return;
+    var el = BMT.el, hs = [].slice.call(art.querySelectorAll('h2')).filter(function (h) { return !h.closest('.cta-band'); });
+    hs.forEach(function (h, i) { if (!h.id) h.id = 'section-' + (i + 1); });
+    function tocList(tag) {
+      return el(tag, {}, hs.map(function (h) { return el('li', {}, [el('a', { href: '#' + h.id, text: h.textContent })]); }));
+    }
+    var here = (location.pathname.split('/').pop() || 'index.html');
+    var guides = [
+      ['what-is-bitsat.html', 'What is BITSAT'], ['bitsat-exam-pattern.html', 'Exam pattern and marking'], ['bitsat-syllabus.html', 'Official syllabus'],
+      ['bitsat-cutoff.html', 'Cutoffs and good score'], ['bitsat-eligibility.html', 'Eligibility'],
+      ['bitsat-2027-dates.html', '2027 dates and registration'], ['bitsat-previous-year-papers.html', 'Previous year papers'],
+      ['bitsat-vs-jee-main.html', 'BITSAT vs JEE Main'], ['bitsat-preparation-strategy.html', 'How to prepare'],
+      ['bitsat-study-plan.html', '30 and 60-day study plan'], ['practice.html', 'Topic-wise practice']
+    ].filter(function (g) { return g[0] !== here; }).slice(0, 8);
+    var rail = el('aside', { class: 'rail', 'aria-label': 'More on this site' }, [
+      el('div', { class: 'card rail-cta' }, [
+        el('b', { text: 'Free BITSAT mock test' }),
+        el('p', { text: '130 questions, 3 hours, +3/\u22121, bonus round. Full analysis. No login.' }),
+        el('a', { class: 'btn btn-primary', href: 'test.html?mock=mock-1', text: 'Start Mock Test 1' })
+      ]),
+      hs.length > 1 ? el('div', { class: 'card flat rail-toc-inline' }, [el('h4', { text: 'On this page' }), tocList('ul')]) : null,
+      el('div', { class: 'card flat' }, [el('h4', { text: 'BITSAT guides' }),
+        el('ul', {}, guides.map(function (g) { return el('li', {}, [el('a', { href: g[0], text: g[1] })]); }))])
+    ].filter(Boolean));
+    var toc = el('nav', { class: 'rail-toc', 'aria-label': 'On this page' }, hs.length > 1 ? [el('h4', { text: 'On this page' }), tocList('ol')] : []);
+    main.insertBefore(toc, art); main.appendChild(rail); main.classList.add('has-rail');
+    if ('IntersectionObserver' in window && hs.length > 1) {
+      var links = toc.querySelectorAll('a');
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var i = hs.indexOf(e.target);
+          [].forEach.call(links, function (a, k) { a.classList.toggle('on', k === i); });
+        });
+      }, { rootMargin: '-15% 0px -70% 0px' });
+      hs.forEach(function (h) { io.observe(h); });
+    }
+  });
+
   /* ---------------- header menu (phones) ---------------- */
   document.addEventListener('DOMContentLoaded', function () {
     var t = BMT.$('.nav-toggle'), nav = BMT.$('.nav');
