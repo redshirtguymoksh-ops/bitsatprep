@@ -6,11 +6,11 @@ Facts on this site come from the official BITSAT-2026 brochure, the official BIT
 
 ## Practice (free, no login)
 
-- [BITSAT Mock Test 1](https://bitsatprep.com/test.html?mock=mock-1): full 130-question mock, 3-hour timer, bonus round, analysis
-- [BITSAT Mock Test 2](https://bitsatprep.com/test.html?mock=mock-2)
-- [BITSAT Mock Test 3](https://bitsatprep.com/test.html?mock=mock-3)
-- [BITSAT Mock Test 4](https://bitsatprep.com/test.html?mock=mock-4)
-- [BITSAT Mock Test 5](https://bitsatprep.com/test.html?mock=mock-5)
+- [BITSAT Mock Test 1](https://bitsatprep.com/bitsat-mock-test-1.html): full 130-question mock, 3-hour timer, bonus round, analysis
+- [BITSAT Mock Test 2](https://bitsatprep.com/bitsat-mock-test-2.html)
+- [BITSAT Mock Test 3](https://bitsatprep.com/bitsat-mock-test-3.html)
+- [BITSAT Mock Test 4](https://bitsatprep.com/bitsat-mock-test-4.html)
+- [BITSAT Mock Test 5](https://bitsatprep.com/bitsat-mock-test-5.html)
 - [Topic-wise practice](https://bitsatprep.com/practice.html): 710 questions with solutions, grouped into 70 topics
 
 ## Guides
