@@ -40,5 +40,5 @@ Facts on this site come from the official BITSAT-2026 brochure, the official BIT
 
 ## About
 
-- [Mentorship](https://bitsatprep.com/mentorship.html): planned mentorship from BITS alumni; requests were not open on 17 December 2026. Includes a tool that turns a student's mock results into a one-page note
+- [Mentorship](https://bitsatprep.com/mentorship.html): free mentorship from a BITS alumnus, up to two new students a week, by request form. A mentor is not promised to everyone who asks. Includes a tool that turns a student's mock results into a one-page note
 - [About BitsatPrep](https://bitsatprep.com/about.html)
