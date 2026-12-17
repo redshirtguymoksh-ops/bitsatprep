@@ -1,15 +1,9 @@
-/* Mentorship page: the request button (once a form link is set) and the mentor note. */
+/* Mentorship page: the mentor note builder. */
 (function () {
   'use strict';
   var BMT = window.BMT, el = BMT.el, $ = BMT.$, P = BMT.progress;
 
   document.addEventListener('DOMContentLoaded', function () {
-    var req = $('#mentorRequest'), form = req && req.getAttribute('data-form');
-    if (form && /^https:\/\//.test(form)) {
-      req.textContent = '';
-      req.appendChild(el('p', { class: 'note info', text: 'Make your note below first, then paste it into the request form.' }));
-      req.appendChild(el('a', { class: 'btn btn-primary btn-lg', href: form, rel: 'noopener', target: '_blank', text: 'Ask for a mentor' }));
-    }
     var tests = BMT.store.getAttempts().filter(function (a) { return a.summary && a.submittedAt; }).sort(function (a, b) { return b.submittedAt - a.submittedAt; });
     if (!tests.length) return draw([]);
     // the latest full mock if there is one, otherwise the latest section test
