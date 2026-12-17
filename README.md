@@ -61,6 +61,7 @@ Five mocks are live (`mock-1` to `mock-5`). To add **Mock Test 6**:
 5. In `public/assets/js/core.js`, find `BMT.MOCK_LIST` and add the line `{ id: 'mock-6', title: 'BITSAT Mock Test 6' }`.
 6. In `public/index.html`, find the section with `id="mocks"` and copy the Mock Test 5 card, changing `mock-5` to `mock-6`. Add a footer link on each page the same way.
 7. Rebuild the topic-practice list so it includes the new questions: `python3 tools/build_practice.py`
+8. Build the mock's own search page (`public/bitsat-mock-test-6.html`): `python3 tools/build_mock_pages.py`. Then add that address to `public/sitemap.xml` and `public/llms.txt`.
 
 Every answer key is solved again by someone who has not seen the key before the mock goes up. Two helpers:
 
