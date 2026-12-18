@@ -1,6 +1,7 @@
 /* Shared code for every page: saving to the browser, scoring, small helpers.
    Everything a student does is stored in their own browser (localStorage).
-   Nothing is sent to a server. */
+   Answers and scores are never sent to a server. The only thing that can leave
+   the browser is the anonymous visit count near the end of this file. */
 (function () {
   'use strict';
 
@@ -393,6 +394,58 @@
       hs.forEach(function (h) { io.observe(h); });
     }
   });
+
+  /* ---------------- visit counter ----------------
+     Counts page views and two events (mock started, mock submitted) with
+     GoatCounter. No cookies, no names, no answers, no scores.
+     It is OFF while BMT.COUNTER is empty. To switch it on, put the GoatCounter
+     account name between the quotes, for example 'bitsatprep'.
+     To stop your own visits being counted, open the site once with #nocount
+     at the end of the address (and #count to undo it). */
+  BMT.COUNTER = '';
+  var COUNT_KEEP = ['mock', 'mode', 'daily', 's', 't'];
+  function counterOff() {
+    if (!/^[a-z0-9-]{1,40}$/.test(BMT.COUNTER)) return true;
+    if (!/^https?:$/.test(location.protocol)) return true;
+    if (/(^localhost$|^127\.|^10\.|^192\.168\.|^\[::1\]$|\.localhost$|\.test$)/.test(location.hostname)) return true;
+    if (document.visibilityState === 'prerender') return true;
+    try { if (localStorage.getItem('bmt:nocount') === '1') return true; } catch (e) {}
+    return false;
+  }
+  function countPath() {
+    var q = new URLSearchParams(location.search), keep = [];
+    COUNT_KEEP.forEach(function (k) { var v = q.get(k); if (v && /^[\w-]{1,40}$/.test(v)) keep.push(k + '=' + v); });
+    return location.pathname.replace(/\/index\.html$/, '/') + (keep.length ? '?' + keep.join('&') : '');
+  }
+  function countSend(path, title, isEvent) {
+    if (counterOff()) return;
+    var ref = '';
+    try { if (document.referrer && new URL(document.referrer).host !== location.host) ref = document.referrer; } catch (e) {}
+    var u = 'https://' + BMT.COUNTER + '.goatcounter.com/count?p=' + encodeURIComponent(path) +
+      '&t=' + encodeURIComponent(title) + (isEvent ? '&e=true' : '') + (ref ? '&r=' + encodeURIComponent(ref) : '') +
+      '&s=' + (window.screen ? screen.width : 0) + (navigator.webdriver ? '&b=153' : '') +
+      '&rnd=' + Math.random().toString(36).slice(2, 7);
+    try { if (navigator.sendBeacon && navigator.sendBeacon(u)) return; } catch (e) {}
+    new Image().src = u;
+  }
+  BMT.count = function (name) { countSend(String(name).slice(0, 80), String(name).slice(0, 80), true); };
+  (function () {
+    if (location.hash === '#nocount' || location.hash === '#count') {
+      var off = location.hash === '#nocount';
+      try { if (off) localStorage.setItem('bmt:nocount', '1'); else localStorage.removeItem('bmt:nocount'); } catch (e) {}
+      document.addEventListener('DOMContentLoaded', function () {
+        BMT.toast(off ? 'Visits from this browser are no longer counted.' : 'Visits from this browser are counted again.', 5000);
+      });
+    }
+    var view = function () { countSend(countPath(), document.title, false); };
+    if (document.visibilityState === 'hidden') {
+      var once = function () {
+        if (document.visibilityState !== 'visible') return;
+        document.removeEventListener('visibilitychange', once); view();
+      };
+      document.addEventListener('visibilitychange', once);
+    } else view();
+  })();
 
   /* ---------------- header: theme switch, Guides menu, phone menu ---------------- */
   document.addEventListener('DOMContentLoaded', function () {
