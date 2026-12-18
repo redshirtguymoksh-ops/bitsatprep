@@ -11,8 +11,9 @@ Honest note: specific searches can reach page one in weeks. Short searches such 
 
 ## Visit counter
 
-Status: NOT SET UP YET (waiting for the account).
-Dashboard address: none yet.
+Status: SET UP on 18 Dec 2026. Counts page views, and two events: "Mock started: <mock> <mode>" and "Mock submitted: <mock> <mode>".
+Dashboard address: https://bitsatprep.goatcounter.com (private; the owner's Chrome is signed in).
+The owner wants these numbers kept private. Never show visitor counts on the site and never make the dashboard public.
 
 ## Searches we are chasing
 

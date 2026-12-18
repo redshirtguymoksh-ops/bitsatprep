@@ -402,7 +402,7 @@
      account name between the quotes, for example 'bitsatprep'.
      To stop your own visits being counted, open the site once with #nocount
      at the end of the address (and #count to undo it). */
-  BMT.COUNTER = '';
+  BMT.COUNTER = 'bitsatprep';
   var COUNT_KEEP = ['mock', 'mode', 'daily', 's', 't'];
   function counterOff() {
     if (!/^[a-z0-9-]{1,40}$/.test(BMT.COUNTER)) return true;
