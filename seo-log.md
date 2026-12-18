@@ -16,19 +16,22 @@ Dashboard address: none yet.
 
 ## Searches we are chasing
 
-Positions come from Google Search Console (Queries tab, last 7 days). "none" means Google has not shown us for it yet.
+Positions come from Google Search Console (Queries tab, last 7 days). Position 1 to 10 is the first page. With only a handful of appearances a position can jump around a lot, so read the trend over a week, not one day.
 
-| Search | Page | Position on 18 Dec 2026 |
-|---|---|---|
-| free bitsat mock test | home | not read yet |
-| bitsat mock test no login | home | not read yet |
-| bitsat mock test with analysis | home | not read yet |
-| bitsat topic wise questions | practice.html | not read yet |
-| bitsat cutoff | bitsat-cutoff.html | not read yet |
-| bitsat 2027 exam date | bitsat-2027-dates.html | not read yet |
-| bitsat syllabus | bitsat-syllabus.html | not read yet |
+| Search | Page it should lead to | Appearances | Position on 18 Dec 2026 |
+|---|---|---|---|
+| bitsat mock test | home | 7 | 78.7 |
+| bitsat mock test free | home | 7 | 81.0 |
+| bitsat online mock test free | home | 4 | 79.8 |
+| bitsat mock exam | home | 5 | 83.6 |
+| bitsat syllabus 2027 | bitsat-syllabus.html | 5 | 87.6 |
+| bitsat score | bitsat-cutoff.html | 3 | 68.0 |
+| bits cutoff 2024 | bitsat-cutoff.html | 2 | 58.5 |
+| negative marking in bitsat | bitsat-exam-pattern.html | 2 | 81.5 |
+| bits cutoff 2026 | bitsat-cutoff.html | 4 | 9.0 (first page) |
+| bits pilani entrance exam 2027 | bitsat-2027-dates.html | 2 | 1.0 (first page) |
 
-The first daily session fills in the last column and may add up to five more searches that Search Console shows we already appear for.
+Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances. Not shown for yet, still wanted: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
 
 ## Daily numbers
 
