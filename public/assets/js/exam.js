@@ -121,7 +121,7 @@
         el('div', { class: 'hero-cta' }, [
           el('button', {
             class: 'btn btn-primary btn-lg', type: 'button', id: 'startBtn', text: 'Start the test — clock begins',
-            onclick: function () { attempt = BMT.newAttempt(mock, p.mode); BMT.store.setCurrent(attempt); startExam(); }
+            onclick: function () { attempt = BMT.newAttempt(mock, p.mode); BMT.store.setCurrent(attempt); BMT.count('Mock started: ' + mock.id + ' ' + p.mode); startExam(); }
           }),
           el('a', { class: 'btn btn-quiet btn-lg', href: 'index.html#mocks', text: 'Not now' })
         ])
@@ -443,6 +443,7 @@
     BMT.syncNotebook(mock, attempt, r);
     BMT.logActivity(r.total.attempted);
     BMT.store.clearCurrent();
+    BMT.count('Mock submitted: ' + attempt.mockId + ' ' + attempt.mode + (auto ? ' (time up)' : ''));
     leaving = true;
     if (!saved) { alert('Your browser storage is full or blocked, so this attempt could not be saved. The analysis may not open.'); }
     location.replace('analysis.html?attempt=' + encodeURIComponent(attempt.id) + (auto ? '&timeup=1' : ''));
