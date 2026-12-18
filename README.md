@@ -97,19 +97,19 @@ How it is set up: the `main` branch holds the whole project. The `gh-pages` bran
 
 ### Publish a change
 
-After editing and checking a page, run these from this folder. The first saves the change, the second sends the project to GitHub, and the third updates the live site (about a minute).
+After editing and checking a page, run these from this folder. The first saves the change. The second sends the project to GitHub and updates the live site (up to about two minutes).
 
 ```bash
 git add -A && git commit -m "Describe the change"
 ```
 
 ```bash
-git push
+sh tools/publish.sh
 ```
 
-```bash
-git subtree push --prefix public origin gh-pages
-```
+The second command never overwrites anything. If GitHub has changes this copy does not have, it stops and tells you to run `git merge origin/main` first.
+
+The daily search session keeps its numbers and its list of changes in `seo-log.md`.
 
 ### Work on it in a new Claude session
 
