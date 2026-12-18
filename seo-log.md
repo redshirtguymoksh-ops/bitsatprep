@@ -31,7 +31,7 @@ Positions come from Google Search Console (Queries tab, last 7 days). Position 1
 | bits cutoff 2026 | bitsat-cutoff.html | 4 | 9.0 (first page) |
 | bits pilani entrance exam 2027 | bitsat-2027-dates.html | 2 | 1.0 (first page) |
 
-Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances. Not shown for yet, still wanted: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
+Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
 
 ## Daily numbers
 
