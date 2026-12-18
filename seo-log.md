@@ -14,6 +14,7 @@ Honest note: specific searches can reach page one in weeks. Short searches such 
 Status: SET UP on 18 Dec 2026. Counts page views, and two events: "Mock started: <mock> <mode>" and "Mock submitted: <mock> <mode>".
 Dashboard address: https://bitsatprep.goatcounter.com (private; the owner's Chrome is signed in).
 The owner wants these numbers kept private. Never show visitor counts on the site and never make the dashboard public.
+The first 2 entries on 18 Dec 2026 (one page view and one "Mock started: mock-1 physics") were a test, not a student. Count students from 19 Dec 2026.
 
 ## Searches we are chasing
 
@@ -52,6 +53,7 @@ One line per change. A page changed in the last 7 days is left alone unless it h
 |---|---|---|---|
 | 17 Dec 2026 | bitsat-mock-test-1 to 5 | New page for each mock test | So each mock can be found by search |
 | 17 Dec 2026 | mentorship.html, about.html, home | Mentor requests opened | Requested by the owner |
+| 18 Dec 2026 | about.html, home | One sentence saying visits are counted anonymously | The visit counter was switched on |
 
 ## Ideas waiting
 
