@@ -20,22 +20,24 @@ The first 2 entries on 18 Dec 2026 (one page view and one "Mock started: mock-1 
 
 Positions come from Google Search Console (Queries tab, last 7 days). Position 1 to 10 is the first page. With only a handful of appearances a position can jump around a lot, so read the trend over a week, not one day.
 
-| Search | Page it should lead to | Appearances (18 Dec → 19 Dec) | Position on 18 Dec 2026 | Position on 19 Dec 2026 |
-|---|---|---|---|---|
-| bitsat mock test | home | 7 → 10 | 78.7 | 80.1 |
-| bitsat mock test free | home | 7 → 7 | 81.0 | 81.0 |
-| bitsat online mock test free | home | 4 → 4 | 79.8 | 79.8 |
-| bitsat mock exam | home | 5 → 5 | 83.6 | 83.6 |
-| bitsat syllabus 2027 | bitsat-syllabus.html | 5 → 10 | 87.6 | 88.5 |
-| bitsat score | bitsat-cutoff.html | 3 → 3 | 68.0 | 68.0 |
-| bits cutoff 2024 | bitsat-cutoff.html | 2 → not read | 58.5 | not read |
-| negative marking in bitsat | bitsat-exam-pattern.html | 2 → not read | 81.5 | not read |
-| bits cutoff 2026 | bitsat-cutoff.html | 4 → 6 | 9.0 (first page) | 8.8 (first page) |
-| bits pilani entrance exam 2027 | bitsat-2027-dates.html | 2 → 2 | 1.0 (first page) | 1.0 (first page) |
-| bitsat 2026 cutoff | bitsat-cutoff.html | – → 2 | – | 6.5 (first page) |
-| bitsat 2020 cutoff | bitsat-cutoff.html | – → 3 | – | 90.3 |
+| Search | Page it should lead to | Appearances (18 Dec → 19 Dec → 20 Dec) | Position on 18 Dec 2026 | Position on 19 Dec 2026 | Position on 20 Dec 2026 |
+|---|---|---|---|---|---|
+| bitsat mock test | home | 7 → 10 → 13 | 78.7 | 80.1 | 80.3 |
+| bitsat mock test free | home | 7 → 7 → 7 | 81.0 | 81.0 | 81.0 |
+| bitsat online mock test free | home | 4 → 4 → 4 | 79.8 | 79.8 | 79.8 |
+| bitsat mock exam | home | 5 → 5 → 5 | 83.6 | 83.6 | 83.6 |
+| bitsat syllabus 2027 | bitsat-syllabus.html | 5 → 10 → 12 | 87.6 | 88.5 | 88.5 |
+| bitsat score | bitsat-cutoff.html | 3 → 3 → 3 | 68.0 | 68.0 | 68.0 |
+| bits cutoff 2024 | bitsat-cutoff.html | 2 → not read → not read | 58.5 | not read | not read |
+| negative marking in bitsat | bitsat-exam-pattern.html | 2 → not read → not read | 81.5 | not read | not read |
+| bits cutoff 2026 | bitsat-cutoff.html | 4 → 6 → 6 | 9.0 (first page) | 8.8 (first page) | 8.8 (first page) |
+| bits pilani entrance exam 2027 | bitsat-2027-dates.html | 2 → 2 → 5 | 1.0 (first page) | 1.0 (first page) | 1.0 (first page) |
+| bitsat 2026 cutoff | bitsat-cutoff.html | – → 2 → not read | – | 6.5 (first page) | not read |
+| bitsat 2020 cutoff | bitsat-cutoff.html | – → 3 → not read | – | 90.3 | not read |
+| bits pilani btech entrance exam 2027 | bitsat-2027-dates.html | – → – → 4 | – | – | 1.0 (first page) |
+| bitsat cutoff 2026 | bitsat-cutoff.html | – → – → 3 | – | – | 9.0 (first page) |
 
-Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
+Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". On 20 Dec 2026 it listed 53; the top ten were read, and four chased searches fell outside the list. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
 
 ## Daily numbers
 
@@ -45,10 +47,13 @@ Search Console, "7 days" view, all pages. Counter columns stay "n/a" until the v
 |---|---|---|---|---|---|---|
 | 18 Dec 2026 | 14–16 Dec 2026 | 4 | 132 | 32.2 | n/a | n/a |
 | 19 Dec 2026 | 14–17 Dec 2026 | 4 | 205 | 31.6 | 1 (18–19 Dec together; 1 visit to /test.html) | 38 visits (18–19 Dec together; may include the owner and the 18 Dec test) |
+| 20 Dec 2026 | 14–18 Dec 2026 | 6 | 302 | 27.7 | 0 on 19 Dec (no visit to /test.html that day). Since 18 Dec: 1 "Mock started: mock-1 full" and 1 visit to /test.html, not on 19 Dec | 22 visits on 19 Dec; 41 visits since 18 Dec (may include the owner) |
 
 Pages on 18 Dec 2026 (clicks / appearances): practice.html 2 / 13, bitsat-2027-dates.html 1 / 30, home 1 / 25, bitsat-cutoff.html 0 / 38, bitsat-syllabus.html 0 / 14, bitsat-exam-pattern.html 0 / 13, about.html 0 / 12, bitsat-eligibility.html 0 / 9, bitsat-preparation-strategy.html 0 / 4, how-to-analyse-a-mock-test.html 0 / 3.
 
 Pages on 19 Dec 2026 (clicks / appearances): practice.html 2 / 23, home 1 / 31, bitsat-2027-dates.html 1 / 30, bitsat-cutoff.html 0 / 66, bitsat-eligibility.html 0 / 23, bitsat-syllabus.html 0 / 21, bitsat-exam-pattern.html 0 / 19, about.html 0 / 14, bitsat-preparation-strategy.html 0 / 4, how-to-analyse-a-mock-test.html 0 / 3. Search Console listed 12 pages; the last two were not read.
+
+Pages on 20 Dec 2026 (clicks / appearances): bitsat-2027-dates.html 2 / 43, home 2 / 38, practice.html 2 / 32, bitsat-cutoff.html 0 / 96, bitsat-eligibility.html 0 / 36, bitsat-exam-pattern.html 0 / 32, bitsat-syllabus.html 0 / 28, about.html 0 / 17, bitsat-preparation-strategy.html 0 / 5, how-to-analyse-a-mock-test.html 0 / 3. Search Console listed 12 pages; the last two were not read. Counter, visits by source since 18 Dec: unknown 33, YouTube 4, Google 3, Facebook 1.
 
 ## What was changed
 
@@ -60,13 +65,14 @@ One line per change. A page changed in the last 7 days is left alone unless it h
 | 17 Dec 2026 | mentorship.html, about.html, home | Mentor requests opened | Requested by the owner |
 | 18 Dec 2026 | about.html, home | One sentence saying visits are counted anonymously | The visit counter was switched on |
 | 19 Dec 2026 | bitsat-preparation-strategy.html | One sentence in "the mock test loop" linking to the five mock test pages | The mock pages were only linked from menus and footers; an in-text link from a guide helps Google find and value them |
+| 20 Dec 2026 | bitsat-2027-dates.html | Status box, dates table and one FAQ answer now quote the official notice read on 20 Dec: "Application form will be live by 21-DEC-2026" (apply link not active yet that day) | The page said "no exact date"; BITS has now given one. This page is first for "bits pilani entrance exam 2027", so it must be current |
 
 ## Ideas waiting
 
 Pick from the top unless the numbers point somewhere better.
 
 1. bitsat-cutoff.html has the most appearances (66) and no clicks. Read on 19 Dec: it is already on the first page for "bits cutoff 2026" (8.8) and "bitsat 2026 cutoff" (6.5), but each has only 2 to 6 appearances, too few to judge the title. Look again when a search has 20 or more appearances. It also shows for old years ("bitsat 2020 cutoff", position 90), which the page does not cover; do not add old years unless BITS still publishes them officially.
-2. bitsat-2027-dates.html: check the top of the page answers "when is BITSAT 2027" in the first two lines, using only what BITS has officially published.
+2. bitsat-2027-dates.html: FIRST THING on the next run, open the official BITS admissions page in Chrome and check whether the application form is live and whether 2027 exam dates, fees or the brochure are out. Update the status box, table and FAQ to match (this counts as fixing a mistake, so the 7-day rule does not block it). The top of the page already answers "when is BITSAT 2027" (checked 20 Dec). Once the 2027 brochure is out, the syllabus, pattern and eligibility pages need checking against it too.
 3. Home page: check the title and description lead with "free", "no login" and "analysis".
 4. Link the five mock pages from the other guides where a guide tells the reader to take a mock (done for the preparation guide on 19 Dec; how-to-analyse-a-mock-test.html and bitsat-study-plan.html remain).
 5. "bitsat syllabus 2027" has 10 appearances at position 88. Check the syllabus page answers it in the first two lines, from the official brochure only.
