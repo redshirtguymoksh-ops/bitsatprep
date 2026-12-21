@@ -37,7 +37,7 @@ Positions come from Google Search Console (Queries tab, last 7 days). Position 1
 | bits pilani btech entrance exam 2027 | bitsat-2027-dates.html | – → – → 4 | – | – | 1.0 (first page) |
 | bitsat cutoff 2026 | bitsat-cutoff.html | – → – → 3 | – | – | 9.0 (first page) |
 
-Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". On 20 Dec 2026 it listed 53; the top ten were read, and four chased searches fell outside the list. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
+Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". On 20 Dec 2026 it listed 53; the top ten were read, and four chased searches fell outside the list. On 21 Dec 2026 no positions were read (Search Console not read that day), so the table has no column for it. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
 
 ## Daily numbers
 
@@ -48,6 +48,9 @@ Search Console, "7 days" view, all pages. Counter columns stay "n/a" until the v
 | 18 Dec 2026 | 14–16 Dec 2026 | 4 | 132 | 32.2 | n/a | n/a |
 | 19 Dec 2026 | 14–17 Dec 2026 | 4 | 205 | 31.6 | 1 (18–19 Dec together; 1 visit to /test.html) | 38 visits (18–19 Dec together; may include the owner and the 18 Dec test) |
 | 20 Dec 2026 | 14–18 Dec 2026 | 6 | 302 | 27.7 | 0 on 19 Dec (no visit to /test.html that day). Since 18 Dec: 1 "Mock started: mock-1 full" and 1 visit to /test.html, not on 19 Dec | 22 visits on 19 Dec; 41 visits since 18 Dec (may include the owner) |
+| 21 Dec 2026 | not read | not read | not read | not read | not read | not read |
+
+On 21 Dec 2026 nothing was read: the Chrome extension was not connected, and the app's own browser asked for a Google sign-in, which the session never does.
 
 Pages on 18 Dec 2026 (clicks / appearances): practice.html 2 / 13, bitsat-2027-dates.html 1 / 30, home 1 / 25, bitsat-cutoff.html 0 / 38, bitsat-syllabus.html 0 / 14, bitsat-exam-pattern.html 0 / 13, about.html 0 / 12, bitsat-eligibility.html 0 / 9, bitsat-preparation-strategy.html 0 / 4, how-to-analyse-a-mock-test.html 0 / 3.
 
@@ -66,15 +69,16 @@ One line per change. A page changed in the last 7 days is left alone unless it h
 | 18 Dec 2026 | about.html, home | One sentence saying visits are counted anonymously | The visit counter was switched on |
 | 19 Dec 2026 | bitsat-preparation-strategy.html | One sentence in "the mock test loop" linking to the five mock test pages | The mock pages were only linked from menus and footers; an in-text link from a guide helps Google find and value them |
 | 20 Dec 2026 | bitsat-2027-dates.html | Status box, dates table and one FAQ answer now quote the official notice read on 20 Dec: "Application form will be live by 21-DEC-2026" (apply link not active yet that day) | The page said "no exact date"; BITS has now given one. This page is first for "bits pilani entrance exam 2027", so it must be current |
+| 21 Dec 2026 | how-to-analyse-a-mock-test.html | One sentence at the end of Step 6 linking to the five mock test pages | Same reason as 19 Dec: in-text links from guides help Google find and value the mock pages. No numbers were read today, so this came from the ideas list |
 
 ## Ideas waiting
 
 Pick from the top unless the numbers point somewhere better.
 
 1. bitsat-cutoff.html has the most appearances (66) and no clicks. Read on 19 Dec: it is already on the first page for "bits cutoff 2026" (8.8) and "bitsat 2026 cutoff" (6.5), but each has only 2 to 6 appearances, too few to judge the title. Look again when a search has 20 or more appearances. It also shows for old years ("bitsat 2020 cutoff", position 90), which the page does not cover; do not add old years unless BITS still publishes them officially.
-2. bitsat-2027-dates.html: FIRST THING on the next run, open the official BITS admissions page in Chrome and check whether the application form is live and whether 2027 exam dates, fees or the brochure are out. Update the status box, table and FAQ to match (this counts as fixing a mistake, so the 7-day rule does not block it). The top of the page already answers "when is BITSAT 2027" (checked 20 Dec). Once the 2027 brochure is out, the syllabus, pattern and eligibility pages need checking against it too.
+2. bitsat-2027-dates.html: FIRST THING on the next run, open the official BITS admissions page in Chrome and check whether the application form is live and whether 2027 exam dates, fees or the brochure are out. Update the status box, table and FAQ to match (this counts as fixing a mistake, so the 7-day rule does not block it). Checked 21 Dec 2026 at about 3 pm: the notice still read "Application form will be live by 21-DEC-2026", the Apply/Login item still did nothing when clicked, and the dates listed were still the 2026 ones, so the page was left as it is. From 22 Dec the words "by 21 December" will be out of date if the form is still closed: say so plainly on the page. The top of the page already answers "when is BITSAT 2027" (checked 20 Dec). Once the 2027 brochure is out, the syllabus, pattern and eligibility pages need checking against it too.
 3. Home page: check the title and description lead with "free", "no login" and "analysis".
-4. Link the five mock pages from the other guides where a guide tells the reader to take a mock (done for the preparation guide on 19 Dec; how-to-analyse-a-mock-test.html and bitsat-study-plan.html remain).
+4. Link the five mock pages from the other guides where a guide tells the reader to take a mock (done for the preparation guide on 19 Dec and how-to-analyse-a-mock-test.html on 21 Dec; bitsat-study-plan.html remains).
 5. "bitsat syllabus 2027" has 10 appearances at position 88. Check the syllabus page answers it in the first two lines, from the official brochure only.
 
 ## Things only the owner can do
