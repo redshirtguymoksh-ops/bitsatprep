@@ -55,7 +55,7 @@
     setNotebook: function (nb) { return write('notebook', nb); },
     exportAll: function () {
       return { app: 'bitsatprep', version: 1, exportedAt: new Date().toISOString(),
-        attempts: read('attempts', []), notebook: read('notebook', {}), days: read('days', {}), goal: read('goal', null) };
+        attempts: read('attempts', []), notebook: read('notebook', {}), days: read('days', {}), goal: read('goal', null), plan: read('plan', null) };
     },
     importAll: function (data) {
       if (!data || (data.app !== 'bitsatprep' && data.app !== 'bitsatmocktest')) return false;
@@ -69,13 +69,21 @@
         write('days', days);
       }
       if (data.goal && typeof data.goal.score === 'number') write('goal', data.goal);
+      if (data.plan && (data.plan.len === 30 || data.plan.len === 60) && /^\d{4}-\d\d-\d\d$/.test(data.plan.start || '')) {
+        var done = {}, src = data.plan.done || {};
+        Object.keys(src).forEach(function (k) { if (/^\d{1,2}$/.test(k) && Number(k) >= 1 && Number(k) <= data.plan.len) done[k] = Number(src[k]) || 1; });
+        write('plan', { len: data.plan.len, start: data.plan.start, done: done });
+      }
       return true;
     },
     getDays: function () { return read('days', {}); },
     getGoal: function () { return read('goal', null); },
     setGoal: function (g) { return write('goal', g); },
     getSlot: function () { return read('slot', null); },
-    setSlot: function (s) { return write('slot', s); }
+    setSlot: function (s) { return write('slot', s); },
+    // study plan: { len: 30 | 60, start: 'YYYY-MM-DD', done: { '1': time ticked, ... } }
+    getPlan: function () { return read('plan', null); },
+    setPlan: function (p) { return write('plan', p); }
   };
 
   /* ---------------- practice days (for the streak) ---------------- */

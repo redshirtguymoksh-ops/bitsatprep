@@ -70,6 +70,7 @@ One line per change. A page changed in the last 7 days is left alone unless it h
 | 19 Dec 2026 | bitsat-preparation-strategy.html | One sentence in "the mock test loop" linking to the five mock test pages | The mock pages were only linked from menus and footers; an in-text link from a guide helps Google find and value them |
 | 20 Dec 2026 | bitsat-2027-dates.html | Status box, dates table and one FAQ answer now quote the official notice read on 20 Dec: "Application form will be live by 21-DEC-2026" (apply link not active yet that day) | The page said "no exact date"; BITS has now given one. This page is first for "bits pilani entrance exam 2027", so it must be current |
 | 21 Dec 2026 | how-to-analyse-a-mock-test.html | One sentence at the end of Step 6 linking to the five mock test pages | Same reason as 19 Dec: in-text links from guides help Google find and value the mock pages. No numbers were read today, so this came from the ideas list |
+| 21 Dec 2026 | home, bitsat-study-plan.html, about.html | Home: one main action (take a mock, then analyse it); the target / daily 5 / booking cards removed; mock list moved up; a 30-day plan preview added. Study plan: a day-by-day tracker (pick 30 or 60 days, see today's task, tick days off, move dates); target and booking moved here as optional extras; one new FAQ. Counter also counts "Plan started". | Requested by the owner: the home page felt overwhelming, and the site's job is to get students to take and analyse mocks. Watch: mock starts and plan starts in the counter |
 
 ## Ideas waiting
 

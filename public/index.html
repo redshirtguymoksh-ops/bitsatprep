@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=20261217a">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,7 +76,7 @@
         {
           "@type": "Question",
           "name": "Where is my data stored?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Your answers and scores are stored in your browser only and are not sent to us. We keep an anonymous count of page visits and of mock tests started and submitted, with no cookies. The one exception is the mentor request form: if you choose to fill it in, we receive what you type there. If you clear your browser data your attempts are deleted, so use the backup button on the My analysis page if you want to keep them." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Your answers and scores are stored in your browser only and are not sent to us. We keep an anonymous count of page visits, of mock tests started and submitted, and of study plans started, with no cookies. The one exception is the mentor request form: if you choose to fill it in, we receive what you type there. If you clear your browser data your attempts are deleted, so use the backup button on the My analysis page if you want to keep them." }
         },
         {
           "@type": "Question",
@@ -134,18 +134,17 @@
     <div>
       <p class="eyebrow">Free · No login · Run by a BITS Pilani alumnus</p>
       <h1>Free <span class="hl">BITSAT mock test</span> with analysis that shows you what to fix</h1>
-      <p class="lead">A full 130-question paper on the BITSAT pattern: 3 hours, +3/−1 marking and the 12 bonus questions. When you finish, you see where every mark and every minute went, and each mistake is saved to a notebook so you can beat it next time.</p>
+      <p class="lead">Take a full paper on the real pattern. The moment you submit, you see where every mark and every minute went, and each mistake is saved so you can beat it next time.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="test.html?mock=mock-1">Start Mock Test 1 — free</a>
-        <a class="btn btn-ghost btn-lg" href="#method">See how it works</a>
+        <a class="btn btn-primary btn-lg" id="heroStart" href="test.html?mock=mock-1">Start Mock Test 1 — free</a>
+        <a class="btn btn-quiet btn-lg" href="#method">How it works</a>
       </div>
-      <div class="hero-facts">
-        <span class="chip">130 questions</span>
-        <span class="chip">3 hours</span>
-        <span class="chip">+3 / −1 marking</span>
-        <span class="chip">12 bonus questions</span>
-        <span class="chip">Works on your phone</span>
-      </div>
+      <ol class="hero-steps" aria-label="How it works">
+        <li>Take a mock</li>
+        <li>Analyse it</li>
+        <li>Fix your mistakes</li>
+      </ol>
+      <p class="hero-facts small muted">130 questions · 3 hours · +3 / −1 marking · 12 bonus questions · works on your phone</p>
     </div>
 
     <div class="hero-side">
@@ -179,34 +178,6 @@
       <a href="bitsat-cutoff.html" style="left:80.5%">Hyderabad</a>
     </figcaption>
   </figure>
-</section>
-
-<!-- ============ PLAN ============ -->
-<section class="section" id="plan">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Keep going</p>
-      <h2>Pick a target. Show up daily. Book the next mock.</h2>
-      <p class="muted">One mock is easy to start and easy to put off. These three keep you moving between papers. They are saved on this device only.</p>
-    </div>
-    <div class="grid grid-3 plan-grid">
-      <div class="card plan-card">
-        <h3>1. Your target</h3>
-        <p>Choose the seat you want and see what it took last year.</p>
-        <div id="goalBox"><p class="small"><a href="bitsat-cutoff.html">See last year's official cutoffs →</a></p></div>
-      </div>
-      <div class="card plan-card">
-        <h3>2. Today's 5 questions</h3>
-        <p>One from each part of the paper, with a solution after each. About ten minutes.</p>
-        <div id="dailyBox"><p><a class="btn btn-primary" href="practice.html?daily=1">Start today's 5</a></p></div>
-      </div>
-      <div class="card plan-card">
-        <h3>3. Your next mock</h3>
-        <p>Choose a day and time now, and put it in your phone's calendar.</p>
-        <div id="slotBox"><p><a class="btn btn-ghost" href="#mocks">See the mocks</a></p></div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- ============ METHOD ============ -->
@@ -243,26 +214,8 @@
   </div>
 </section>
 
-<!-- ============ FEATURES ============ -->
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">What you get</p>
-      <h2>Everything after the test is the point</h2>
-    </div>
-    <div class="grid grid-3">
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 13V8.5M9 2.5h6"/></svg></span>A proper test screen</h3><p>Timer, question list with colours for answered, skipped and marked, free movement between parts, and the bonus-question rule exactly as BITS describes it.</p></div>
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span>Analysis in seconds</h3><p>Score, accuracy and marks for each part, with a plain-English read of what the numbers mean and what to do first.</p></div>
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M5 18v-4M9 18V7M13 18v-8M17 18V4"/></svg></span>Time on every question</h3><p>One bar per question shows where your three hours went, so you can spot the questions that swallowed five minutes and gave nothing back.</p></div>
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h5"/></svg></span>Marks lost by topic</h3><p>Topics are ranked by the marks you left behind, so you know which chapter to open tonight instead of guessing.</p></div>
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM6 3v18M10 8h5M10 12h5"/></svg></span>Mistake notebook</h3><p>Wrong and blank questions are saved automatically. Tag the reason, add a one-line note, and re-attempt them in short revision rounds.</p></div>
-      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span>No login, no payment</h3><p>Start in one click. Your attempts stay in your own browser. You can download a backup file if you change phone or laptop.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ MOCKS ============ -->
-<section class="section section-alt" id="mocks">
+<section class="section" id="mocks">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Mock tests</p>
@@ -364,6 +317,40 @@
   </div>
 </section>
 
+<!-- ============ PLAN ============ -->
+<section class="section section-alt" id="plan">
+  <div class="wrap plan-teaser">
+    <div>
+      <p class="eyebrow">A plan for every day</p>
+      <h2>Not sure what to do tomorrow? Follow the 30-day plan</h2>
+      <p class="muted">Five full mocks, each analysed the same day, with fix days and re-takes in between. It tells you today's task and you tick each day off. There is a 60-day version too.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" id="planCta" href="bitsat-study-plan.html#my-plan">Start the 30-day plan</a>
+        <a class="btn btn-ghost" id="planAlt" href="bitsat-study-plan.html#plan-60">See the 60-day version</a>
+      </div>
+    </div>
+    <div class="card flat plan-peek" id="planPeek"></div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What you get</p>
+      <h2>Everything after the test is the point</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 13V8.5M9 2.5h6"/></svg></span>A proper test screen</h3><p>Timer, question list with colours for answered, skipped and marked, free movement between parts, and the bonus-question rule exactly as BITS describes it.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span>Analysis in seconds</h3><p>Score, accuracy and marks for each part, with a plain-English read of what the numbers mean and what to do first.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M5 18v-4M9 18V7M13 18v-8M17 18V4"/></svg></span>Time on every question</h3><p>One bar per question shows where your three hours went, so you can spot the questions that swallowed five minutes and gave nothing back.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h5"/></svg></span>Marks lost by topic</h3><p>Topics are ranked by the marks you left behind, so you know which chapter to open tonight instead of guessing.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM6 3v18M10 8h5M10 12h5"/></svg></span>Mistake notebook</h3><p>Wrong and blank questions are saved automatically. Tag the reason, add a one-line note, and re-attempt them in short revision rounds.</p></div>
+      <div class="card feature"><h3><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg></span>No login, no payment</h3><p>Start in one click. Your attempts stay in your own browser. You can download a backup file if you change phone or laptop.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CAMPUSES ============ -->
 <section class="section" id="campuses">
   <div class="wrap">
@@ -449,7 +436,7 @@
       <details><summary>Are these previous year BITSAT questions?</summary><div class="answer"><p>No. BITSAT is a computer-based test and BITS does not publish its papers. Every question here is original, written for this site on the BITSAT syllabus (NCERT class 11 and 12 level), and each answer has been checked twice.</p></div></details>
       <details><summary>What pattern does the mock follow?</summary><div class="answer"><p>130 questions in 3 hours: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20 and Mathematics 40. Marking is +3 for a correct answer and −1 for a wrong one. If you answer all 130 with time left, you can open 12 bonus questions. This is the pattern in the BITSAT-2026 brochure, the latest one published. <a href="bitsat-exam-pattern.html">Read the full pattern</a>.</p></div></details>
       <details><summary>Will you tell me my rank or percentile?</summary><div class="answer"><p>No. An honest rank needs thousands of real test-takers on the same paper, and we do not have that. Instead we show your score, where the marks and minutes went, and the <a href="bitsat-exam-pattern.html#cutoffs">official cutoff scores from last year</a> for scale.</p></div></details>
-      <details><summary>Where is my data stored?</summary><div class="answer"><p>Your answers and scores are stored in your browser only and are not sent to us. We keep an anonymous count of page visits and of mock tests started and submitted, with no cookies. The one exception is the mentor request form: if you choose to fill it in, we receive what you type there. If you clear your browser data your attempts are deleted, so use the backup button on the <a href="analysis.html">My analysis</a> page if you want to keep them.</p></div></details>
+      <details><summary>Where is my data stored?</summary><div class="answer"><p>Your answers and scores are stored in your browser only and are not sent to us. We keep an anonymous count of page visits, of mock tests started and submitted, and of study plans started, with no cookies. The one exception is the mentor request form: if you choose to fill it in, we receive what you type there. If you clear your browser data your attempts are deleted, so use the backup button on the <a href="analysis.html">My analysis</a> page if you want to keep them.</p></div></details>
       <details><summary>How many mock tests should I take before BITSAT?</summary><div class="answer"><p>There is no magic number. What matters is that every mock is followed by analysis: go through each wrong answer, find the reason, revise that topic, and re-attempt the question a day later. A mock without analysis mostly measures you; a mock with analysis improves you. <a href="how-to-analyse-a-mock-test.html">Here is the method, step by step</a>.</p></div></details>
     </div>
 
@@ -511,8 +498,9 @@
   </div>
 </footer>
 
-<script src="assets/js/core.js?v=20261218b" defer></script>
-<script src="assets/js/progress.js?v=20261217a" defer></script>
-<script src="assets/js/home.js?v=20261217a" defer></script>
+<script src="assets/js/core.js?v=20261221a" defer></script>
+<script src="assets/js/progress.js?v=20261221a" defer></script>
+<script src="assets/js/plan.js?v=20261221a" defer></script>
+<script src="assets/js/home.js?v=20261221a" defer></script>
 </body>
 </html>
