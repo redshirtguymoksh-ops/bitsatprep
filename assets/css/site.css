@@ -667,3 +667,87 @@ button.ropt:hover { border-color: var(--edge); }
 @media (max-width: 900px) { .story-grid { grid-template-columns: minmax(0, 1fr); } }
 .mentor-card .btn { margin-top: 4px; }
 .note-out { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: .95rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; margin: 0 0 14px; }
+
+/* ---------- home: one action, three steps ---------- */
+.hero-steps { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 12px; padding: 0; counter-reset: hs; font-weight: 700; font-size: .95rem; color: var(--ink-2); }
+.hero-steps li { counter-increment: hs; display: inline-flex; align-items: center; gap: 7px; }
+.hero-steps li::before { content: counter(hs); width: 24px; height: 24px; border-radius: 50%; background: var(--slab); color: #fff; display: grid; place-items: center; font-size: .78rem; flex: none; }
+.hero-steps li:nth-child(2)::before { background: var(--brand-fill); }
+.hero-steps li:nth-child(3)::before { background: var(--good-fill); }
+.hero-steps li + li { padding-left: 22px; position: relative; }
+.hero-steps li + li::after { content: "→"; position: absolute; left: 0; color: var(--muted); font-weight: 400; }
+p.hero-facts { display: block; margin: 0; }
+.panel-links { margin: 14px 0 0; }
+
+/* ---------- study plan: today's task and the grid of days ---------- */
+.plan-teaser { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 40px; align-items: center; }
+.plan-teaser .hero-cta { margin-bottom: 0; }
+.plan-peek { max-width: 34rem; width: 100%; justify-self: end; }
+.peek-title { display: block; font-family: var(--font-head); font-size: 1.05rem; margin-bottom: 12px; }
+.strip { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; }
+.sq { aspect-ratio: 1; min-width: 0; border-radius: 7px; border: 1.5px solid var(--line); background: var(--paper); color: var(--muted) !important; display: grid; place-items: center; font-size: .74rem; font-weight: 700; text-decoration: none !important; line-height: 1; }
+a.sq:hover { border-color: var(--ink-2); }
+.sq.rev { background: var(--brand-soft); border-color: var(--brand-line); }
+.sq.mock { background: var(--hl-soft); border-color: var(--hl-line); color: var(--ink) !important; }
+.sq.done { background: var(--good-fill); border-color: var(--good-fill); color: #fff !important; }
+.sq.now { outline: 2.5px solid var(--brand); outline-offset: 1px; }
+.strip-key { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 12px 0 0; }
+.strip-key .key { display: inline-flex; align-items: center; gap: 7px; }
+.strip-key .sq { width: 20px; height: 20px; aspect-ratio: auto; font-size: .62rem; border-radius: 5px; flex: none; }
+.strip-key .sq.now { background: var(--surface); }
+
+.plan-box { margin: 18px 0 8px; display: grid; gap: 14px; }
+.today-card { border-left: 5px solid var(--hl-mark); }
+.today-card .eyebrow { margin-bottom: .45rem; }
+.today-card h3 { font-size: 1.45rem; margin: 0 0 .4em; }
+.today-card p { margin: 0 0 .8em; }
+.today-card .plan-actions { margin: 4px 0 16px; }
+.hero-side .today-card { width: 100%; max-width: 36rem; justify-self: end; }
+.plan-detail p:last-child { margin-bottom: .8em; }
+.plan-ok { color: var(--good); font-weight: 700; }
+.plan-late { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: var(--radius-sm); padding: 9px 12px; }
+.plan-bar { height: 8px; border-radius: 999px; background: var(--line-2); overflow: hidden; }
+.plan-bar i { display: block; height: 100%; background: var(--good-fill); border-radius: 999px; min-width: 0; }
+.today-card .plan-foot { margin: 8px 0 0; }
+.linkish { font: inherit; color: var(--brand); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.linkish:hover { color: var(--ink); }
+.plan-map .strip { max-width: 30rem; }
+.plan-map .plan-tools { margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px 8px; }
+.plan-map .plan-tools .field { margin: 0; }
+.plan-setup { display: grid; gap: 14px; justify-items: start; }
+.plan-setup .peek-title { margin: 0; }
+.plan-setup > .plan-peek { justify-self: stretch; max-width: 30rem; }
+.plan-setup > p { margin: 0; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; }
+.choice { display: flex; gap: 10px; align-items: flex-start; border: 1.5px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; cursor: pointer; background: var(--paper); }
+.choice:has(input:checked) { border-color: var(--brand); background: var(--brand-soft); }
+.choice input { margin-top: 4px; accent-color: var(--brand-fill); flex: none; }
+.choice b { display: block; font-family: var(--font-head); font-size: 1.05rem; }
+.choice .small { display: block; color: var(--ink-2); }
+.plan-date { max-width: 15rem; margin: 0; }
+
+table.data tr[id^="day-"], #my-plan, #extras, #plan-30, #plan-60 { scroll-margin-top: 84px; }
+table.data tr.mock-day { background: var(--hl-soft); }
+table.data tr.is-done td:nth-child(n+2) { color: var(--muted); }
+table.data tr.is-done td:first-child b::after { content: " ✓"; color: var(--good); }
+table.data tr.is-now td { box-shadow: inset 0 2px 0 var(--brand), inset 0 -2px 0 var(--brand); }
+table.data tr.is-now td:first-child { box-shadow: inset 4px 0 0 var(--brand), inset 0 2px 0 var(--brand), inset 0 -2px 0 var(--brand); }
+.day-meta { display: grid; gap: 4px; margin-top: 5px; min-width: 4.6rem; }
+.day-meta small { color: var(--muted); font-size: .74rem; line-height: 1.2; white-space: nowrap; }
+.tick { display: inline-flex; align-items: center; gap: 5px; font-size: .78rem; font-weight: 700; color: var(--ink-2); cursor: pointer; }
+.tick input { width: 18px; height: 18px; accent-color: var(--good-fill); margin: 0; }
+#extrasBox .answer .field, #extrasBox .answer input, #extrasBox .answer select { max-width: 22rem; }
+#extrasBox .answer .btn { margin-top: 4px; }
+
+@media (max-width: 900px) {
+  .plan-teaser { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .plan-peek, .hero-side .today-card { justify-self: stretch; max-width: none; }
+  .hero-grid.has-card .hero-side { order: -1; }
+}
+@media (max-width: 620px) {
+  .choices { grid-template-columns: minmax(0, 1fr); }
+  .strip { gap: 4px; }
+  .sq { font-size: .66rem; border-radius: 5px; }
+  .today-card h3 { font-size: 1.25rem; }
+  .today-card .plan-actions .btn { flex: 1 1 auto; text-align: center; justify-content: center; }
+}

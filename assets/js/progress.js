@@ -100,14 +100,25 @@
     return !BMT.store.getAttempts().length && !Object.keys(BMT.store.getDays()).length && !BMT.store.getGoal() && !BMT.store.getCurrent();
   };
 
-  // The one thing to do now.
+  // Wrong answers from the student's latest full mock that still have no reason tagged.
+  P.untagged = function () {
+    var f = P.fullMocks(), last = f[f.length - 1], nb = BMT.store.getNotebook(), n = 0;
+    if (!last) return { attempt: null, count: 0 };
+    Object.keys(nb).forEach(function (k) { var e = nb[k]; if (e.mockId === last.mockId && !e.reason && !e.mastered && !lastRight(e)) n++; });
+    return { attempt: last, count: n };
+  };
+
+  // The one thing to do now. The order is the site's whole method: take a mock, analyse it, redo the mistakes, take the next.
   P.nextStep = function () {
-    var cur = BMT.store.getCurrent(), m = P.mistakes(), s = P.streak(), next = P.nextMock(), n = next && next.title.replace('BITSAT ', '');
+    var cur = BMT.store.getCurrent(), m = P.mistakes(), next = P.nextMock(), n = next && next.title.replace('BITSAT ', ''), u = P.untagged();
     if (cur && cur.status === 'in_progress') return { title: 'Finish ' + cur.mockTitle.replace('BITSAT ', ''), text: BMT.fmtClock(cur.remainingSec) + ' left on the clock. Your answers are saved.', href: 'test.html', cta: 'Resume the test' };
-    if (!P.fullMocks().length && s.todayDone) return { title: 'Take your first full mock', text: 'You have practised today. A full paper shows where you stand and what to fix first.', href: 'test.html?mock=' + next.id, cta: 'Start ' + n };
-    if (m.due >= 5 && !s.todayDone) return { title: 'Redo ' + Math.min(15, m.due) + ' old mistakes', text: 'These are from an earlier day, so it is a fair test of whether they stuck.', href: 'notebook.html', cta: 'Open my notebook' };
-    if (!s.todayDone) return { title: "Do today's 5 questions", text: 'One from each part of the paper, with solutions.', href: 'practice.html?daily=1', cta: "Start today's 5" };
-    if (next) return { title: 'Next up: ' + n, text: 'Today already counts. When you have a free three hours, sit the next paper.', href: 'test.html?mock=' + next.id, cta: 'Start ' + n };
+    if (!u.attempt && next) return { title: 'Take your first full mock', text: 'A full paper shows where you stand and what to fix first. Three hours, one sitting.', href: 'test.html?mock=' + next.id, cta: 'Start ' + n };
+    if (u.count > 0) {
+      var name = u.attempt.mockTitle ? u.attempt.mockTitle.replace('BITSAT ', '') : 'your last mock';
+      return { title: 'Analyse ' + name, text: u.count + ' wrong answer' + (u.count === 1 ? '' : 's') + ' from it ' + (u.count === 1 ? 'has' : 'have') + ' no reason yet. Tagging them is where the marks come from.', href: 'analysis.html?attempt=' + encodeURIComponent(u.attempt.id), cta: 'Open the analysis' };
+    }
+    if (m.due > 0) return { title: 'Redo ' + Math.min(15, m.due) + ' old mistake' + (m.due === 1 ? '' : 's'), text: 'They are from an earlier day, so it is a fair test of whether the fix stuck.', href: 'notebook.html', cta: 'Open my notebook' };
+    if (next) return { title: 'Next up: ' + n, text: 'Your last mock is analysed. When you have a free three hours, sit the next paper.', href: 'test.html?mock=' + next.id, cta: 'Start ' + n };
     return { title: 'Retake your weakest mock', text: 'You have finished every mock here. Clear your notebook, then sit the lowest one again.', href: 'analysis.html', cta: 'See my attempts' };
   };
 
@@ -153,14 +164,17 @@
   };
 
   // Compact panel: streak, score against target, next step.
+  P.ring = function (best) {
+    var pct = best === null ? 0 : Math.max(0, Math.min(100, Math.round(best / 390 * 100)));
+    return el('div', { class: 'ring', style: '--p:' + pct }, [el('div', {}, [el('div', {}, [el('b', { text: best === null ? '–' : String(best) }), el('span', { text: best === null ? 'no mock yet' : 'best of 390' })])])]);
+  };
   P.panel = function () {
     var s = P.streak(), g = BMT.store.getGoal(), best = P.best(), step = P.nextStep();
-    var pct = best === null ? 0 : Math.max(0, Math.min(100, Math.round(best / 390 * 100)));
-    var ring = el('div', { class: 'ring', style: '--p:' + pct }, [el('div', {}, [el('div', {}, [el('b', { text: best === null ? '–' : String(best) }), el('span', { text: best === null ? 'no mock yet' : 'best of 390' })])])]);
+    var ring = P.ring(best);
     return el('div', { class: 'card panel' }, [
       el('div', { class: 'panel-top' }, [ring, el('div', {}, [
         el('b', { class: 'panel-title', text: g ? 'Target ' + g.score : 'Your prep' }),
-        el('div', { class: 'small muted' }, g ? [P.goalName(g)] : ['No target yet. ', el('a', { href: 'index.html#plan', text: 'Pick one' })]),
+        el('div', { class: 'small muted' }, g ? [P.goalName(g)] : ['No target yet. ', el('a', { href: 'bitsat-study-plan.html#extras', text: 'Pick one' })]),
         g ? el('div', { class: 'small', text: best === null ? 'Take a mock to see the gap.' : (g.score - best > 0 ? (g.score - best) + ' marks to go' : 'Reached in a mock') }) : null
       ])]),
       el('div', { class: 'panel-streak' }, [P.weekDots(s), el('p', { class: 'small muted', text: P.streakLine(s) })]),
@@ -193,10 +207,9 @@
       var g = BMT.store.getGoal();
       if (g) kids.push(el('p', {}, [el('b', { text: 'Target ' + g.score + ' (' + P.goalName(g) + '). ' }), P.gapLine(g, P.best())]));
     } else kids.push(el('p', {}, [el('b', { text: 'Section test done. ' }), 'It counts towards your streak. Take a full mock when you have three free hours.']));
-    var next = P.nextMock();
     kids.push(el('div', { class: 'hero-cta', style: 'margin:14px 0 0' }, [
       el('button', { class: 'btn btn-ghost btn-sm', type: 'button', text: 'Share my score', onclick: function () { P.share(attempt); } }),
-      next ? el('a', { class: 'btn btn-ghost btn-sm', href: 'index.html#plan', text: 'Book ' + next.title.replace('BITSAT ', '') }) : null,
+      el('a', { class: 'btn btn-ghost btn-sm', href: 'bitsat-study-plan.html#my-plan', text: BMT.plan && BMT.plan.get() ? 'Back to my plan' : 'Follow the 30-day plan' }),
       el('a', { class: 'btn btn-quiet btn-sm', href: 'mentorship.html#note', text: 'Make a note for a mentor' })
     ]));
     return el('div', { class: 'card after-test' }, kids);

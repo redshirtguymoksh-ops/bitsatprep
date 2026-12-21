@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=20261217a">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +30,7 @@
   "headline": "BITSAT 30-Day and 60-Day Study Plan, Day by Day",
   "description": "A free BITSAT study plan for the last 30 or 60 days: five full mocks, each analysed the same day, with revision, section re-takes and topic practice in between, and mistakes re-attempted a day later.",
   "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-21",
   "author": { "@type": "Organization", "@id": "https://bitsatprep.com/#org", "name": "BitsatPrep", "url": "https://bitsatprep.com/about.html" },
   "publisher": { "@type": "Organization", "@id": "https://bitsatprep.com/#org", "name": "BitsatPrep", "logo": { "@type": "ImageObject", "url": "https://bitsatprep.com/assets/logo.png", "width": 512, "height": 512 } },
   "mainEntityOfPage": "https://bitsatprep.com/bitsat-study-plan.html"
@@ -71,6 +71,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Yes, a little. They are 30 questions and 90 marks, the same weight as Physics or Chemistry, and they are the quickest marks in the paper."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I follow the plan day by day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pick the 30-day or 60-day plan and the date of day 1 on this page. It then shows today's task and you tick each day off. If you miss a day, you can move the dates so the plan carries on from today. Your progress is saved in your browser, with no login."
    }
   }
  ]
@@ -118,7 +126,7 @@
   <article class="wrap narrow">
     <p class="crumbs"><a href="index.html">Home</a> › BITSAT study plan</p>
     <h1>BITSAT 30-day study plan (and a 60-day version)</h1>
-    <p class="byline">By <a href="about.html">BitsatPrep</a>, run by a BITS Pilani alumnus · Updated <time datetime="2026-12-15">15 December 2026</time></p>
+    <p class="byline">By <a href="about.html">BitsatPrep</a>, run by a BITS Pilani alumnus · Updated <time datetime="2026-12-21">21 December 2026</time></p>
     <p class="lead">This plan is for students who have done the JEE or board syllabus once and now want to prepare for BITSAT itself. It rests on one idea: a test or practice set every day, analysed the same day. Each row of the timetable links to a free test, your analysis or your mistake notebook on this site.</p>
 
     <div class="story" style="margin-top:22px">
@@ -128,6 +136,10 @@
         <p>This timetable is that loop, laid out day by day with the tests on this site.</p>
       </div>
     </div>
+
+    <h2 id="my-plan">Follow the plan day by day</h2>
+    <p>Pick a plan and the date of day 1. This page then shows today's task, you tick each day off, and the timetable below marks where you are. If you miss a day, move the dates with one tap. It is saved on this device only, with no login.</p>
+    <div id="planBox" class="plan-box"><noscript><p class="note">Ticking days off needs JavaScript. The full timetable is below either way.</p></noscript></div>
 
     <h2 id="day">How each day works</h2>
     <p>Every day has the same shape. Only the test changes.</p>
@@ -144,39 +156,39 @@
     <p>Five full mocks, on days 1, 8, 15, 21 and 25 (the shaded rows). They come closer together towards the end, as the exam gets nearer. Between mocks you fix what the last mock showed, then re-take its four sections one a day.</p>
     <p class="note info"><b>One rule shapes this timetable.</b> The section tests and the topic practice on this site use the same questions as the full mocks. So each full mock is taken fresh first, and its questions come back later as re-takes. Topic practice opens on day 26, once you have sat all five mocks. In a re-take, aim for full marks under the clock, most of all on the questions you got wrong the first time.</p>
     <div class="table-scroll">
-      <table class="data">
+      <table class="data" id="plan-30-table">
         <thead><tr><th>Day</th><th>What to do</th><th>Time</th></tr></thead>
         <tbody>
-          <tr style="background:var(--hl-soft)"><td><b>1</b></td><td><b>Full mock 1.</b> <a href="test.html?mock=mock-1">BITSAT Mock Test 1</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer. This is your starting point, so take it before any other practice on the site.</td><td>3 h + 2–3 h analysis</td></tr>
-          <tr><td><b>2</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 1. Revise them from your NCERT and notes. Then re-attempt Mock 1's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
-          <tr><td><b>3</b></td><td><a href="test.html?mock=mock-1&amp;mode=physics">Mock 1 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>4</b></td><td><a href="test.html?mock=mock-1&amp;mode=chemistry">Mock 1 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>5</b></td><td><a href="test.html?mock=mock-1&amp;mode=maths">Mock 1 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>6</b></td><td><a href="test.html?mock=mock-1&amp;mode=part3">Mock 1 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>7</b></td><td><b>Light day.</b> One revision round in the <a href="notebook.html">mistake notebook</a>, read your formula sheet, and stop early. Mock 2 is tomorrow.</td><td>2–3 h</td></tr>
-          <tr style="background:var(--hl-soft)"><td><b>8</b></td><td><b>Full mock 2.</b> <a href="test.html?mock=mock-2">BITSAT Mock Test 2</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
-          <tr><td><b>9</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 2. Revise them from your NCERT and notes. Then re-attempt Mock 2's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
-          <tr><td><b>10</b></td><td><a href="test.html?mock=mock-2&amp;mode=physics">Mock 2 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>11</b></td><td><a href="test.html?mock=mock-2&amp;mode=chemistry">Mock 2 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>12</b></td><td><a href="test.html?mock=mock-2&amp;mode=maths">Mock 2 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>13</b></td><td><a href="test.html?mock=mock-2&amp;mode=part3">Mock 2 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>14</b></td><td><b>Light day.</b> One revision round in the <a href="notebook.html">mistake notebook</a>, read your formula sheet, and stop early. Mock 3 is tomorrow.</td><td>2–3 h</td></tr>
-          <tr style="background:var(--hl-soft)"><td><b>15</b></td><td><b>Full mock 3.</b> <a href="test.html?mock=mock-3">BITSAT Mock Test 3</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
-          <tr><td><b>16</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 3. Revise them from your NCERT and notes. Then re-attempt Mock 3's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
-          <tr><td><b>17</b></td><td><a href="test.html?mock=mock-3&amp;mode=physics">Mock 3 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>18</b></td><td><a href="test.html?mock=mock-3&amp;mode=chemistry">Mock 3 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>19</b></td><td><a href="test.html?mock=mock-3&amp;mode=maths">Mock 3 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>20</b></td><td><a href="test.html?mock=mock-3&amp;mode=part3">Mock 3 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up. Stop early: Mock 4 is tomorrow.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr style="background:var(--hl-soft)"><td><b>21</b></td><td><b>Full mock 4.</b> <a href="test.html?mock=mock-4">BITSAT Mock Test 4</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
-          <tr><td><b>22</b></td><td><a href="test.html?mock=mock-4&amp;mode=physics">Mock 4 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up. Re-attempt Mock 4's mistakes in the <a href="notebook.html">mistake notebook</a> first.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>23</b></td><td><a href="test.html?mock=mock-4&amp;mode=chemistry">Mock 4 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr><td><b>24</b></td><td><a href="test.html?mock=mock-4&amp;mode=maths">Mock 4 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up. Stop early: Mock 5 is tomorrow.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
-          <tr style="background:var(--hl-soft)"><td><b>25</b></td><td><b>Full mock 5.</b> <a href="test.html?mock=mock-5">BITSAT Mock Test 5</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer. Your last new paper.</td><td>3 h + 2–3 h analysis</td></tr>
-          <tr><td><b>26</b></td><td>Two short tests: <a href="test.html?mock=mock-4&amp;mode=part3">Mock 4 English + LR re-take</a> (30 Q, 42 min) and <a href="test.html?mock=mock-5&amp;mode=physics">Mock 5 Physics re-take</a> (30 Q, 42 min). From today topic practice is open to you. Physics: <a href="practice.html?s=physics&amp;t=electrostatics">Electrostatics</a>, <a href="practice.html?s=physics&amp;t=current-electricity">Current electricity</a>, <a href="practice.html?s=physics&amp;t=optics">Optics</a>, <a href="practice.html?s=physics&amp;t=modern-physics">Modern physics</a> · Chemistry: <a href="practice.html?s=chemistry&amp;t=equilibrium-and-solutions">Equilibrium and solutions</a>, <a href="practice.html?s=chemistry&amp;t=p-d-f-block-and-coordination-compounds">p, d, f-block and coordination compounds</a>, <a href="practice.html?s=chemistry&amp;t=organic-principles-and-hydrocarbons">Organic basics and hydrocarbons</a></td><td>1.5 h tests + 1.5 h analysis + 1–2 h topics</td></tr>
-          <tr><td><b>27</b></td><td>Two short tests: <a href="test.html?mock=mock-5&amp;mode=chemistry">Mock 5 Chemistry re-take</a> (30 Q, 42 min) and <a href="test.html?mock=mock-5&amp;mode=part3">Mock 5 English + LR re-take</a> (30 Q, 42 min). Then Maths, calculus and coordinate geometry: Maths: <a href="practice.html?s=maths&amp;t=limits-continuity-and-differentiability">Limits, continuity and differentiability</a>, <a href="practice.html?s=maths&amp;t=applications-of-derivatives">Applications of derivatives</a>, <a href="practice.html?s=maths&amp;t=integral-calculus">Integral calculus</a>, <a href="practice.html?s=maths&amp;t=straight-lines-and-circles">Straight lines and circles</a>, <a href="practice.html?s=maths&amp;t=conic-sections">Conic sections</a></td><td>1.5 h tests + 1.5 h analysis + 1–2 h topics</td></tr>
-          <tr><td><b>28</b></td><td><a href="test.html?mock=mock-5&amp;mode=maths">Mock 5 Maths re-take</a> (40 Q, 56 min). Then Maths, algebra and probability: Maths: <a href="practice.html?s=maths&amp;t=complex-numbers">Complex numbers</a>, <a href="practice.html?s=maths&amp;t=sequences-and-series">Sequences and series</a>, <a href="practice.html?s=maths&amp;t=permutations-and-combinations">Permutations and combinations</a>, <a href="practice.html?s=maths&amp;t=matrices-and-determinants">Matrices and determinants</a>, <a href="practice.html?s=maths&amp;t=probability">Probability</a>. Then your three weakest topics from <a href="analysis.html">My analysis</a>, from the topic list below.</td><td>1 h test + 1 h analysis + 2–3 h topics</td></tr>
-          <tr><td><b>29</b></td><td><b>Light day.</b> No test. Go through the whole <a href="notebook.html">mistake notebook</a> and re-attempt every question still in it. Read your formula sheet.</td><td>3–4 h</td></tr>
-          <tr><td><b>30</b></td><td><b>Lightest day.</b> No new mock. One revision round in the <a href="notebook.html">mistake notebook</a>, the formula sheet once, check your test-centre details on the <a href="https://admissions.bits-pilani.ac.in/" rel="noopener">official site</a>, and sleep on time.</td><td>2 h, then rest</td></tr>
+          <tr id="day-1" class="mock-day"><td><b>1</b></td><td><b>Full mock 1.</b> <a href="test.html?mock=mock-1">BITSAT Mock Test 1</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer. This is your starting point, so take it before any other practice on the site.</td><td>3 h + 2–3 h analysis</td></tr>
+          <tr id="day-2"><td><b>2</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 1. Revise them from your NCERT and notes. Then re-attempt Mock 1's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
+          <tr id="day-3"><td><b>3</b></td><td><a href="test.html?mock=mock-1&amp;mode=physics">Mock 1 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-4"><td><b>4</b></td><td><a href="test.html?mock=mock-1&amp;mode=chemistry">Mock 1 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-5"><td><b>5</b></td><td><a href="test.html?mock=mock-1&amp;mode=maths">Mock 1 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-6"><td><b>6</b></td><td><a href="test.html?mock=mock-1&amp;mode=part3">Mock 1 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-7"><td><b>7</b></td><td><b>Light day.</b> One revision round in the <a href="notebook.html">mistake notebook</a>, read your formula sheet, and stop early. Mock 2 is tomorrow.</td><td>2–3 h</td></tr>
+          <tr id="day-8" class="mock-day"><td><b>8</b></td><td><b>Full mock 2.</b> <a href="test.html?mock=mock-2">BITSAT Mock Test 2</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
+          <tr id="day-9"><td><b>9</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 2. Revise them from your NCERT and notes. Then re-attempt Mock 2's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
+          <tr id="day-10"><td><b>10</b></td><td><a href="test.html?mock=mock-2&amp;mode=physics">Mock 2 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-11"><td><b>11</b></td><td><a href="test.html?mock=mock-2&amp;mode=chemistry">Mock 2 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-12"><td><b>12</b></td><td><a href="test.html?mock=mock-2&amp;mode=maths">Mock 2 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-13"><td><b>13</b></td><td><a href="test.html?mock=mock-2&amp;mode=part3">Mock 2 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-14"><td><b>14</b></td><td><b>Light day.</b> One revision round in the <a href="notebook.html">mistake notebook</a>, read your formula sheet, and stop early. Mock 3 is tomorrow.</td><td>2–3 h</td></tr>
+          <tr id="day-15" class="mock-day"><td><b>15</b></td><td><b>Full mock 3.</b> <a href="test.html?mock=mock-3">BITSAT Mock Test 3</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
+          <tr id="day-16"><td><b>16</b></td><td><b>Fix day.</b> No test. On <a href="analysis.html">My analysis</a>, list the three topics that cost you the most marks in Mock 3. Revise them from your NCERT and notes. Then re-attempt Mock 3's mistakes in the <a href="notebook.html">mistake notebook</a>.</td><td>3–4 h</td></tr>
+          <tr id="day-17"><td><b>17</b></td><td><a href="test.html?mock=mock-3&amp;mode=physics">Mock 3 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-18"><td><b>18</b></td><td><a href="test.html?mock=mock-3&amp;mode=chemistry">Mock 3 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-19"><td><b>19</b></td><td><a href="test.html?mock=mock-3&amp;mode=maths">Mock 3 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-20"><td><b>20</b></td><td><a href="test.html?mock=mock-3&amp;mode=part3">Mock 3 English + LR re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up. Stop early: Mock 4 is tomorrow.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-21" class="mock-day"><td><b>21</b></td><td><b>Full mock 4.</b> <a href="test.html?mock=mock-4">BITSAT Mock Test 4</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer.</td><td>3 h + 2–3 h analysis</td></tr>
+          <tr id="day-22"><td><b>22</b></td><td><a href="test.html?mock=mock-4&amp;mode=physics">Mock 4 Physics re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up. Re-attempt Mock 4's mistakes in the <a href="notebook.html">mistake notebook</a> first.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-23"><td><b>23</b></td><td><a href="test.html?mock=mock-4&amp;mode=chemistry">Mock 4 Chemistry re-take</a> (30 Q, 42 min). Analyse it, then revise the topics it showed up.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-24"><td><b>24</b></td><td><a href="test.html?mock=mock-4&amp;mode=maths">Mock 4 Maths re-take</a> (40 Q, 56 min). Analyse it, then revise the topics it showed up. Stop early: Mock 5 is tomorrow.</td><td>1 h test + 1 h analysis + 2 h revision</td></tr>
+          <tr id="day-25" class="mock-day"><td><b>25</b></td><td><b>Full mock 5.</b> <a href="test.html?mock=mock-5">BITSAT Mock Test 5</a>, 3 hours in one sitting. Analyse it the same day on <a href="analysis.html">My analysis</a>: a reason for every wrong answer. Your last new paper.</td><td>3 h + 2–3 h analysis</td></tr>
+          <tr id="day-26"><td><b>26</b></td><td>Two short tests: <a href="test.html?mock=mock-4&amp;mode=part3">Mock 4 English + LR re-take</a> (30 Q, 42 min) and <a href="test.html?mock=mock-5&amp;mode=physics">Mock 5 Physics re-take</a> (30 Q, 42 min). From today topic practice is open to you. Physics: <a href="practice.html?s=physics&amp;t=electrostatics">Electrostatics</a>, <a href="practice.html?s=physics&amp;t=current-electricity">Current electricity</a>, <a href="practice.html?s=physics&amp;t=optics">Optics</a>, <a href="practice.html?s=physics&amp;t=modern-physics">Modern physics</a> · Chemistry: <a href="practice.html?s=chemistry&amp;t=equilibrium-and-solutions">Equilibrium and solutions</a>, <a href="practice.html?s=chemistry&amp;t=p-d-f-block-and-coordination-compounds">p, d, f-block and coordination compounds</a>, <a href="practice.html?s=chemistry&amp;t=organic-principles-and-hydrocarbons">Organic basics and hydrocarbons</a></td><td>1.5 h tests + 1.5 h analysis + 1–2 h topics</td></tr>
+          <tr id="day-27"><td><b>27</b></td><td>Two short tests: <a href="test.html?mock=mock-5&amp;mode=chemistry">Mock 5 Chemistry re-take</a> (30 Q, 42 min) and <a href="test.html?mock=mock-5&amp;mode=part3">Mock 5 English + LR re-take</a> (30 Q, 42 min). Then Maths, calculus and coordinate geometry: Maths: <a href="practice.html?s=maths&amp;t=limits-continuity-and-differentiability">Limits, continuity and differentiability</a>, <a href="practice.html?s=maths&amp;t=applications-of-derivatives">Applications of derivatives</a>, <a href="practice.html?s=maths&amp;t=integral-calculus">Integral calculus</a>, <a href="practice.html?s=maths&amp;t=straight-lines-and-circles">Straight lines and circles</a>, <a href="practice.html?s=maths&amp;t=conic-sections">Conic sections</a></td><td>1.5 h tests + 1.5 h analysis + 1–2 h topics</td></tr>
+          <tr id="day-28"><td><b>28</b></td><td><a href="test.html?mock=mock-5&amp;mode=maths">Mock 5 Maths re-take</a> (40 Q, 56 min). Then Maths, algebra and probability: Maths: <a href="practice.html?s=maths&amp;t=complex-numbers">Complex numbers</a>, <a href="practice.html?s=maths&amp;t=sequences-and-series">Sequences and series</a>, <a href="practice.html?s=maths&amp;t=permutations-and-combinations">Permutations and combinations</a>, <a href="practice.html?s=maths&amp;t=matrices-and-determinants">Matrices and determinants</a>, <a href="practice.html?s=maths&amp;t=probability">Probability</a>. Then your three weakest topics from <a href="analysis.html">My analysis</a>, from the topic list below.</td><td>1 h test + 1 h analysis + 2–3 h topics</td></tr>
+          <tr id="day-29"><td><b>29</b></td><td><b>Light day.</b> No test. Go through the whole <a href="notebook.html">mistake notebook</a> and re-attempt every question still in it. Read your formula sheet.</td><td>3–4 h</td></tr>
+          <tr id="day-30"><td><b>30</b></td><td><b>Lightest day.</b> No new mock. One revision round in the <a href="notebook.html">mistake notebook</a>, the formula sheet once, check your test-centre details on the <a href="https://admissions.bits-pilani.ac.in/" rel="noopener">official site</a>, and sleep on time.</td><td>2 h, then rest</td></tr>
         </tbody>
       </table>
     </div>
@@ -202,7 +214,7 @@
     <p>In the first phase, revise one or two topics a day from the week's list, from your NCERT, notes and your own question bank. Keep 15 to 20 minutes of English and Logical Reasoning every day. On the seventh day of each week, re-solve the questions you got wrong that week.</p>
     <p class="note"><b>Do not open this site's mocks, section tests or topic practice in the first 30 days.</b> They all use the same questions, and you want them fresh for days 31–60. The topic names below match the topic practice list, so you can come back to each one later.</p>
     <div class="table-scroll">
-      <table class="data">
+      <table class="data" id="plan-60-table">
         <thead><tr><th>Week</th><th>Topics to revise</th></tr></thead>
         <tbody>
           <tr><td><b>Week 1</b></td><td><b>Mechanics, algebra, chemistry basics</b><br>Maths: Sets, relations and functions, Complex numbers, Quadratic equations, Sequences and series, Permutations and combinations, Binomial theorem<br>Physics: Units and measurement, Kinematics, Newton's laws of motion, Work and energy, Impulse and momentum, Rotational motion, Gravitation<br>Chemistry: Mole concept and states of matter, Atomic structure, Periodicity and bonding<br>LR: Series completion, Analogy, Classification<br>English: Grammar</td></tr>
@@ -213,6 +225,13 @@
       </table>
     </div>
     <p style="margin-top:14px">Days 29 and 30 of the first phase are catch-up days. Finish any topic you skipped, and make a one-page formula sheet for each subject. You will read it every day in the second phase.</p>
+
+    <h2 id="extras">Two optional extras</h2>
+    <p>You do not need either to follow the plan. Use them if they help you show up.</p>
+    <div class="faq" id="extrasBox">
+      <details><summary>Set a target score</summary><div class="answer"><p>Choose the seat you want and see what it took last year.</p><div id="goalBox"><p class="small"><a href="bitsat-cutoff.html">See last year's official cutoffs →</a></p></div></div></details>
+      <details><summary>Book a day and time for your next mock</summary><div class="answer"><p>Choose a day and time now, and put it in your phone's calendar.</p><div id="slotBox"><p><a class="btn btn-ghost" href="index.html#mocks">See the mocks</a></p></div></div></details>
+    </div>
 
     <h2 id="short">If you have fewer than 30 days</h2>
     <p>Keep the loop and cut the volume. Take the full mocks first, every two or three days, and analyse each one the same day. Drop the section re-takes before you drop analysis. With a week or less left, take at most one or two more mocks, spend the rest on the <a href="notebook.html">mistake notebook</a>, and do not start new topics. Check your exam dates on the <a href="bitsat-2027-dates.html">BITSAT 2027 dates page</a>.</p>
@@ -226,6 +245,7 @@
       <details><summary>Is 30 days enough to prepare for BITSAT?</summary><div class="answer"><p>It is enough to sharpen, not to learn the syllabus from scratch. This plan assumes you have studied the JEE or board syllabus once. The 30 days go into tests, analysis and fixing the topics that cost you marks.</p></div></details>
       <details><summary>How many mock tests should I take in the last month?</summary><div class="answer"><p>As many as you can analyse the same day. This plan uses the five full mocks on this site, closer together towards the end, and fills the days between with analysis, revision and section re-takes.</p></div></details>
       <details><summary>Why does the plan take each full mock before any other practice?</summary><div class="answer"><p>The section tests and the topic practice on this site use the same questions as the full mocks. If you practise first, the mock is spoiled. So each mock is taken fresh first, and its questions are practised again afterwards.</p></div></details>
+      <details><summary>How do I follow the plan day by day?</summary><div class="answer"><p>Pick the 30-day or 60-day plan and the date of day 1 on this page. It then shows today's task and you tick each day off. If you miss a day, you can move the dates so the plan carries on from today. Your progress is saved in your browser, with no login.</p></div></details>
       <details><summary>Should I practise English and Logical Reasoning every day?</summary><div class="answer"><p>Yes, a little. They are 30 questions and 90 marks, the same weight as Physics or Chemistry, and they are the quickest marks in the paper.</p></div></details>
     </div>
 
@@ -287,6 +307,9 @@
   </div>
 </footer>
 
-<script src="assets/js/core.js?v=20261218b" defer></script>
+<script src="assets/js/core.js?v=20261221a" defer></script>
+<script src="assets/js/progress.js?v=20261221a" defer></script>
+<script src="assets/js/plan.js?v=20261221a" defer></script>
+<script src="assets/js/planpage.js?v=20261221a" defer></script>
 </body>
 </html>
