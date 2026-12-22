@@ -20,6 +20,7 @@ Facts on this site come from the official BITSAT-2026 brochure, the official BIT
 - [BITSAT vs JEE Main](https://bitsatprep.com/bitsat-vs-jee-main.html): side-by-side from both official documents; 130 vs 75 questions, 83 vs 144 seconds a question
 - [BITSAT previous year papers](https://bitsatprep.com/bitsat-previous-year-papers.html): why no official paper exists (each candidate gets a different set from a question bank) and what to practise instead
 - [BITSAT syllabus 2027](https://bitsatprep.com/bitsat-syllabus.html): every official unit (Physics 18, Chemistry 14, Mathematics 12, English Proficiency, Logical Reasoning), subject weightage; BITS publishes no chapter-wise weightage
+- [BITSAT English and Logical Reasoning](https://bitsatprep.com/bitsat-english-and-logical-reasoning.html): 10 English and 20 reasoning questions (90 of 390 marks), the official units, and how to prepare
 - [BITSAT exam pattern and marking scheme](https://bitsatprep.com/bitsat-exam-pattern.html): 130 questions, 390 marks, +3/−1, how the 12 bonus questions work
 - [BITSAT cutoff 2026-27 and what is a good score](https://bitsatprep.com/bitsat-cutoff.html): official closing scores for every programme at Pilani, Goa and Hyderabad
 - [BITSAT 2027 dates and registration](https://bitsatprep.com/bitsat-2027-dates.html): only officially announced dates, with last year's timeline
