@@ -215,7 +215,8 @@
     return el('div', { class: 'card after-test' }, kids);
   };
   P.share = function (attempt) {
-    var text = 'I scored ' + attempt.summary.marks + '/' + attempt.summary.max + ' on ' + attempt.mockTitle + (attempt.mode === 'full' ? '' : ' (' + attempt.label + ')') + '. Free, no login. Try the same paper: https://bitsatprep.com/';
+    var link = 'https://bitsatprep.com/test.html?mock=' + attempt.mockId + (attempt.mode === 'full' ? '' : '&mode=' + attempt.mode) + '&ref=share';
+    var text = 'I scored ' + attempt.summary.marks + '/' + attempt.summary.max + ' on ' + attempt.mockTitle + (attempt.mode === 'full' ? '' : ' (' + attempt.label + ')') + ' on BitsatPrep. Free, no login, with full analysis. Try the same paper and compare: ' + link;
     if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
     P.copy(text, 'Copied. Paste it in your group.');
   };

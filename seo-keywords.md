@@ -62,3 +62,17 @@ Still not covered, on purpose: BITS tuition fees and number of seats or applican
 ## Who ranks today (search on 15 Dec 2026, US results, so only a rough guide)
 
 Collegedunia, Careers360, Testbook, AglaSem, Selfstudys, Vedantu, CollegeDekho, Cracku, Shiksha, Aakash, PW. Large, old sites. A new site will not beat them on "bitsat mock test" in weeks. Long, specific phrases (bonus questions, score vs branch, 1-month plan) are the realistic first wins.
+
+## Added on 22 Dec 2026 (Google autocomplete, India, 32 starting phrases)
+
+What students type most right now: "bitsat 2027 registration", "bitsat form 2027", "is bitsat form out" (the form is due by 23 Dec). `bitsat-2027-dates.html` covers these; the daily session keeps it current. Many phrases end in "reddit", so students look for peer advice there.
+
+| Group | Phrases students type | Page |
+|---|---|---|
+| English and LR | bitsat english syllabus · bitsat english questions · bitsat english and logical reasoning · bitsat logical reasoning syllabus · bitsat logical reasoning questions · bitsat logical reasoning mock test · bitsat english book | `bitsat-english-and-logical-reasoning.html` (new) |
+| Already covered | bitsat bonus questions (marking, which subject, negative marking) | `bitsat-exam-pattern.html#bonus` |
+| Already covered | bitsat marks vs branch · bitsat score for cse · bitsat me kitne marks chahiye | `bitsat-cutoff.html#lookup` |
+| Already covered | bitsat in 1 month · crack bitsat in 1 month | `bitsat-study-plan.html` (section "fewer than 30 days") |
+
+Not targeted, on purpose: "bitsat kitne log dete hai" (applicant numbers are not published by BITS), "bitsat rank predictor" (BITS admits on score; we have no official rank data), "bitsat books" (no real views to offer).
+

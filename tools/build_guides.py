@@ -479,3 +479,82 @@ page(
     [BROCHURE],
     '<a href="bitsat-eligibility.html">BITSAT eligibility</a> · <a href="bitsat-vs-jee-main.html">BITSAT vs JEE Main</a> · <a href="bitsat-preparation-strategy.html">how to prepare</a>',
 )
+
+
+# ------------------------------------------------------------------ English and Logical Reasoning (added 22 Dec 2026)
+# Facts: BITSAT-2026 brochure (pattern, Annexure-1 syllabus units, bonus questions). Advice is labelled as advice.
+TODAY_ISO, TODAY = '2026-12-22', '22 December 2026'
+P = 'practice.html?s='
+def tl(s, t, name): return f'<a href="{P}{s}&amp;t={t}">{name}</a>'
+STATUS_22 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. BITS Pilani has not yet published the BITSAT-2027 brochure; its admissions site says the 2027 application form will be live by 23 December 2026 (tentative). Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one. Confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> once the 2027 brochure is out. <a href="bitsat-2027-dates.html">2027 dates as they are announced</a>.</p>'''
+page(
+    'bitsat-english-and-logical-reasoning.html',
+    'BITSAT English and Logical Reasoning: Syllabus, Questions & Tips',
+    'BITSAT English Proficiency (10 questions) and Logical Reasoning (20 questions): the official units, what each question type looks like, how to prepare, and free practice with solutions.',
+    'BITSAT English and Logical Reasoning: 30 Questions, 90 Marks',
+    'The official units, question types and a simple plan for the quickest 90 marks in BITSAT. Free practice with solutions, no login.',
+    'BITSAT English and Logical Reasoning: syllabus, question types and how to prepare',
+    'English and Logical Reasoning',
+    f'''    <p class="lead">BITSAT has <b>10 English Proficiency questions and 20 Logical Reasoning questions</b>. Together that is 30 questions and <b>90 marks out of 390</b>, the same as all of Physics. Marking is the same as the rest of the paper: +3 for a right answer, −1 for a wrong one. This page lists the official units, shows what each part tests, and gives a plan to prepare without taking time away from Physics, Chemistry and Maths.</p>
+{STATUS_22}
+
+    <h2 id="weight">How much English and Logical Reasoning count</h2>
+    {table(['Part', 'Questions', 'Marks', 'Share of 390'], [
+        ['English Proficiency', '10', '30', '8%'],
+        ['Logical Reasoning', '20', '60', '15%'],
+        ['<b>Both together</b>', '<b>30</b>', '<b>90</b>', '<b>23%</b>'],
+        ['For comparison: Physics', '30', '90', '23%'],
+    ], num=(1, 2, 3))}
+    <p>One more reason not to skip Logical Reasoning: in the BITSAT-2026 brochure, <b>3 of the 12 bonus questions</b> were Logical Reasoning. The bonus round opens only if you answer all 130 questions in time. <a href="bitsat-exam-pattern.html#bonus">How the bonus round works</a>.</p>
+
+    <h2 id="english">English Proficiency: the 4 official units</h2>
+    {table(['Unit', 'What it covers (official)'], [
+        ['<b>Grammar</b><br>' + tl('english', 'grammar', 'Practise →'), 'determiners, prepositions, modals, agreement, tense, voice, question tags, relative clauses'],
+        ['<b>Vocabulary</b><br>' + tl('english', 'vocabulary', 'Practise →'), 'one-word substitution, spelling, synonyms, antonyms, phrasal verbs, idioms, analogy'],
+        ['<b>Reading Comprehension</b><br>' + tl('english', 'reading-comprehension', 'Practise →'), 'main idea, inference, summary, referents, cloze, jigsaw reading'],
+        ['<b>Composition</b><br>' + tl('english', 'composition', 'Practise →'), 'sentence rearrangement, paragraph unity, linkers and connectives'],
+    ])}
+    <p class="small muted">Units from the BITSAT-2026 brochure, Annexure-1 (Part III a). The full syllabus for every subject is on the <a href="bitsat-syllabus.html">BITSAT syllabus page</a>.</p>
+
+    <h2 id="reasoning">Logical Reasoning: the 2 official units</h2>
+    {table(['Unit', 'What it covers (official)'], [
+        ['<b>Verbal Reasoning</b>', 'analogy, classification, series completion, logical deduction, chart logic'],
+        ['<b>Nonverbal Reasoning</b>', 'pattern perception, figure formation, paper cutting, figure matrix, rule detection'],
+    ])}
+    <p>Topic practice on this site has 10-question sets with a worked solution after each answer: {tl('reasoning', 'series-completion', 'Series completion')}, {tl('reasoning', 'analogy', 'Analogy')}, {tl('reasoning', 'classification', 'Classification')}, {tl('reasoning', 'logical-deduction', 'Logical deduction')}, {tl('reasoning', 'statement-and-conclusion', 'Statement and conclusion')}, {tl('reasoning', 'coding-decoding', 'Coding-decoding')}, {tl('reasoning', 'blood-relations', 'Blood relations')}, {tl('reasoning', 'direction-sense', 'Direction sense')}, {tl('reasoning', 'arrangement', 'Arrangement')}, {tl('reasoning', 'calendar-and-clock', 'Calendar and clock')} and {tl('reasoning', 'cubes-and-dice', 'Cubes and dice')}. Some of these go beyond the official list; they train the same skills.</p>
+    <p class="note"><b>Honest note.</b> Our practice questions are text-based. The official list also has nonverbal units (figures, paper cutting, figure matrix). Practise those from a reasoning book with diagrams as well.</p>
+
+    <h2 id="prepare">How to prepare (our advice)</h2>
+    <p>This is advice, not an official rule. It follows the same loop as the rest of this site: test, analyse, fix.</p>
+    <ol class="next-steps">
+      <li><div><b>Take the section test first.</b> The <a href="test.html?mock=mock-1&amp;mode=part3">Mock 1 English + Logical Reasoning test</a> is 30 questions in 42 minutes, the same share of time as in the full paper. It shows which units cost you marks before you spend time on them.</div></li>
+      <li><div><b>Give every wrong answer a reason</b> on <a href="analysis.html">My analysis</a>: did you not know the rule, misread the question, or guess? A guessed −1 in English costs as much as a −1 in Physics.</div></li>
+      <li><div><b>15 to 20 minutes a day</b>, from one unit at a time. English and Logical Reasoning reward steady practice more than long sittings.</div></li>
+      <li><div><b>Redo your mistakes a day later</b> in the <a href="notebook.html">mistake notebook</a>, without the solution.</div></li>
+      <li><div><b>Plan your time in the full paper.</b> BITSAT has one clock for all 130 questions, and you can move between parts. Try a full mock with these 30 questions early and one with them at the end, then keep the order that gave you the better score.</div></li>
+    </ol>
+    <p class="note info"><b>One rule for this site.</b> The section tests and topic practice use the same questions as the full mocks. If you plan to take the full mocks fresh, take each full mock first and use its English + LR section as a re-take. The <a href="bitsat-study-plan.html">30-day plan</a> is built that way.</p>
+
+    <h2 id="hindi">BITSAT English aur Reasoning (Hinglish mein)</h2>
+    <div lang="hi-Latn">
+      <ul>
+        <li><b>Kitne questions?</b> English ke 10, Logical Reasoning ke 20. Total 30 questions, 90 marks. Physics ke barabar.</li>
+        <li><b>Negative marking?</b> Haan, baaki paper ki tarah: sahi par +3, galat par −1.</li>
+        <li><b>Kaise taiyari karein?</b> Pehle ek section test do, galtiyon ka reason likho, phir roz 15–20 minute practice karo.</li>
+      </ul>
+    </div>
+
+    {cta('Find out where you stand in English and LR', 'Free BITSAT Mock Test 1, with a separate 30-question English + Logical Reasoning section test. Instant analysis. No login.')}
+''',
+    [
+        ('How many English and Logical Reasoning questions are there in BITSAT?', 'BITSAT has 10 English Proficiency questions (30 marks) and 20 Logical Reasoning questions (60 marks). Together they are 30 questions and 90 of the 390 marks, the same as Physics.'),
+        ('What is the BITSAT English syllabus?', 'The BITSAT-2026 brochure lists four English units: Grammar, Vocabulary, Reading Comprehension and Composition. Composition covers sentence rearrangement, paragraph unity, and linkers and connectives.'),
+        ('What topics come in BITSAT Logical Reasoning?', 'The brochure lists two units. Verbal Reasoning: analogy, classification, series completion, logical deduction and chart logic. Nonverbal Reasoning: pattern perception, figure formation, paper cutting, figure matrix and rule detection.'),
+        ('Is there negative marking in BITSAT English and Logical Reasoning?', 'Yes. Every BITSAT question, including English and Logical Reasoning, gives +3 for a right answer and −1 for a wrong one. An unanswered question gives 0.'),
+        ('Are BITSAT bonus questions from Logical Reasoning?', 'In the BITSAT-2026 brochure, 3 of the 12 bonus questions were from Logical Reasoning, and 3 each from Physics, Chemistry and Mathematics (or Biology). The bonus round opens only if you answer all 130 questions in time.'),
+        ('How long should I spend on English and Logical Reasoning in the exam?', 'There is no separate time limit: one 3-hour clock covers all 130 questions. Thirty questions out of 130 is about 42 minutes at an even pace. Try different orders in full mocks and keep the one that gives you the better score.'),
+        ('Which book should I use for BITSAT English and reasoning?', 'We do not recommend a particular book. Any book that covers the official units above will do. For nonverbal reasoning, use one with figure-based questions, because our practice questions are text-based.'),
+    ],
+    [BROCHURE],
+    '<a href="bitsat-syllabus.html">full BITSAT syllabus</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="practice.html">topic-wise practice</a>',
+)

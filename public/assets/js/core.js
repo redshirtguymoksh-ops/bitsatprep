@@ -373,6 +373,7 @@
     var here = (location.pathname.split('/').pop() || 'index.html');
     var guides = [
       ['what-is-bitsat.html', 'What is BITSAT'], ['bitsat-exam-pattern.html', 'Exam pattern and marking'], ['bitsat-syllabus.html', 'Official syllabus'],
+      ['bitsat-english-and-logical-reasoning.html', 'English and reasoning'],
       ['bitsat-cutoff.html', 'Cutoffs and good score'], ['bitsat-eligibility.html', 'Eligibility'],
       ['bitsat-2027-dates.html', '2027 dates and registration'], ['bitsat-previous-year-papers.html', 'Previous year papers'],
       ['bitsat-vs-jee-main.html', 'BITSAT vs JEE Main'], ['bitsat-preparation-strategy.html', 'How to prepare'],
@@ -411,7 +412,8 @@
      To stop your own visits being counted, open the site once with #nocount
      at the end of the address (and #count to undo it). */
   BMT.COUNTER = 'bitsatprep';
-  var COUNT_KEEP = ['mock', 'mode', 'daily', 's', 't'];
+  // ref = where a visitor came from, set only on links we share ourselves (?ref=reddit, ?ref=share ...)
+  var COUNT_KEEP = ['mock', 'mode', 'daily', 's', 't', 'ref'];
   function counterOff() {
     if (!/^[a-z0-9-]{1,40}$/.test(BMT.COUNTER)) return true;
     if (!/^https?:$/.test(location.protocol)) return true;
