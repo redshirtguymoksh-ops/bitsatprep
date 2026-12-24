@@ -76,3 +76,14 @@ What students type most right now: "bitsat 2027 registration", "bitsat form 2027
 
 Not targeted, on purpose: "bitsat kitne log dete hai" (applicant numbers are not published by BITS), "bitsat rank predictor" (BITS admits on score; we have no official rank data), "bitsat books" (no real views to offer).
 
+## Added on 24 Dec 2026 (Google autocomplete, India, 50 starting phrases, 453 suggestions)
+
+| Group | Phrases students type | Page |
+|---|---|---|
+| Weightage | bitsat weightage · chapter wise weightage (pdf, 2026, 2027) · high weightage chapters · important chapters · physics/chemistry/maths weightage · important topics | `bitsat-chapter-wise-weightage.html` (new) |
+| Centres, slots, admit card | bitsat exam centres (in india, kerala, bihar, odisha, west bengal, maharashtra...) · slot booking (date, link, last date, session 2) · admit card (release date, download) · test city allotment · calculator allowed | `bitsat-exam-centres-and-slot-booking.html` (new) |
+| Score, percentile, rank | bitsat percentile · percentile vs marks · is bitsat percentile based · rank vs marks · rank predictor · iteration 1 to 5 · second attempt · is 250 / 300 a good score | `bitsat-score-percentile-rank.html` (new); good-score numbers stay on `bitsat-cutoff.html` |
+| Droppers | bits double dropper · bitsat allow double dropper | `bitsat-eligibility.html` (FAQ now says it) |
+
+Still open: "how to crack bitsat in 1 / 2 / 3 months, 15 days" (study plan and preparation pages; both changed recently, revisit after 28 Dec); "bitsat ki taiyari kaise kare", "bitsat ka form kaise bhare" (Hindi phrasing).
+

@@ -197,7 +197,7 @@ page(
 ''',
     [
         ('Is 75% in class 12 compulsory for BITSAT?', 'Yes. The BITSAT-2026 brochure requires 75% aggregate in Physics, Chemistry and Mathematics (or Biology for B.Pharm.) in class 12, and at least 60% in each of the three subjects. The 75% is on these three subjects, not on your overall percentage.'),
-        ('Can droppers give BITSAT?', 'One-year droppers can. For BITSAT-2026, students who passed class 12 in 2025 were eligible, and students who passed in 2024 or earlier were not. If the rule is unchanged, BITSAT-2027 will be open to students who passed in 2026 or are appearing in 2027. Confirm in the 2027 brochure.'),
+        ('Can droppers give BITSAT?', 'One-year droppers can. For BITSAT-2026, students who passed class 12 in 2025 were eligible, and students who passed in 2024 or earlier were not, so double droppers could not apply. If the rule is unchanged, BITSAT-2027 will be open to students who passed in 2026 or are appearing in 2027. Confirm in the 2027 brochure.'),
         ('Is there an age limit for BITSAT?', 'The eligibility section of the BITSAT-2026 brochure does not mention an age limit. The limit is on the year you passed class 12: the exam year or the year before.'),
         ('How many attempts are allowed in BITSAT?', 'In BITSAT-2026 a candidate could appear at most twice in the same year, once in Session 1 and once in Session 2. The higher of the two scores was used for admission. Because of the class 12 year rule, a student can take BITSAT in at most two years.'),
         ('Can PCB students give BITSAT?', 'Yes, for B.Pharm., B.E. Environmental and Sustainability Engineering and M.Sc. Biological Sciences. They need 75% aggregate in Physics, Chemistry and Biology with 60% in each, and they answer Biology in place of Mathematics in the test.'),
@@ -439,6 +439,7 @@ page(
       <li><b>One clock for the whole paper.</b> You can move between parts and change answers among the 130 questions.</li>
       <li><b>Your score is shown on screen when you finish.</b> A score report follows on the website a few days later.</li>
     </ul>
+    <p>More detail: <a href="bitsat-exam-centres-and-slot-booking.html">every test city, slot booking and the hall ticket</a> · <a href="bitsat-score-percentile-rank.html">how the score, tie-break and iterations work</a>.</p>
 
     <h2 id="scholarship">Scholarships</h2>
     <p>The brochure says about 25% of first-degree students get a tuition fee waiver of 10% to 100% each year:</p>
@@ -470,7 +471,7 @@ page(
         ('What is the full form of BITSAT?', 'BITSAT stands for BITS Admission Test. BITS is the Birla Institute of Technology and Science, Pilani. It is a computer-based test conducted by BITS Pilani for admission to its first-degree programmes.'),
         ('BITSAT is for which college?', 'BITSAT is the entrance test for BITS Pilani. The official brochure covers admission to its Pilani, K K Birla Goa and Hyderabad campuses, for B.E., B.Pharm. and M.Sc. programmes.'),
         ('Is BITS Pilani a government or private college?', 'BITS Pilani is a private institute. The official brochure describes it as a Deemed to be University, recognised as an Institution of Eminence by the Ministry of Education, Government of India.'),
-        ('Is BITSAT online or offline?', 'BITSAT is a computer-based online test, but you take it at a test centre, not at home. In 2026 the brochure listed 72 tentative test cities, including Dubai, Kathmandu and Kuwait.'),
+        ('Is BITSAT online or offline?', 'BITSAT is a computer-based online test, but you take it at a test centre, not at home. In 2026 the brochure listed 71 tentative test cities: 68 in India, plus Dubai, Kathmandu and Kuwait.'),
         ('How many questions and marks are there in BITSAT?', 'BITSAT has 130 multiple-choice questions for 390 marks: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20 and Mathematics (or Biology) 40. Each right answer gets 3 marks and each wrong answer loses 1. There are 12 optional bonus questions for students who answer all 130 in time.'),
         ('Is BITSAT the same as JEE?', 'No. BITSAT is run by BITS Pilani and is used only for BITS admissions. JEE Main is run by the National Testing Agency for NITs, IIITs and other institutes. BITS does not use JEE scores for these programmes.'),
         ('How many students take BITSAT, and how many seats are there?', 'Not publicly verified. The BITSAT-2026 brochure does not give the number of applicants or seats. Treat figures on other websites as estimates unless they cite BITS.'),
@@ -557,4 +558,308 @@ page(
     ],
     [BROCHURE],
     '<a href="bitsat-syllabus.html">full BITSAT syllabus</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="practice.html">topic-wise practice</a>',
+)
+
+
+# ================================================================== three pages added 24 Dec 2026
+# Facts: BITSAT-2026 brochure (39 pages), read in full on 24 Dec 2026. Page numbers are the PDF's.
+# Cutoff numbers: official 2026-27 list (same data as bitsat-cutoff.html and progress.js).
+TODAY_ISO, TODAY = '2026-12-24', '24 December 2026'
+STATUS_24 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. The BITSAT-2027 brochure is not out yet, and the 2027 application form had not opened when we checked. Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one, with last year's dates as examples. Rules usually carry over, but confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> when the 2027 brochure is published. <a href="bitsat-2027-dates.html">2027 dates as they are announced</a>.</p>'''
+
+# ------------------------------------------------------------------ chapter-wise weightage
+page(
+    'bitsat-chapter-wise-weightage.html',
+    'BITSAT Chapter-Wise Weightage 2027 & Important Chapters',
+    'Is there an official BITSAT chapter-wise weightage? No. What BITS does publish, how many questions each unit is worth on average, and how to find your own important chapters.',
+    'BITSAT Chapter-Wise Weightage: What Is Official and What Is Not',
+    'BITS publishes questions per subject, not per chapter. Here is what that means, the per-unit numbers, and how to find the chapters that cost you marks.',
+    'BITSAT chapter-wise weightage: what is official, and how to pick your important chapters',
+    'Chapter-wise weightage',
+    f'''    <p class="lead"><b>BITS Pilani does not publish a chapter-wise weightage for BITSAT.</b> The official brochure gives the number of questions in each subject and the list of units, nothing per chapter. It also says each candidate gets a different set of questions, picked at random from a large question bank. So every chapter-wise weightage table you find online is an estimate, not an official number.</p>
+{STATUS_24}
+
+    <h2 id="official">What is official: weightage by subject</h2>
+    {table(['Subject', 'Questions', 'Marks (share)', 'Units'], [
+        ['Physics', '30', '90 (23%)', '18'],
+        ['Chemistry', '30', '90 (23%)', '14'],
+        ['English', '10', '30 (8%)', '4'],
+        ['Logical Reasoning', '20', '60 (15%)', '2'],
+        ['Mathematics', '40', '120 (31%)', '12'],
+        ['<b>Total</b>', '<b>130</b>', '<b>390</b>', '<b>50</b>'],
+    ], num=(1, 2, 3))}
+    <p class="small muted">Questions per part: BITSAT-2026 brochure, page 7. Units: Annexure-1. B.Pharm candidates answer 40 Biology questions in place of Mathematics.</p>
+
+    <h2 id="chapter">Is there an official chapter-wise weightage?</h2>
+    <p>No. Here is what the brochure says about how questions are chosen:</p>
+    <blockquote>“The questions will be selected at random from a large question bank. Different candidates will get different question sets.”</blockquote>
+    <p>It adds that an expert committee makes sure the sets are of comparable difficulty, content and question type.</p>
+    <p><b>Our reading</b> (an inference, not an official statement): any unit in the syllabus can appear in your paper, and two students in the same slot can get a different number of questions from the same chapter. A chapter-wise weightage list made from what a few students remembered after the exam describes their papers, not yours.</p>
+
+    <h2 id="per-unit">How many questions is one unit worth, on average?</h2>
+    <p>This is simple arithmetic on the official numbers. It is not a weightage, because units differ in size, but it shows where one hour of study is worth most.</p>
+    {table(['Subject', 'Qs ÷ units', 'Per unit'], [
+        ['Logical Reasoning', '20 ÷ 2', '<b>10</b>'],
+        ['Mathematics', '40 ÷ 12', '<b>3.3</b>'],
+        ['English', '10 ÷ 4', '<b>2.5</b>'],
+        ['Chemistry', '30 ÷ 14', '<b>2.1</b>'],
+        ['Physics', '30 ÷ 18', '<b>1.7</b>'],
+    ], num=(1, 2))}
+    <p class="small muted">Per unit = average number of questions from one unit of the official syllabus.</p>
+    <div class="example"><div class="tag">Worked example</div>
+      <p>Physics: 30 questions ÷ 18 units = <b>1.7 questions</b> a unit. Mathematics: 40 ÷ 12 = <b>3.3</b>. Logical Reasoning: 20 ÷ 2 = <b>10</b>.</p>
+      <p>So, on average, one Maths unit is worth about twice as many questions as one Physics unit, and the two Logical Reasoning units are worth 60 marks between them. That is why skipping Logical Reasoning is the most expensive mistake a JEE-focused student can make in BITSAT.</p></div>
+
+    <h2 id="units">The units in each subject</h2>
+    <p>Physics has 18 units, from Units &amp; Measurement to Electronic Devices. Chemistry has 14, from States of Matter to Theoretical Principles of Experimental Chemistry. Mathematics has 12, from Algebra to Mathematical Modelling. <a href="bitsat-syllabus.html">Every unit and topic in the official syllabus →</a></p>
+    <p>Free 10-question practice sets with a solution after every answer: <a href="practice.html#physics">Physics</a> · <a href="practice.html#chemistry">Chemistry</a> · <a href="practice.html#maths">Maths</a> · <a href="bitsat-english-and-logical-reasoning.html">English and Logical Reasoning</a>.</p>
+
+    <h2 id="yours">How to find your own important chapters (our advice)</h2>
+    <p>Since no official list exists, the useful question is not "which chapters are important for BITSAT" but "which chapters cost <i>me</i> marks". A full mock answers that in three hours.</p>
+    <ol class="next-steps">
+      <li><div><b>Take a full mock.</b> 130 questions in 3 hours, on the real pattern. <a href="index.html#mocks">Free BITSAT mock tests →</a></div></li>
+      <li><div><b>Open the analysis.</b> <a href="analysis.html">My analysis</a> shows the topics where you lost the most marks, to wrong answers and to blanks, and where your minutes went.</div></li>
+      <li><div><b>Your top three topics there are your important chapters this week.</b> Revise them, then do the topic practice for each.</div></li>
+      <li><div><b>Redo your wrong answers a day later</b> in the <a href="notebook.html">mistake notebook</a>, without the solution.</div></li>
+      <li><div><b>Take the next mock</b> and see whether those topics stopped costing marks. <a href="how-to-analyse-a-mock-test.html">How to analyse a mock, step by step →</a></div></li>
+    </ol>
+    <div class="example"><div class="tag">Example with sample numbers</div>
+      <p>After Mock 1 a student sees: Rotational Motion −7 marks, Integral Calculus −9, Chemical Equilibrium −5, everything else −3 or less. Those three topics are worth more to this student than any weightage list, because they are where the marks are actually leaking.</p></div>
+
+    <h2 id="skip">Can I skip a chapter?</h2>
+    <p>Our advice: do not skip any unit completely. Because questions come at random from a large bank, a skipped unit is a gamble on your particular paper. If time is short, learn the basics of every unit first, then go deep where your mocks show losses. A unit you only know at basic level still wins the direct questions, and BITSAT has many of those.</p>
+
+    <h2 id="hindi">BITSAT chapter-wise weightage (Hinglish mein)</h2>
+    <div lang="hi-Latn">
+      <ul>
+        <li><b>Kya official chapter-wise weightage hai?</b> Nahi. BITS sirf subject-wise questions batata hai: Physics 30, Chemistry 30, English 10, Logical Reasoning 20, Maths 40.</li>
+        <li><b>Kyun?</b> Brochure ke hisaab se har student ko question bank se random questions milte hain, isliye har paper alag hota hai.</li>
+        <li><b>Important chapters kaise pata karein?</b> Ek full mock do, analysis dekho, jin topics mein sabse zyada marks gaye wahi aapke important chapters hain.</li>
+      </ul>
+    </div>
+
+    {cta('Find the chapters that cost you marks', 'Free full-length BITSAT mock with a topic-wise analysis: which chapters lost marks, and which ate your time. No login.')}
+''',
+    [
+        ('Does BITS publish chapter-wise weightage for BITSAT?', 'No. The official BITSAT-2026 brochure gives only the number of questions in each subject and the list of syllabus units. It says questions are selected at random from a large question bank and different candidates get different question sets. Chapter-wise weightage tables online are estimates.'),
+        ('What is the subject-wise weightage of BITSAT?', 'Physics 30 questions (90 marks), Chemistry 30 (90), English Proficiency 10 (30), Logical Reasoning 20 (60) and Mathematics 40 (120). That is 130 questions and 390 marks. B.Pharm candidates answer 40 Biology questions in place of Mathematics.'),
+        ('Which chapters are most important for BITSAT?', 'There is no official list. Any unit in the syllabus can appear. On average one Mathematics unit is worth about 3.3 questions and one Physics unit about 1.7, while the two Logical Reasoning units share 20 questions. The most useful list is your own: the topics where your full mocks lose the most marks.'),
+        ('Do all students get the same questions in BITSAT?', 'No. The BITSAT-2026 brochure says questions are selected at random from a large question bank, so different candidates get different question sets. An expert committee keeps the sets comparable in difficulty, content and question type.'),
+        ('Are BITSAT chapter-wise weightage PDFs reliable?', 'They are not official. BITS does not publish chapter-wise data, and each candidate gets a different question set, so these lists are usually built from questions some students remembered after the exam. Use them as a rough guide at most.'),
+        ('What is the weightage of Maths in BITSAT?', 'Mathematics has 40 of the 130 questions, which is 120 of the 390 marks, or about 31%. It is the largest part of the paper.'),
+        ('How many units are in the BITSAT syllabus?', 'In the BITSAT-2026 brochure, Physics has 18 units, Chemistry 14, Mathematics 12, English Proficiency 4 and Logical Reasoning 2.'),
+    ],
+    [BROCHURE],
+    '<a href="bitsat-syllabus.html">full official syllabus</a> · <a href="how-to-analyse-a-mock-test.html">how to analyse a mock</a> · <a href="practice.html">topic-wise practice</a>',
+)
+
+# ------------------------------------------------------------------ exam centres, slot booking, hall ticket
+CENTRES = [
+    ('Andhra Pradesh', 'Rajahmundry, Tirupathi, Vijayawada, Visakhapatnam'),
+    ('Assam', 'Dibrugarh, Guwahati, Jorhat'),
+    ('Bihar', 'Patna'),
+    ('Chhattisgarh', 'Raipur'),
+    ('Delhi', 'New Delhi'),
+    ('Goa', 'K K Birla Goa Campus of BITS'),
+    ('Gujarat', 'Ahmedabad, Rajkot, Surat'),
+    ('Himachal Pradesh', 'Hamirpur'),
+    ('Jammu and Kashmir', 'Jammu'),
+    ('Jharkhand', 'Dhanbad, Jamshedpur, Ranchi'),
+    ('Karnataka', 'Belagavi (Belgaum), Bengaluru, Kalaburagi (Gulbarga), Mangaluru (Mangalore), Mysuru (Mysore), Shimoga, Udupi'),
+    ('Kerala', 'Ernakulam, Kollam'),
+    ('Madhya Pradesh', 'Bhopal, Gwalior, Indore, Jabalpur'),
+    ('Maharashtra', 'Chhatrapati Sambhaji Nagar, Kolhapur, Mumbai, Nagpur, Pune'),
+    ('Mizoram', 'Aizawl'),
+    ('Odisha', 'Bhubaneswar, Sambalpur'),
+    ('Punjab', 'Bathinda, Jalandhar, Mohali, Patiala'),
+    ('Rajasthan', 'Ajmer, Jaipur, Jodhpur, Pilani Campus of BITS, Udaipur'),
+    ('Tamil Nadu', 'Chennai, Coimbatore, Tiruchirappalli'),
+    ('Telangana', 'Hyderabad Campus of BITS, Hyderabad City, Karimnagar, Warangal'),
+    ('Uttar Pradesh', 'Agra, Bareilly, Ghaziabad, Kanpur, Lucknow, Noida, Prayagraj, Varanasi'),
+    ('Uttarakhand', 'Haldwani'),
+    ('West Bengal', 'Asansol, Kolkata, Siliguri'),
+    ('<b>Outside India</b>', 'Dubai Campus of BITS (UAE), Kathmandu (Nepal), Kuwait'),
+]
+assert sum(len(c.split(', ')) for _, c in CENTRES) == 71
+page(
+    'bitsat-exam-centres-and-slot-booking.html',
+    'BITSAT Exam Centres, Slot Booking & Hall Ticket (Official)',
+    'Every BITSAT test city by state (71 in the 2026 list), how city allotment and slot booking work, when the hall ticket comes, and what is allowed in the exam hall.',
+    'BITSAT Exam Centres by State, Slot Booking and Hall Ticket',
+    'The official 2026 list of 71 test cities, how slot booking works, what happens if you miss it, and the exam-day rules. From the BITS brochure.',
+    'BITSAT exam centres, slot booking and hall ticket',
+    'Exam centres and slot booking',
+    f'''    <p class="lead">The BITSAT-2026 brochure listed <b>71 test cities</b>: 68 in India, plus Dubai, Kathmandu and Kuwait. You give <b>three city preferences</b> in the application and BITS allots one. Later you <b>book a date and slot</b> yourself; if you miss the booking window, the system picks one for you. The <b>hall ticket</b> (BITSAT's admit card) comes a few days before the test.</p>
+{STATUS_24}
+
+    <h2 id="steps">From application to exam hall: the steps</h2>
+    {table(['What happens', 'In 2026'], [
+        ['<b>1.</b> Apply online, give three test-city preferences, pay the fee', 'S1: 15 Dec 2025 to 19 Mar<br>S2: 20 Apr to 5 May'],
+        ['<b>2.</b> Edit window for mistakes in the form (test city cannot be changed)', 'S1: 21 to 22 Mar<br>S2: 8 to 9 May'],
+        ['<b>3.</b> Test city allotted and announced', 'S1: 28 Mar<br>S2: 12 May'],
+        ['<b>4.</b> Book your test date and slot', 'S1: 29 to 31 Mar<br>S2: 14 to 15 May'],
+        ['<b>5.</b> Download the hall ticket', 'S1: from 10 Apr<br>S2: from 20 May'],
+        ['<b>6.</b> Take the test', 'S1: 15 to 16 Apr<br>S2: 25 to 27 May'],
+    ])}
+    <p class="small muted">S1 = Session 1, S2 = Session 2.</p>
+    <p class="small muted">BITSAT-2026 brochure, section 8 (dates marked tentative). In a few places the brochure itself gives slightly different dates, such as 13 to 15 May for Session 2 slot booking and 15 to 17 April for Session 1. The 2027 dates were not announced on {TODAY}.</p>
+
+    <h2 id="centres">BITSAT exam centres by state (2026 list)</h2>
+    {table(['State', 'Test cities'], [[s, c] for s, c in CENTRES])}
+    <p class="small muted">BITSAT-2026 brochure, section 7, “Test Centers for BITSAT-2026 (Session-1 and Session-2)”. The brochure calls it a tentative list, to be finalised by the number of applications. It also says BITS cannot guarantee a centre in every city, and may move candidates to another centre, including the Pilani, Goa and Hyderabad campuses.</p>
+
+    <h2 id="city">How test-city allotment works</h2>
+    <ul>
+      <li><b>Three preferences, one allotted.</b> For centres in India you list three cities, and BITS allots one of them. The first preference is not guaranteed.</li>
+      <li><b>Kathmandu:</b> you can add two more options in India.</li>
+      <li><b>Dubai or Kuwait:</b> you are not asked for any other preference.</li>
+      <li><b>Choose carefully.</b> The brochure says no change of test city is allowed in the edit window.</li>
+    </ul>
+
+    <h2 id="slot">How slot booking works</h2>
+    <ul>
+      <li><b>Two slots a day:</b> 9:00 AM to 12:00 noon, and 2:00 PM to 5:00 PM (2026).</li>
+      <li><b>You pick the date and slot</b> during the booking window, from what is still available at your allotted centre.</li>
+      <li><b>Missed the window?</b> The brochure says the system automatically allots a date and slot, based on your preferences and what is left.</li>
+      <li><b>Some centres run only a few days</b>, depending on how many students applied there.</li>
+    </ul>
+    <p><b>Our advice:</b> book on the first day of the window, and pick the slot you usually take your mocks in. If you practise at 9 AM, book 9 AM. <a href="index.html#mocks">Take a full mock at that time this week →</a></p>
+
+    <h2 id="hall-ticket">Hall ticket (admit card)</h2>
+    <ul>
+      <li>BITSAT's admit card is called the <b>Hall Ticket</b>. You download it from the BITS admissions website; it is not posted.</li>
+      <li>Only candidates with a hall ticket are allowed into the test centre.</li>
+      <li>Your exact test centre is printed on it.</li>
+      <li><b>Carry your Aadhaar card.</b> The brochure asks that your application details match your Aadhaar; a mismatch can cancel the application.</li>
+    </ul>
+
+    <h2 id="rules">Exam-day rules</h2>
+    <ul>
+      <li><b>No calculators</b>, log tables, phones or any electronic device. Personal belongings are not allowed in the hall.</li>
+      <li><b>Bring a pen.</b> A scratch pad for rough work is given at the centre and collected before you leave.</li>
+      <li>Your <b>fingerprint and photograph</b> are taken at the test and matched again at admission.</li>
+      <li>If you go to the washroom, you go through biometric check and security screening again.</li>
+      <li>All questions and instructions are in <b>English only</b>.</li>
+    </ul>
+
+    <h2 id="fees">Application fee (2026)</h2>
+    {table(['Option', 'Male', 'Female or transgender', 'Dubai (all)'], [
+        ['One session', '₹3,600', '₹3,100', '₹7,250'],
+        ['Both sessions', '₹5,600', '₹4,600', '₹9,250'],
+        ['Add Session 2 later', '₹2,000', '₹1,500', '₹2,000'],
+    ], num=(1, 2, 3))}
+    <p class="small muted">BITSAT-2026 brochure, page 6. Indian and Nepal centres have the same fee. The fee is non-refundable.</p>
+
+    <h2 id="hindi">BITSAT exam centre aur slot booking (Hinglish mein)</h2>
+    <div lang="hi-Latn">
+      <ul>
+        <li><b>Kitne centres?</b> 2026 ki list mein 71 shehar: India mein 68, aur Dubai, Kathmandu, Kuwait.</li>
+        <li><b>Centre kaise milta hai?</b> Form mein 3 shehar chuno, BITS unmein se ek deta hai. Baad mein shehar badal nahi sakte.</li>
+        <li><b>Slot booking?</b> Date aur slot (subah 9–12 ya dopahar 2–5) khud book karo. Booking chhoot gayi toh system khud de dega.</li>
+        <li><b>Admit card?</b> Iska naam Hall Ticket hai, website se download hota hai. Saath mein Aadhaar card le jaana.</li>
+        <li><b>Calculator?</b> Allowed nahi hai.</li>
+      </ul>
+    </div>
+
+    {cta('Practise in your exam slot', 'Free full-length BITSAT mock: 130 questions · 3 hours · +3/−1 · bonus round. Take it at the time you plan to book. No login.')}
+''',
+    [
+        ('How many BITSAT exam centres are there?', 'The BITSAT-2026 brochure listed 71 test cities: 68 in India, plus the Dubai campus of BITS, Kathmandu (Nepal) and Kuwait. It calls the list tentative, to be finalised by the number of applications. The 2027 list is not out yet.'),
+        ('Which BITSAT exam centres are in Kerala, Bihar, Odisha and West Bengal?', 'In the 2026 list: Kerala has Ernakulam and Kollam; Bihar has Patna; Odisha has Bhubaneswar and Sambalpur; West Bengal has Asansol, Kolkata and Siliguri.'),
+        ('How does BITSAT slot booking work?', 'After BITS allots your test city, you book a test date and one of two daily slots (9 AM to 12 noon, or 2 PM to 5 PM in 2026) during a short booking window. In 2026 it was 29 to 31 March for Session 1.'),
+        ('What happens if I miss BITSAT slot booking?', 'The BITSAT-2026 brochure says that if you do not book in the given period, the system automatically allots a test date and slot based on your preferences and the slots still available.'),
+        ('When is the BITSAT admit card released?', 'BITSAT calls it the Hall Ticket. In 2026 it could be downloaded from 10 April for Session 1 and from 20 May for Session 2, a few days before each test. The 2027 dates are not announced yet.'),
+        ('Is a calculator allowed in BITSAT?', 'No. The brochure prohibits calculators, log tables, mobile phones and other electronic devices. A scratch pad for rough work is provided at the centre; bring your own pen.'),
+        ('Can I change my BITSAT test city?', 'According to the BITSAT-2026 brochure, no. Test city preferences cannot be changed in the edit window, so choose your three cities carefully when you apply.'),
+        ('What should I carry to the BITSAT exam centre?', 'Your hall ticket, your Aadhaar card (your application details should match it) and a pen. Personal belongings and electronic devices are not allowed in the hall.'),
+    ],
+    [BROCHURE],
+    '<a href="bitsat-2027-dates.html">BITSAT 2027 dates</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="bitsat-score-percentile-rank.html">score, percentile and rank</a>',
+)
+
+# ------------------------------------------------------------------ score, percentile, rank, iterations
+page(
+    'bitsat-score-percentile-rank.html',
+    'BITSAT Score, Percentile & Rank: How BITS Makes the Merit List',
+    'Is BITSAT percentile based? No. How the BITSAT score works, which score counts if you take it twice, the official tie-break rules, and how admission iterations work.',
+    'BITSAT Score vs Percentile vs Rank: What BITS Actually Uses',
+    'BITSAT uses your score, not a percentile. The official tie-break order, which of two attempts counts, and how iterations fill seats.',
+    'BITSAT score, percentile and rank: how the merit list is made',
+    'Score, percentile and rank',
+    f'''    <p class="lead"><b>BITSAT uses your score, not a percentile.</b> The official brochure says the merit list is prepared from BITSAT scores. It mentions no percentile, no normalisation and no all-India rank. If you take the test twice, <b>the higher of your two scores counts</b>. Ties are broken by your Mathematics score, then Physics, then Chemistry.</p>
+{STATUS_24}
+
+    <h2 id="score">Your score: shown on screen at the end</h2>
+    <p>The brochure says that when you finish, the computer shows the number of correct and wrong answers and your score. You must type that score into the test window before you can log out. A score report is posted on the BITS admissions website a few days later.</p>
+    <p>One detail worth knowing: after all sessions, an expert panel reviews questions that candidates reported at the centre. If a question is found ambiguous or incorrect, “appropriate credit is awarded to all affected candidates”.</p>
+    <div class="example"><div class="tag">Worked example</div>
+      <p>88 right, 23 wrong, 19 blank: 88 × 3 − 23 × 1 = 264 − 23 = <b>241 out of 390</b>. That number is your BITSAT score. Nothing converts it into a percentile.</p></div>
+
+    <h2 id="percentile">Is BITSAT percentile based?</h2>
+    <p>No. The 2026 brochure describes no percentile and no normalisation between sessions or slots. The official cutoffs are published as scores out of 390. JEE Main is different: it converts marks into a percentile-based NTA score.</p>
+    <p>So "BITSAT percentile calculators" and "99 percentile marks" tables are made by the websites that publish them. They are not official, and BITS does not use them for admission.</p>
+
+    <h2 id="rank">Is there a BITSAT rank?</h2>
+    <p>BITS ranks applicants by <b>merit position</b>, built from their BITSAT scores. The brochure describes no all-India rank card, and the official cutoff list is in scores. So "marks vs rank" charts and rank predictors are estimates by the sites that make them.</p>
+    <p>To judge a score, compare it with last year's official closing scores. On the 2026-27 list, a score of <b>250</b> was at or above the cutoff for 35 of 50 programme and campus options, and <b>300</b> for 49 of 50, everything except Computer Science at Pilani (308). <a href="bitsat-cutoff.html#lookup">Check any score against the official list →</a></p>
+
+    <h2 id="two-attempts">Taking BITSAT twice: which score counts?</h2>
+    <blockquote>“For a candidate who has appeared twice in BITSAT-2026, and then seeks admission to any of the First Degree programmes in BITS Pilani, the higher of the two scores will be considered for admission.”</blockquote>
+    <p>A second attempt cannot pull your result down. If Session 1 goes badly, Session 2 is a clean second chance. <a href="bitsat-exam-centres-and-slot-booking.html#fees">What a second session costs →</a></p>
+
+    <h2 id="tie">Same score as someone else? The official tie-break</h2>
+    <p>The brochure breaks ties in this order:</p>
+    <ol>
+      <li>Your <b>Mathematics</b> score in BITSAT (Biology for B.Pharm, B.E. Environmental and Sustainability, and M.Sc. Biological Sciences with PCB).</li>
+      <li>Then your <b>Physics</b> score.</li>
+      <li>Then your <b>Chemistry</b> score.</li>
+      <li>Then your <b>total positive aggregate marks</b> in BITSAT.</li>
+      <li>Then preference to the <b>female candidate</b>.</li>
+      <li>Then the candidate with the <b>older application</b>.</li>
+    </ol>
+    <div class="example"><div class="tag">Worked example</div>
+      <p>Two students both score 280. A has 96 in Maths, B has 90. A is placed higher, whatever their Physics scores. Only if the Maths scores were equal would Physics decide.</p>
+      <p>Our reading of step 4, “total positive aggregate marks”: the marks from correct answers before the negatives are taken off. The brochure does not define it further.</p></div>
+
+    <h2 id="iterations">From score to seat: what an iteration is</h2>
+    <p>Taking the test is not enough. You must also fill the admission form with your class 12 marks and programme preferences. BITS then offers seats in rounds called <b>iterations</b>. Each one gives seats to students on the waitlist as other students decline or withdraw.</p>
+    {table(['Step (2026)', 'Date'], [
+        ['Apply for admission with class 12 marks and programme preferences', '29 April to 3 June'],
+        ['Edit marks and preferences', '9 to 10 June'],
+        ['Iteration I: admit list and waitlist', '20 June'],
+        ['Accept the offer and pay the fee or advance', 'By 26 June'],
+        ['Iteration II', '1 July'],
+        ['Iteration III', '14 July'],
+        ['Iteration IV', '22 July'],
+        ['Reporting at campus (Iterations I to IV)', '28 to 30 July'],
+        ['Iteration V', '1 August'],
+        ['Iteration VI', '10 August'],
+        ['Iterations VII and VIII, if required', '18 and 23 August'],
+    ])}
+    <p class="small muted">BITSAT-2026 brochure, section 8 (tentative dates). Results of each iteration are announced on admissions.bits-pilani.ac.in.</p>
+
+    <h2 id="hindi">BITSAT score, percentile aur rank (Hinglish mein)</h2>
+    <div lang="hi-Latn">
+      <ul>
+        <li><b>Percentile hota hai?</b> Nahi. BITSAT mein seedha score count hota hai (390 mein se). Percentile JEE Main mein hota hai.</li>
+        <li><b>Do baar diya toh?</b> Dono mein se jo score zyada hai, wahi count hoga.</li>
+        <li><b>Same score ho toh?</b> Pehle Maths ka score dekha jaata hai, phir Physics, phir Chemistry.</li>
+        <li><b>Iteration kya hai?</b> Admission ke round. Har round mein waitlist wale students ko seat milti hai.</li>
+      </ul>
+    </div>
+
+    {cta('See your own score on the real scale', 'Free full-length BITSAT mock, scored out of 390 the official way, with a check against last year’s cutoffs. No login.')}
+''',
+    [
+        ('Is BITSAT percentile based?', 'No. The official BITSAT-2026 brochure says the merit list is prepared from BITSAT scores. It mentions no percentile and no normalisation, and the official cutoffs are published as scores out of 390.'),
+        ('Is there a rank in BITSAT?', 'BITS places applicants in a merit position based on their BITSAT scores, but the brochure describes no all-India rank card, and the official cutoffs are scores, not ranks. Rank predictors and marks-vs-rank charts online are estimates.'),
+        ('Which score counts if I take BITSAT twice?', 'The higher of the two. The BITSAT-2026 brochure says that for a candidate who appeared twice, the higher of the two scores will be considered for admission.'),
+        ('What happens if two students have the same BITSAT score?', 'The brochure breaks ties by the BITSAT Mathematics score (Biology for some programmes), then Physics, then Chemistry, then total positive aggregate marks, then preference to the female candidate, and then the older application.'),
+        ('What is an iteration in BITS admission?', 'An iteration is a round of seat offers. After students apply with class 12 marks and preferences, BITS announces an admit list and a waitlist in Iteration I, then fills seats from the waitlist in later iterations. In 2026 there were six planned iterations from June to August, and two more if required.'),
+        ('When is the BITSAT result declared?', 'Your score appears on screen as soon as you finish the test. The brochure says a score report is available on the BITS admissions website a few days after the test.'),
+        ('Is 300 a good score in BITSAT?', 'Yes. On the official 2026-27 cutoff list, 300 was at or above the cutoff for 49 of the 50 programme and campus options. The only one above it was Computer Science at Pilani, which closed at 308. Cutoffs change every year.'),
+        ('Is 250 a good score in BITSAT?', 'It is a solid score. On the official 2026-27 list, 250 was at or above the cutoff for 35 of the 50 programme and campus options. Computer Science closed at 272 to 308 depending on the campus.'),
+    ],
+    [BROCHURE],
+    '<a href="bitsat-cutoff.html">official cutoffs and score lookup</a> · <a href="bitsat-exam-centres-and-slot-booking.html">exam centres and slot booking</a> · <a href="what-is-bitsat.html">how BITSAT works</a>',
 )
