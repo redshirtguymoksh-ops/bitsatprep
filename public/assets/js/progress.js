@@ -193,6 +193,27 @@
   };
 
   /* ---------------- after a test ---------------- */
+  // What a full-mock score would have reached against last year's official closing scores.
+  P.lastYear = function (score) {
+    var opts = [];
+    P.CUTOFFS.forEach(function (r) { P.CAMPUSES.forEach(function (c, i) { if (r[i + 1]) opts.push({ name: r[0] + ', ' + c, cut: r[i + 1] }); }); });
+    opts.sort(function (a, b) { return b.cut - a.cut; });
+    var got = opts.filter(function (o) { return o.cut <= score; });
+    var above = opts.filter(function (o) { return o.cut > score; }).reverse();
+    var kids = [el('b', { text: 'Against last year\u2019s official cutoffs: ' })];
+    function more(o) { var d = o.cut - score; return d + ' more mark' + (d === 1 ? '' : 's'); }
+    if (!got.length) kids.push('no programme closed at ' + score + ' or below. The lowest, ' + above[0].name + ', closed at ' + above[0].cut + ': ' + more(above[0]) + '.');
+    else {
+      kids.push(got.length + ' of ' + opts.length + ' programme options closed at or below ' + score + '. The highest of them: ' + got[0].name + ' (' + got[0].cut + ').');
+      kids.push(above.length ? ' Next up: ' + above[0].name + ' at ' + above[0].cut + ', ' + more(above[0]) + '.' : ' That is every option on the list.');
+    }
+    kids.push(' ', el('a', { href: 'bitsat-cutoff.html', text: 'All cutoffs' }));
+    return el('div', {}, [
+      el('p', {}, kids),
+      el('p', { class: 'small muted', text: 'Our mocks are original papers, not the real BITSAT, and cutoffs change every year. Read this as a direction, not a prediction.' })
+    ]);
+  };
+
   // How this full mock compares with the one before it and with the target.
   P.afterTest = function (attempt) {
     var T = attempt.summary, kids = [];
@@ -206,6 +227,7 @@
       }
       var g = BMT.store.getGoal();
       if (g) kids.push(el('p', {}, [el('b', { text: 'Target ' + g.score + ' (' + P.goalName(g) + '). ' }), P.gapLine(g, P.best())]));
+      kids.push(P.lastYear(T.marks));
     } else kids.push(el('p', {}, [el('b', { text: 'Section test done. ' }), 'It counts towards your streak. Take a full mock when you have three free hours.']));
     kids.push(el('div', { class: 'hero-cta', style: 'margin:14px 0 0' }, [
       el('button', { class: 'btn btn-ghost btn-sm', type: 'button', text: 'Share my score', onclick: function () { P.share(attempt); } }),
