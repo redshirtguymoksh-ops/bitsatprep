@@ -158,8 +158,93 @@
     return node;
   };
 
-  BMT.plain = function (text) { // question text without LaTeX markers, for one-line previews
-    return (text || '').replace(/\\\(|\\\)/g, '').replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  // Question text as readable plain text, for one-line previews: \( \frac{5}{2}R \) becomes 5/2 R.
+  var TEX_SYM = {
+    times: '×', cdot: '·', div: '÷', pm: '±', mp: '∓', le: '≤', leq: '≤', ge: '≥', geq: '≥', ne: '≠', neq: '≠',
+    approx: '≈', equiv: '≡', sim: '~', propto: '∝', infty: '∞', to: '→', rightarrow: '→', Rightarrow: '⇒',
+    leftarrow: '←', rightleftharpoons: '⇌', leftrightarrow: '↔', int: '∫', sum: 'Σ', prod: 'Π', partial: '∂',
+    nabla: '∇', cup: '∪', cap: '∩', in: '∈', notin: '∉', subset: '⊂', subseteq: '⊆', lor: '∨', land: '∧',
+    neg: '¬', perp: '⊥', parallel: '∥', angle: '∠', circ: '°', degree: '°', prime: '′', dots: '…', ldots: '…',
+    cdots: '⋯', forall: '∀', exists: '∃', emptyset: '∅',
+    alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', varepsilon: 'ε', zeta: 'ζ', eta: 'η',
+    theta: 'θ', kappa: 'κ', lambda: 'λ', mu: 'μ', nu: 'ν', xi: 'ξ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ',
+    phi: 'φ', varphi: 'φ', chi: 'χ', psi: 'ψ', omega: 'ω', Gamma: 'Γ', Delta: 'Δ', Theta: 'Θ', Lambda: 'Λ',
+    Pi: 'Π', Sigma: 'Σ', Phi: 'Φ', Psi: 'Ψ', Omega: 'Ω',
+    sin: 'sin', cos: 'cos', tan: 'tan', cot: 'cot', sec: 'sec', csc: 'cosec', log: 'log', ln: 'ln', exp: 'exp',
+    lim: 'lim', max: 'max', min: 'min', det: 'det', arcsin: 'sin⁻¹', arccos: 'cos⁻¹', arctan: 'tan⁻¹'
+  };
+  var SUP = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', '+': '⁺', '-': '⁻', '−': '⁻', '=': '⁼', '(': '⁽', ')': '⁾', 'n': 'ⁿ', 'i': 'ⁱ', 'x': 'ˣ' };
+  var SUB = { '0': '₀', '1': '₁', '2': '₂', '3': '₃', '4': '₄', '5': '₅', '6': '₆', '7': '₇', '8': '₈', '9': '₉', '+': '₊', '-': '₋', '=': '₌', '(': '₍', ')': '₎' };
+  function script(body, map, mark) {
+    body = body.replace(/\s+/g, '');
+    if (body && body.split('').every(function (c) { return map[c]; })) return body.split('').map(function (c) { return map[c]; }).join('');
+    return mark + (body.length > 1 ? '(' + body + ')' : body);
+  }
+  function sub(body) { // x₀, λ_proton, lim(x→0), Σ(k=1)
+    var b = body.replace(/\s+/g, '');
+    if (b && b.split('').every(function (c) { return SUB[c]; })) return b.split('').map(function (c) { return SUB[c]; }).join('');
+    if (b.length === 1 || /^[A-Za-z]+$/.test(b)) return '_' + b;
+    return '(' + body.trim() + ')';
+  }
+  function group(t) { return /[\s+\-−×·=]/.test(t.trim()) ? '(' + t.trim() + ')' : t.trim(); }
+  function texToText(m) {
+    var s = m, prev;
+    s = s.replace(/\\\\/g, '; ').replace(/\^\{\\circ\}|\^\\circ(?![A-Za-z])/g, '°')
+      .replace(/\\(left|right|displaystyle|textstyle|limits|big|Big|bigg|Bigg)(?![A-Za-z])/g, '')
+      .replace(/\\[,;:! ]|\\q?quad(?![A-Za-z])/g, ' ').replace(/\\%/g, '%').replace(/\\([{}$&#_])/g, '$1')
+      .replace(/\\begin\{[a-z*]+\}|\\end\{[a-z*]+\}/g, ' ').replace(/&/g, ' ');
+    // symbols first, so \mu\text{F} becomes μF and not one unknown command
+    s = s.replace(/\\([A-Za-z]+)/g, function (all, c) { return TEX_SYM.hasOwnProperty(c) ? (/^[a-z]{2,}/.test(TEX_SYM[c]) ? ' ' + TEX_SYM[c] : TEX_SYM[c]) : all; });
+    do { // innermost braces first, so nested fractions come out right
+      prev = s;
+      s = s.replace(/\\(?:text|mathrm|mathbf|mathit|operatorname|textbf|boldsymbol|mathsf)\{([^{}]*)\}/g, '$1')
+        .replace(/\\(?:vec|overrightarrow)\{([^{}]*)\}/g, '$1')
+        .replace(/\\hat\{([^{}]*)\}/g, '$1\u0302').replace(/\\bar\{([^{}]*)\}/g, '$1\u0304')
+        .replace(/\\sqrt\[([^\]]*)\]\{([^{}]*)\}/g, function (_, n, x) { return script(n, SUP, '^') + '√' + group(x); })
+        .replace(/\\sqrt\{([^{}]*)\}/g, function (_, x) { return '√' + group(x); })
+        .replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, function (_, a, b) { return group(a) + '/' + group(b) + ' '; })
+        .replace(/\\binom\{([^{}]*)\}\{([^{}]*)\}/g, 'C($1, $2)')
+        .replace(/\^\{([^{}]*)\}/g, function (_, x) { return script(x, SUP, '^'); })
+        .replace(/_\{([^{}]*)\}/g, function (_, x) { return sub(x); });
+    } while (s !== prev);
+    s = s.replace(/\\([A-Za-z]+)/g, function (_, c) { return TEX_SYM.hasOwnProperty(c) ? (/^[a-z]{2,}/.test(TEX_SYM[c]) ? ' ' + TEX_SYM[c] : TEX_SYM[c]) : ''; })
+      .replace(/\^([0-9A-Za-z+\-−])/g, function (_, x) { return script(x, SUP, '^'); })
+      .replace(/_([0-9])/g, function (_, x) { return SUB[x]; })
+      .replace(/[{}]/g, '');
+    return s;
+  }
+  BMT.plain = function (text) {
+    return (text || '').replace(/\\\(([\s\S]*?)\\\)/g, function (_, m) { return texToText(m); })
+      .replace(/\s+([,.;:)])/g, '$1').replace(/\(\s+/g, '(').replace(/\s+([²³⁻ⁿˣ])/g, '$1').replace(/\s+/g, ' ').trim();
+  };
+
+  // "Report a mistake" under a solution. It sends one anonymous event to the
+  // site's private visit counter (no name, no answers), so the owner can check
+  // the question. Nothing is shown publicly.
+  BMT.reportLink = function (mockId, qid) {
+    var box = BMT.el('div', { class: 'report-q small' });
+    var key = 'bmt:v1:reported';
+    function done(msg) { box.innerHTML = ''; box.appendChild(BMT.el('span', { class: 'muted', text: msg })); }
+    try { if ((JSON.parse(localStorage.getItem(key) || '[]')).indexOf(mockId + ':' + qid) >= 0) { done('You reported this question. Thank you.'); return box; } } catch (e) {}
+    var open = BMT.el('button', {
+      class: 'linklike', type: 'button', text: 'Report a mistake in this question',
+      onclick: function () {
+        box.innerHTML = '';
+        box.appendChild(BMT.el('span', { class: 'muted', text: 'What looks wrong? ' }));
+        [['key', 'The correct answer'], ['solution', 'The solution'], ['question', 'The question or options']].forEach(function (k) {
+          box.appendChild(BMT.el('button', {
+            class: 'reason', type: 'button', text: k[1],
+            onclick: function () {
+              BMT.count('Question reported: ' + mockId + ' ' + qid + ' ' + k[0]);
+              try { var list = JSON.parse(localStorage.getItem(key) || '[]'); list.push(mockId + ':' + qid); localStorage.setItem(key, JSON.stringify(list.slice(-300))); } catch (e) {}
+              done('Thank you. Your report was sent anonymously to the person who runs this site.');
+            }
+          }));
+        });
+      }
+    });
+    box.appendChild(open);
+    return box;
   };
 
   BMT.fmtClock = function (sec) {

@@ -21,7 +21,6 @@
       if (cur) showResume(cur, mode); else showInstructions(mode);
     }).catch(function () {
       app.appendChild(el('div', { class: 'wrap' }, [el('div', { class: 'card empty' }, [
-        el('div', { class: 'big', text: '🧐' }),
         el('h2', { text: 'We could not find that mock test' }),
         el('p', { class: 'muted', text: 'The link may be wrong, or the page did not load fully.' }),
         el('a', { class: 'btn btn-primary', href: 'index.html#mocks', text: 'See available mock tests' })

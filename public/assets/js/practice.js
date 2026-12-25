@@ -127,6 +127,7 @@
         after.appendChild(el('p', { class: 'note ' + (ok ? 'info' : 'bad'), style: 'margin-top:14px' },
           [el('b', { text: ok ? 'Right. ' : 'Not this time. ' }), ok ? '+3 in the exam.' : 'The answer is ' + 'ABCD'[q.answer] + '. This question is now in your mistake notebook.']));
         after.appendChild(el('div', { class: 'solution' }, [el('h4', { text: 'Solution' }), el('div', { rich: q.sol })]));
+        after.appendChild(BMT.reportLink(item.mock.id, q.id));
         var nextBtn = el('button', { class: 'btn btn-primary', type: 'button', style: 'margin-top:14px', text: idx === set.length - 1 ? 'See my score' : 'Next question →', onclick: function () { idx++; show(); window.scrollTo(0, 0); } });
         after.appendChild(nextBtn);
         nextBtn.focus();
