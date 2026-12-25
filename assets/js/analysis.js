@@ -24,7 +24,6 @@
   function showMissing() {
     app.innerHTML = '';
     app.appendChild(el('div', { class: 'wrap' }, [el('div', { class: 'card empty', style: 'margin-top:30px' }, [
-      el('div', { class: 'big', text: '🗂️' }),
       el('h2', { text: 'That attempt is not saved in this browser' }),
       el('p', { class: 'muted', text: 'Attempts are stored on the device and browser where you took the test. If you cleared your browser data, or you are on another device, it will not be here.' }),
       el('a', { class: 'btn btn-primary', href: 'analysis.html', text: 'See my saved attempts' })
@@ -51,7 +50,6 @@
 
     if (!attempts.length) {
       wrap.appendChild(el('div', { class: 'card empty' }, [
-        el('div', { class: 'big', text: '📝' }),
         el('h2', { text: 'No tests yet' }),
         el('p', { class: 'muted', text: 'Take a mock test and your score, timing and mistakes will show up here.' }),
         el('a', { class: 'btn btn-primary btn-lg', href: 'test.html?mock=mock-1', text: 'Start Mock Test 1' })
@@ -164,9 +162,9 @@
 
     // coach
     var coach = el('div', { class: 'coach' });
-    buildInsights().forEach(function (i) {
+    buildInsights().forEach(function (i, n) {
       coach.appendChild(el('div', { class: 'insight ' + (i.tone || '') }, [
-        el('div', { class: 'ico', text: i.icon, 'aria-hidden': 'true' }),
+        el('div', { class: 'ico num', text: String(n + 1), 'aria-hidden': 'true' }),
         el('div', {}, [el('b', { text: i.title }), el('p', { text: i.text })])
       ]));
     });
@@ -228,11 +226,11 @@
     var T = result.total, Q = result.perQ, out = [];
 
     if (!T.attempted) {
-      return [{ tone: 'warn', icon: '🫥', title: 'Nothing was answered', text: 'There is nothing to analyse in this attempt. When you are ready, sit the paper properly, in one go, with a pen and rough paper.' }];
+      return [{ tone: 'warn', title: 'Nothing was answered', text: 'There is nothing to analyse in this attempt. When you are ready, sit the paper properly, in one go, with a pen and rough paper.' }];
     }
 
     out.push({
-      tone: T.accuracy >= 75 ? 'good' : (T.accuracy >= 50 ? '' : 'bad'), icon: '🎯',
+      tone: T.accuracy >= 75 ? 'good' : (T.accuracy >= 50 ? '' : 'bad'),
       title: T.marks + ' out of ' + T.max + ', with ' + T.accuracy + '% accuracy on what you attempted',
       text: T.correct + ' right, ' + T.wrong + ' wrong, ' + T.skipped + ' blank. ' +
         (T.wrong ? 'Turning your ' + T.wrong + ' wrong answer' + (T.wrong > 1 ? 's' : '') + ' into right ones is worth ' + T.wrong * 4 + ' marks (you get back the −1 and add the +3). That is the first place to look.' : 'No wrong answers at all. Your next gain is speed: attempt more.')
@@ -241,7 +239,7 @@
     var fastWrong = Q.filter(function (r) { return r.result === 'wrong' && r.time < 25; });
     if (T.wrong >= 4 || (T.wrong && T.wrong / T.attempted > 0.25)) {
       out.push({
-        tone: 'bad', icon: '✂️',
+        tone: 'bad',
         title: 'Negative marking took ' + T.wrong + ' mark' + (T.wrong > 1 ? 's' : ''),
         text: 'A blind guess between four options averages out to zero (one time in four you gain 3, three times in four you lose 1), so a guess only pays when you can rule out at least one option first. ' +
           (fastWrong.length ? fastWrong.length + ' of your wrong answers were given in under 25 seconds (' + qLabels(fastWrong) + '), which usually means a rushed read or a guess.' : 'None of your wrong answers were rushed, so these look like real gaps rather than guesses: good news, because gaps can be fixed.')
@@ -252,7 +250,7 @@
     if (slow.length >= 2) {
       var slowTime = sum(slow, function (r) { return r.time; }), slowRight = slow.filter(function (r) { return r.result === 'correct'; }).length;
       out.push({
-        tone: 'warn', icon: '🕳️',
+        tone: 'warn',
         title: slow.length + ' questions swallowed ' + BMT.fmtDur(slowTime),
         text: 'You spent three minutes or more on each of ' + qLabels(slow) + ' and got ' + slowRight + ' of them right. At the paper’s pace of about ' + BMT.PACE_SEC + ' seconds a question, that time covers roughly ' + Math.round(slowTime / BMT.PACE_SEC) + ' questions. In the exam: if a question is not moving after 90 seconds, mark it for review and move on.'
       });
@@ -262,7 +260,7 @@
     if (unseen.length >= 3) {
       var easyUnseen = unseen.filter(function (r) { return r.level === 'easy'; }).length;
       out.push({
-        tone: 'warn', icon: '🙈',
+        tone: 'warn',
         title: 'You never reached ' + unseen.length + ' questions',
         text: (easyUnseen ? easyUnseen + ' of them were easy-level. ' : '') + 'They were in ' + uniq(unseen.map(function (r) { return r.sectionName; })).join(', ') + '. Next time, make one quick pass through the whole paper first and answer what you know straight away, then return for the rest.'
       });
@@ -271,7 +269,7 @@
     var easyMiss = Q.filter(function (r) { return r.level === 'easy' && r.result !== 'correct' && r.visited; });
     if (easyMiss.length >= 2) {
       out.push({
-        tone: 'bad', icon: '🍎',
+        tone: 'bad',
         title: easyMiss.length + ' easy questions got away',
         text: 'These are the cheapest marks to win back (' + qLabels(easyMiss) + '). Topics: ' + uniq(easyMiss.map(function (r) { return r.topic; })).slice(0, 5).join(', ') + '. Redo them today before anything harder.'
       });
@@ -284,7 +282,7 @@
       var wa = BMT.pct(worst.correct, worst.correct + worst.wrong), ba = BMT.pct(best.correct, best.correct + best.wrong);
       if (ba - wa >= 12) {
         out.push({
-          tone: '', icon: '⚖️',
+          tone: '',
           title: best.name + ' held up (' + ba + '%). ' + worst.name + ' is where accuracy dropped (' + wa + '%)',
           text: 'In ' + worst.name + ' you attempted ' + (worst.correct + worst.wrong) + ' and got ' + worst.correct + ' right. Until that accuracy rises, attempt fewer there and be choosier, and put your revision hours into it this week.'
         });
@@ -300,7 +298,7 @@
       });
       if (heavy) {
         out.push({
-          tone: 'warn', icon: '⏳',
+          tone: 'warn',
           title: heavy.s.name + ' took ' + Math.round(heavy.tShare * 100) + '% of your time for ' + Math.round(heavy.qShare * 100) + '% of the paper',
           text: 'That is ' + BMT.fmtDur(heavy.s.time / heavy.s.total) + ' a question there. It is fine if the marks came with it (' + heavy.s.marks + ' of ' + heavy.s.max + '), but it is time taken from the other parts.'
         });
@@ -310,7 +308,7 @@
     var topics = result.topics.filter(function (t) { return t.lost > 0; }).sort(function (a, b) { return b.lost - a.lost; }).slice(0, 3);
     if (topics.length) {
       out.push({
-        tone: '', icon: '📌',
+        tone: '',
         title: 'Revise these first: ' + topics.map(function (t) { return t.topic; }).join(', '),
         text: topics.map(function (t) { return t.topic + ' (' + t.sectionName + '): ' + t.lost + ' marks left behind from ' + t.total + ' question' + (t.total > 1 ? 's' : ''); }).join('. ') + '. One mock is a small sample, so treat this as a lead to check, not a verdict.'
       });
@@ -319,11 +317,11 @@
     if (attempt.mode === 'full' && attempt.bonus.length) {
       if (attempt.bonusUnlocked) {
         var b = result.sections.filter(function (s) { return s.id === 'bonus'; })[0];
-        if (b) out.push({ tone: b.marks > 0 ? 'good' : 'warn', icon: '🎁', title: 'Bonus round: ' + (b.marks > 0 ? '+' : '') + b.marks + ' marks', text: 'You opened the bonus questions and got ' + b.correct + ' right and ' + b.wrong + ' wrong out of ' + b.total + '.' });
+        if (b) out.push({ tone: b.marks > 0 ? 'good' : 'warn', title: 'Bonus round: ' + (b.marks > 0 ? '+' : '') + b.marks + ' marks', text: 'You opened the bonus questions and got ' + b.correct + ' right and ' + b.wrong + ' wrong out of ' + b.total + '.' });
       } else if (T.skipped === 0 && attempt.remainingSec > 240) {
-        out.push({ tone: 'warn', icon: '🎁', title: 'You could have opened the bonus round', text: 'All questions were answered with ' + BMT.fmtDur(attempt.remainingSec) + ' still on the clock. That was up to ' + attempt.bonus.length * 3 + ' more marks on offer.' });
+        out.push({ tone: 'warn', title: 'You could have opened the bonus round', text: 'All questions were answered with ' + BMT.fmtDur(attempt.remainingSec) + ' still on the clock. That was up to ' + attempt.bonus.length * 3 + ' more marks on offer.' });
       } else if (T.accuracy < 70) {
-        out.push({ tone: '', icon: '🎁', title: 'Do not chase the bonus round yet', text: 'To open it you must answer every question, including the ones you would rather skip. At ' + T.accuracy + '% accuracy, forcing answers would cost more than the bonus gives. Build accuracy first; the bonus is for later mocks.' });
+        out.push({ tone: '', title: 'Do not chase the bonus round yet', text: 'To open it you must answer every question, including the ones you would rather skip. At ' + T.accuracy + '% accuracy, forcing answers would cost more than the bonus gives. Build accuracy first; the bonus is for later mocks.' });
       }
     }
     return out;
@@ -508,6 +506,7 @@
       ]));
     });
     body.appendChild(el('div', { class: 'solution' }, [el('h4', { text: 'Solution' }), el('div', { rich: q.sol })]));
+    body.appendChild(BMT.reportLink(mock.id, r.id));
 
     if (r.result !== 'correct') {
       var key = mock.id + ':' + r.id;

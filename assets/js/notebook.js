@@ -56,7 +56,6 @@
 
     if (!entries.length) {
       wrap.appendChild(el('div', { class: 'card empty' }, [
-        el('div', { class: 'big', text: '📓' }),
         el('h2', { text: 'Your notebook is empty' }),
         el('p', { class: 'muted', text: 'Finish a mock test and your mistakes will be collected here, ready to revise.' }),
         el('a', { class: 'btn btn-primary btn-lg', href: 'test.html?mock=mock-1', text: 'Start Mock Test 1' })
@@ -137,7 +136,7 @@
         el('div', { class: 'hero-cta', style: 'margin-bottom:0' }, [
           el('button', {
             class: 'btn btn-primary', type: 'button', id: 'reviseBtn', disabled: !pool.length,
-            text: pool.length ? 'Start a revision round (' + Math.min(15, pool.length) + ' questions)' : 'Nothing left to revise 🎉',
+            text: pool.length ? 'Start a revision round (' + Math.min(15, pool.length) + ' questions)' : 'Nothing left to revise',
             onclick: function () { startRound(pool); }
           })
         ]),
@@ -217,6 +216,7 @@
 
       after.appendChild(el('p', { class: 'note ' + (right ? 'info' : 'bad'), style: 'margin-top:12px', text: right ? 'Right this time. If you solved it properly and did not just remember the option, mark it as mastered.' : (i === null ? 'No problem. Read the solution, then try it again tomorrow without looking.' : 'Not yet. Read the solution, then try it again tomorrow without looking.') }));
       after.appendChild(el('div', { class: 'solution' }, [el('h4', { text: 'Solution' }), el('div', { rich: q.sol })]));
+      after.appendChild(BMT.reportLink(x.e.mockId, x.e.qid));
 
       var chipBox = el('div', { class: 'reasons' });
       BMT.REASONS.forEach(function (reason) {
@@ -264,7 +264,6 @@
       var wrap = el('div', { class: 'wrap revise-card', style: 'padding-top:26px' });
       if (pos >= queue.length) {
         wrap.appendChild(el('div', { class: 'card empty' }, [
-          el('div', { class: 'big', text: right === queue.length ? '🏆' : '💪' }),
           el('h2', { text: 'Round done: ' + right + ' of ' + queue.length + ' right' }),
           el('p', { class: 'muted', text: 'The ones you missed stay in your notebook. Come back to them tomorrow: the gap between attempts is what makes them stick.' }),
           el('div', { class: 'hero-cta', style: 'justify-content:center' }, [

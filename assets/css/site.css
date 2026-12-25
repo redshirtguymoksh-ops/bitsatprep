@@ -459,6 +459,10 @@ button.ropt:hover { border-color: var(--edge); }
 .reasons { display: flex; flex-wrap: wrap; gap: 7px; }
 .reason { font: inherit; font-size: .84rem; font-weight: 700; padding: 6px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); cursor: pointer; color: var(--ink-2); }
 .reason.active { background: var(--bad-fill); border-color: var(--bad); color: #fff; }
+.report-q { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 12px; }
+.linklike { font: inherit; background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.linklike:hover { color: var(--ink); }
+.insight .ico.num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font: 800 .88rem/1 var(--font-head); background: var(--brand-soft); color: var(--brand); margin-top: 1px; }
 .why textarea { width: 100%; margin-top: 9px; font: inherit; font-size: .93rem; padding: 9px 11px; border: 1.5px solid var(--line); border-radius: 9px; min-height: 58px; resize: vertical; background: var(--surface); color: var(--ink); }
 .ai-box { margin-top: 12px; background: var(--brand-soft); border: 1px solid var(--brand-line); border-radius: var(--radius-sm); padding: 13px 15px; font-size: .95rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 
