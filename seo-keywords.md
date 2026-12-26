@@ -87,3 +87,11 @@ Not targeted, on purpose: "bitsat kitne log dete hai" (applicant numbers are not
 
 Still open: "how to crack bitsat in 1 / 2 / 3 months, 15 days" (study plan and preparation pages; both changed recently, revisit after 28 Dec); "bitsat ki taiyari kaise kare", "bitsat ka form kaise bhare" (Hindi phrasing).
 
+## Added on 26 Dec 2026 (Google autocomplete, India, 18 seed phrases)
+
+| Group | Phrases students type | Page |
+|---|---|---|
+| Subject mock tests | bitsat physics mock test · bitsat chemistry mock test · bitsat english mock test · bitsat logical reasoning mock test · bitsat chapter wise mock test · bitsat chapter wise test | `bitsat-physics-mock-test.html`, `bitsat-chemistry-mock-test.html`, `bitsat-maths-mock-test.html`, `bitsat-english-and-logical-reasoning-mock-test.html` |
+| PDF | bitsat mock test pdf · bitsat mock test pdf with answers · bitsat practice papers pdf · bitsat practice papers with solutions · bitsat mock test with solutions | `bitsat-mock-test-pdf.html` and the PDF file |
+
+Seen the same day, no page yet: how many mock tests before bitsat · best free mock test for bitsat · best site for bitsat mock test · bitsat mock test with bonus questions · bitsat mock test 2027 · bitsat mock test by bits pilani · bitsat physics formula sheet · bitsat maths formula sheet. Brand searches we cannot win and should not chase: mathongo, phodu club, pw, allen, mockers.

@@ -24,12 +24,13 @@ CONTENT = os.path.join(BASE, 'content')
 SITE = 'https://bitsatprep.com/'
 BROCHURE = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf'
 OFFICIAL = 'https://admissions.bits-pilani.ac.in/'
-TODAY_ISO, TODAY = '2026-12-17', '17 December 2026'
+PUBLISHED_ISO = '2026-12-17'
+TODAY_ISO, TODAY = '2026-12-26', '26 December 2026'
 SAMPLES_PER_SECTION = 2
 SECTION_MIN = {'physics': 42, 'chemistry': 42, 'english': 14, 'reasoning': 28, 'maths': 56}  # 180 x share of 130
 
 tpl = open(os.path.join(ROOT, 'bitsat-syllabus.html'), encoding='utf-8').read()
-HEADER = re.search(r'<header class="site-header".*?</header>', tpl, re.S).group(0)
+HEADER = re.search(r'<header class="site-header".*?</header>', tpl, re.S).group(0).replace(' aria-current="page"', '').replace(' data-here', '')
 FOOTER = tpl[tpl.index('<footer class="site-footer">'):tpl.index('<script src="assets/js/core.js')]
 THEME = re.search(r'<script>\(function\(\)\{var t;.*?</script>', tpl).group(0)
 CSS_TAG = re.search(r'assets/css/site\.css\?v=[0-9a-z]+', tpl).group(0)
@@ -109,6 +110,7 @@ def build(n, total):
     modes = [('physics', 'Physics', 30), ('chemistry', 'Chemistry', 30), ('part3', 'English + Logical Reasoning', 30), ('maths', 'Maths', 40)]
     mins = {'physics': 42, 'chemistry': 42, 'part3': 42, 'maths': 56}
     sectionals = ''.join('<a class="btn btn-ghost btn-sm" href="%s&amp;mode=%s">%s · %d Q · %d min</a> ' % (start, m, lab, c, mins[m]) for m, lab, c in modes)
+    pdf_line = ('\n    <p>Prefer paper? This paper is also a printable file: <a href="bitsat-mock-test-pdf.html">BITSAT mock test PDF with answer key and solutions</a>.</p>' if n == 1 else '')
     others = ' · '.join('<a href="bitsat-mock-test-%d.html">BITSAT Mock Test %d</a>' % (i, i) for i in range(1, total + 1) if i != n)
 
     faq = [
@@ -137,7 +139,7 @@ def build(n, total):
          'name': strip(title), 'description': desc, 'inLanguage': 'en-IN', 'isAccessibleForFree': True,
          'learningResourceType': 'Practice test', 'educationalLevel': 'Class 12 / engineering entrance',
          'about': {'@type': 'Thing', 'name': 'BITSAT (BITS Admission Test)'}, 'timeRequired': 'PT3H',
-         'datePublished': TODAY_ISO, 'dateModified': TODAY_ISO, 'isPartOf': {'@id': SITE + '#website'},
+         'datePublished': PUBLISHED_ISO, 'dateModified': TODAY_ISO, 'isPartOf': {'@id': SITE + '#website'},
          'author': org, 'publisher': org, 'citation': [BROCHURE],
          'potentialAction': {'@type': 'StartAction', 'target': SITE + start, 'name': 'Start ' + name}},
         {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
@@ -217,6 +219,7 @@ def build(n, total):
     <h2 id="sections">Short on time? Take one section</h2>
     <p>Each section of this paper also runs as its own timed test, with time in proportion to the full paper.</p>
     <p class="sectionals">{sectionals}</p>
+    <p>All the section tests for one subject are on their own pages: <a href="bitsat-physics-mock-test.html">BITSAT Physics mock test</a> · <a href="bitsat-chemistry-mock-test.html">BITSAT Chemistry mock test</a> · <a href="bitsat-english-and-logical-reasoning-mock-test.html">BITSAT English and Logical Reasoning mock test</a> · <a href="bitsat-maths-mock-test.html">BITSAT Maths mock test</a>.</p>{pdf_line}
 
     <h2 id="after">What you get after you submit</h2>
     <ul>

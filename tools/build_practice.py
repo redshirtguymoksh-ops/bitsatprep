@@ -20,6 +20,16 @@ SUBJECTS = OrderedDict([("physics", "Physics"), ("chemistry", "Chemistry"), ("ma
                         ("english", "English Proficiency"), ("reasoning", "Logical Reasoning")])
 
 
+# The timed section-test page for each subject (tools/build_subject_pages.py)
+TIMED = {
+    "physics": ("bitsat-physics-mock-test.html", "Timed Physics mock test"),
+    "chemistry": ("bitsat-chemistry-mock-test.html", "Timed Chemistry mock test"),
+    "maths": ("bitsat-maths-mock-test.html", "Timed Maths mock test"),
+    "english": ("bitsat-english-and-logical-reasoning-mock-test.html", "Timed English + Logical Reasoning mock test"),
+    "reasoning": ("bitsat-english-and-logical-reasoning-mock-test.html", "Timed English + Logical Reasoning mock test"),
+}
+
+
 def slug(t):
     t = t.lower().replace("&", " and ")
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
@@ -51,7 +61,8 @@ def main():
         n = sum(topics[s].values())
         total += n
         out.append('    <h2 id="%s">%s <span class="muted small">%d questions</span></h2>' % (s, name, n))
-        out.append('    <p><a class="btn btn-ghost btn-sm" href="practice.html?s=%s">Practise all of %s</a></p>' % (s, html.escape(name)))
+        out.append('    <p><a class="btn btn-ghost btn-sm" href="practice.html?s=%s">Practise all of %s</a> <a class="btn btn-ghost btn-sm" href="%s">%s</a></p>'
+                   % (s, html.escape(name), TIMED[s][0], TIMED[s][1]))
         out.append('    <ul class="topic-list">')
         for t, c in sorted(topics[s].items(), key=lambda kv: kv[0].lower()):
             out.append('      <li><a href="practice.html?s=%s&amp;t=%s">%s</a> <span class="muted small">%d</span></li>'
