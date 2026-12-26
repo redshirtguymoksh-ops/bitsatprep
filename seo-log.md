@@ -46,7 +46,7 @@ Positions come from Google Search Console (Queries tab, last 7 days). Position 1
 | bitsat test series | home | – → – → – → – → 4 | – | – | – | – | 92.0 |
 | what is a good score in bitsat | bitsat-cutoff.html | – → – → – → – → 2 | – | – | – | – | 35.0 |
 
-Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". On 20 Dec 2026 it listed 53; the top ten were read, and four chased searches fell outside the list. On 21, 22 and 24 Dec 2026 no positions were read (Search Console not read those days), so the table has no column for them. On 23 Dec 2026 it listed 93 searches (15–21 Dec); all 93 were read, and five new searches were added at the bottom. On 25 Dec 2026 it listed 85 (17–23 Dec); all 85 were read, and four new searches were added at the bottom. "Not listed" means the search did not appear at all in those days. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
+Search Console listed 32 searches in all on 18 Dec 2026; these are the top ten by appearances; the other 22 were not read that day. On 19 Dec 2026 it listed 41; again only the top ten by appearances were read, so two chased searches fell outside the list and are marked "not read". On 20 Dec 2026 it listed 53; the top ten were read, and four chased searches fell outside the list. On 21, 22, 24 and 26 Dec 2026 no positions were read (Search Console not read those days), so the table has no column for them. On 23 Dec 2026 it listed 93 searches (15–21 Dec); all 93 were read, and five new searches were added at the bottom. On 25 Dec 2026 it listed 85 (17–23 Dec); all 85 were read, and four new searches were added at the bottom. "Not listed" means the search did not appear at all in those days. Also wanted, position not read yet: "bitsat mock test no login", "bitsat mock test with analysis", "bitsat topic wise questions".
 
 ## Daily numbers
 
@@ -62,12 +62,15 @@ Search Console, "7 days" view, all pages. Counter columns stay "n/a" until the v
 | 23 Dec 2026 | 15–21 Dec 2026 | 6 | 517 | 31.0 | 0 on 22 Dec (no visits at all that day). 20–23 Dec together: 2 visits to /test.html (mock-1, and mock-1 maths) | 0 visits on 22 Dec; 9 visits 20–23 Dec; 49 in the last week |
 | 24 Dec 2026 | not read | not read | not read | not read | not read | not read |
 | 25 Dec 2026 | 17–23 Dec 2026 | 4 | 435 | 30.0 | 0 on 24 Dec (no visit to /test.html that day). Last week together: 2 "Mock started: mock-1 full", 4 visits to /test.html | 4 visits on 24 Dec; 56 in the last week (may include the owner) |
+| 26 Dec 2026 | not read | not read | not read | not read | not read | not read |
 
 On 21 Dec 2026 nothing was read: the Chrome extension was not connected, and the app's own browser asked for a Google sign-in, which the session never does.
 
 On 22 Dec 2026 nothing was read again: the Chrome extension was not connected (tried twice). The public BITS admissions site was read in the app's own browser instead (no sign-in needed).
 
 On 24 Dec 2026 nothing was read: the Chrome extension was not connected (tried several times over the session). The public BITS admissions site was read in the app's own browser instead (no sign-in needed).
+
+On 26 Dec 2026 nothing was read: the Chrome extension was not connected (tried three times). The public BITS admissions site was read in the app's own browser instead (no sign-in needed).
 
 On 25 Dec 2026 the daily chart showed about 95 appearances a day on 18–20 Dec, then about 20 to 30 a day on 21–23 Dec. The reason is not known. Watch whether it recovers.
 
@@ -102,13 +105,14 @@ One line per change. A page changed in the last 7 days is left alone unless it h
 | 25 Dec 2026 | bitsat-2027-dates.html; one sentence in llms.txt | Status box, dates table and two FAQ answers (and their FAQ data) now quote the new official notice read on 25 Dec: "Application form will be live by 28-DEC-2026 (tentative)". The status box also says the last date to apply is not published yet | The page said no new date had been given, which was now wrong (fixing a mistake, so the 7-day rule does not apply). It is first for five entrance exam and registration searches |
 | 25 Dec 2026 | analysis, practice, mistake notebook, test screen (scripts and styles only); every page's version tags | Findings numbered instead of emoji icons; question previews show readable maths; a "Report a mistake in this question" button under every solution (sends an anonymous "Question reported: mock question reason" event to GoatCounter); emojis removed from empty screens. No page text or search data changed | Owner asked for a more professional, serious site |
 | 25 Dec 2026 | analysis (script only); version tag on home, study plan, mentorship, practice | After a full mock, one block: how many of the 50 official 2026-27 options closed at or below that score, and the next one up. No page text changed | Competitor study (competitors.md): two ranking sites offer a campus predictor |
+| 26 Dec 2026 | bitsat-english-and-logical-reasoning.html | The "How current is this?" note no longer quotes a form date. It says the 2027 brochure was not out on 26 Dec and links to the dates page with clearer link words. Updated date and sitemap lastmod moved to 26 Dec | The note still said the form would open by 23 December, which was wrong (fixing a mistake, so the 7-day rule does not apply). Form dates now live only on the dates page, so this note cannot go stale the same way |
 
 ## Ideas waiting
 
 Pick from the top unless the numbers point somewhere better.
 
 1. bitsat-cutoff.html has the most appearances (66) and no clicks. Read on 19 Dec: it is already on the first page for "bits cutoff 2026" (8.8) and "bitsat 2026 cutoff" (6.5), but each has only 2 to 6 appearances, too few to judge the title. Look again when a search has 20 or more appearances. It also shows for old years ("bitsat 2020 cutoff", position 90), which the page does not cover; do not add old years unless BITS still publishes them officially.
-2. bitsat-2027-dates.html: FIRST THING on the next run, open the official BITS admissions pages (index.html and FD/FD.html) and check whether the application form is live, and whether 2027 exam dates, fees or the brochure are out. Update the status box, table and FAQ to match (this counts as fixing a mistake, so the 7-day rule does not block it). Checked 25 Dec 2026: the notice read "Application form will be live by 28-DEC-2026 (tentative)", the Apply/Login item said "This link will be active soon", and the brochure page still showed BITSAT-2026. The page now says so. bitsat-english-and-logical-reasoning.html also has a note, dated 22 December, that quotes the old 23 December date; update it (in tools/build_guides.py) when the form or brochure is out. Once the 2027 brochure is out, the syllabus, pattern and eligibility pages need checking against it too.
+2. bitsat-2027-dates.html: FIRST THING on the next run, open the official BITS admissions pages (index.html and FD/FD.html) and check whether the application form is live, and whether 2027 exam dates, fees or the brochure are out. Update the status box, table and FAQ to match (this counts as fixing a mistake, so the 7-day rule does not block it). Checked 26 Dec 2026: no change since 25 Dec. The notice read "Application form will be live by 28-DEC-2026 (tentative)", the Apply/Login item said "This link will be active soon", and the brochure page still showed BITSAT-2026. The page says so. Once the 2027 brochure is out, the syllabus, pattern and eligibility pages need checking against it too.
 3. Home page: check the title and description lead with "free", "no login" and "analysis".
 4. Link the five mock pages from the other guides where a guide tells the reader to take a mock (done for the preparation guide on 19 Dec and how-to-analyse-a-mock-test.html on 21 Dec; bitsat-study-plan.html remains).
 5. "bitsat syllabus 2027" has 16 appearances (23 Dec) at position 88. Check the syllabus page answers it in the first two lines, from the official brochure only.
@@ -123,4 +127,4 @@ These help more than page edits. The daily session reminds him of one, and never
 - Put the site link in the YouTube video description and the pinned comment.
 - Set up Bing Webmaster Tools.
 
-Last reminder given: 25 Dec 2026, Bing Webmaster Tools. Pick a different one next time.
+Last reminder given: 26 Dec 2026, the site link in the YouTube description and pinned comment. Pick a different one next time.

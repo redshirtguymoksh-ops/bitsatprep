@@ -37,11 +37,11 @@ def strip(s):
     return html.unescape(re.sub(r'<[^>]+>', '', s))
 
 
-def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt):
+def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt, published=None):
     url = SITE + slug
     article = {
         '@context': 'https://schema.org', '@type': 'Article', 'headline': strip(title), 'description': desc,
-        'datePublished': TODAY_ISO, 'dateModified': TODAY_ISO, 'inLanguage': 'en-IN',
+        'datePublished': published or TODAY_ISO, 'dateModified': TODAY_ISO, 'inLanguage': 'en-IN',
         'author': {'@type': 'Organization', '@id': SITE + '#org', 'name': 'BitsatPrep', 'url': SITE + 'about.html'},
         'publisher': {'@type': 'Organization', '@id': SITE + '#org', 'name': 'BitsatPrep',
                       'logo': {'@type': 'ImageObject', 'url': SITE + 'assets/logo.png', 'width': 512, 'height': 512}},
@@ -484,10 +484,10 @@ page(
 
 # ------------------------------------------------------------------ English and Logical Reasoning (added 22 Dec 2026)
 # Facts: BITSAT-2026 brochure (pattern, Annexure-1 syllabus units, bonus questions). Advice is labelled as advice.
-TODAY_ISO, TODAY = '2026-12-22', '22 December 2026'
+TODAY_ISO, TODAY = '2026-12-26', '26 December 2026'  # page first published 22 Dec 2026
 P = 'practice.html?s='
 def tl(s, t, name): return f'<a href="{P}{s}&amp;t={t}">{name}</a>'
-STATUS_22 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. BITS Pilani has not yet published the BITSAT-2027 brochure; its admissions site says the 2027 application form will be live by 23 December 2026 (tentative). Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one. Confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> once the 2027 brochure is out. <a href="bitsat-2027-dates.html">2027 dates as they are announced</a>.</p>'''
+STATUS_22 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. BITS Pilani had not yet published the BITSAT-2027 brochure on that day. Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one. Confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> once the 2027 brochure is out. For the application form and exam dates, see <a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a>.</p>'''
 page(
     'bitsat-english-and-logical-reasoning.html',
     'BITSAT English and Logical Reasoning: Syllabus, Questions & Tips',
@@ -558,6 +558,7 @@ page(
     ],
     [BROCHURE],
     '<a href="bitsat-syllabus.html">full BITSAT syllabus</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="practice.html">topic-wise practice</a>',
+    published='2026-12-22',
 )
 
 
