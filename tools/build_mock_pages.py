@@ -22,7 +22,7 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.join(BASE, 'public')
 CONTENT = os.path.join(BASE, 'content')
 SITE = 'https://bitsatprep.com/'
-BROCHURE = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf'
+BROCHURE = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2027_Brochure.pdf'
 OFFICIAL = 'https://admissions.bits-pilani.ac.in/'
 PUBLISHED_ISO = '2026-12-17'
 TODAY_ISO, TODAY = '2026-12-26', '26 December 2026'
@@ -196,7 +196,7 @@ def build(n, total):
 
     <h2 id="paper">The paper at a glance</h2>
     {table(['Section', 'Questions', 'Marks', 'Topics covered', 'Easy / medium / hard'], sec_rows, num=(1, 2, 3, 4))}
-    <p class="small muted">The section sizes and the marking are from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest one BITS Pilani has published (checked on {TODAY}). The easy, medium and hard labels are this site's own. Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
+    <p class="small muted">The section sizes and the marking are from the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, the latest one BITS Pilani has published (checked on 1 January 2027). The easy, medium and hard labels are this site's own. Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
 
     <h2 id="topics">Topics in this paper</h2>
 {chr(10).join('    ' + t for t in topic_blocks)}

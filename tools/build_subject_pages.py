@@ -14,7 +14,7 @@ those searches.
 
 Every number on a page is counted from content/mock-N/, so it cannot disagree
 with the tests. Pattern facts (questions and marks per part, no time limit per
-part) are from the BITSAT-2026 brochure. Advice is labelled as advice. Sample
+part) are from the BITSAT-2027 brochure. Advice is labelled as advice. Sample
 questions are shown WITHOUT answers, and are different from the ones on the
 bitsat-mock-test-N.html pages.
 
@@ -128,9 +128,9 @@ def build(sub, mocks, total_main):
         ('Is the BITSAT %s mock test free?' % name,
          'Yes. All %s %s tests, the analysis, the worked solutions and the mistake notebook are free. There is no login, no phone number and no paid plan.' % (five, name)),
         ('How many %s questions are there in BITSAT?' % name,
-         ('BITSAT has 10 English Proficiency questions and 20 Logical Reasoning questions, 30 of the 130 questions in the paper. Each right answer is +3 and each wrong answer is −1, so the two parts carry 90 of the 390 marks. This is from the BITSAT-2026 brochure, the latest one BITS Pilani has published.'
+         ('BITSAT has 10 English Proficiency questions and 20 Logical Reasoning questions, 30 of the 130 questions in the paper. Each right answer is +3 and each wrong answer is −1, so the two parts carry 90 of the 390 marks. This is from the BITSAT-2027 brochure, the latest one BITS Pilani has published.'
           if sub['mode'] == 'part3' else
-          'BITSAT has %d %s questions out of 130. Each right answer is +3 and each wrong answer is −1, so %s carries %d of the 390 marks. This is from the BITSAT-2026 brochure, the latest one BITS Pilani has published.' % (per_test, full_name, full_name, marks))),
+          'BITSAT has %d %s questions out of 130. Each right answer is +3 and each wrong answer is −1, so %s carries %d of the 390 marks. This is from the BITSAT-2027 brochure, the latest one BITS Pilani has published.' % (per_test, full_name, full_name, marks))),
         ('How much time should I give %s in BITSAT?' % name,
          'BITSAT has no time limit for each part. You get 3 hours for all 130 questions and can move between parts. By its share of the questions, %s gets about %d of the 180 minutes, which is the time limit on these tests. Treat that as a starting point, not a rule: if this is your strong part, finishing it faster leaves more time for %s.' % (name, minutes, sub['strong'])),
         ('Are these real BITSAT %s questions?' % name,
@@ -217,7 +217,7 @@ def build(sub, mocks, total_main):
     <h2 id="real">{e(name)} in the real BITSAT</h2>
     <p>{real} A right answer is +3 and a wrong answer is −1.</p>
     <p>BITSAT has <b>no time limit for each part</b>. You get 3 hours for the whole paper and can move between parts. The {minutes} minutes here is this part's share of the 3 hours by number of questions ({per_test} ÷ 130 × 180, rounded up). It trains the pace the real paper needs: about 83 seconds a question.{guide}</p>
-    <p class="small muted">Source: the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest one BITS Pilani has published (checked on {TODAY}). Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
+    <p class="small muted">Source: the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, the latest one BITS Pilani has published (checked on 1 January 2027). Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
 
     <h2 id="topics">Topics these tests cover</h2>
     <p>The {all_q} questions come from {n_topics} topics. The number after each topic is how many of the {all_q} questions are on it. Open a topic to practise it on its own, with no timer.</p>

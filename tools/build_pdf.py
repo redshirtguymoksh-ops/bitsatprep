@@ -218,7 +218,7 @@ def landing(cfg, pages, size):
         ('Is this a real or previous year BITSAT paper?',
          'No. Every question is original, written for this site on the BITSAT syllabus and pattern. BITS Pilani does not publish its papers. See <a href="bitsat-previous-year-papers.html">BITSAT previous year papers</a> for what exists.'),
         ('Is there an official BITSAT question paper PDF?',
-         'No. BITS Pilani does not release BITSAT papers. The BITSAT-2026 brochure says questions are picked at random from a large question bank and different candidates get different question sets. Any BITSAT question paper PDF online is a memory-based reconstruction or, like this one, an original practice paper.'),
+         'No. BITS Pilani does not release BITSAT papers. The BITSAT-2027 brochure says questions are picked at random from a large question bank and different candidates get different question sets. Any BITSAT question paper PDF online is a memory-based reconstruction or, like this one, an original practice paper.'),
         ('Should I take the mock test on paper or online?',
          'BITSAT itself is a computer-based test, so most of your practice should be on a screen. A printed paper is useful for a first attempt, when you have no laptop or data, or to rest your eyes. The online version of the same paper adds the timer, your time on every question and a list of weak topics.'),
         ('Can I share this PDF with friends or in a study group?',
@@ -290,7 +290,7 @@ def landing(cfg, pages, size):
 
     <h2 id="inside">What is in the PDF</h2>
     {M.table(['Part', 'What it has', 'Marks'], rows, num=(2,))}
-    <p class="small muted">The parts, the number of questions and the +3/−1 marking follow the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest one BITS Pilani has published (checked on {TODAY}). The questions are original and are not past BITSAT questions. Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
+    <p class="small muted">The parts, the number of questions and the +3/−1 marking follow the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, the latest one BITS Pilani has published (checked on 1 January 2027). The questions are original and are not past BITSAT questions. Full detail: <a href="bitsat-exam-pattern.html">BITSAT exam pattern and marking scheme</a>.</p>
 
     <h2 id="how">How to take a BITSAT mock test on paper</h2>
     <ol>

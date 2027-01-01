@@ -2,8 +2,9 @@
 """Builds the fact pages added on 16 Dec 2026 (eligibility, previous year papers,
 BITSAT vs JEE Main, what is BITSAT) into public/.
 
-Every fact comes from one of two official documents, read on 16 Dec 2026:
-  - BITSAT-2026 brochure (BITS Pilani), pages 2-18
+Every fact comes from one of two official documents:
+  - BITSAT-2027 brochure (BITS Pilani, 44 pages): pages 3-20 and the Annexure-I unit
+    names read on 1 Jan 2027, and compared with the BITSAT-2026 brochure (39 pages)
   - JEE (Main) 2027 Information Bulletin (NTA)
 The header and footer are copied from public/bitsat-syllabus.html so the pages
 stay in step with the rest of the site. The FAQ on each page and its FAQPage
@@ -15,13 +16,15 @@ import html, json, os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public')
 SITE = 'https://bitsatprep.com/'
-BROCHURE = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf'
+BROCHURE = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2027_Brochure.pdf'
+BROCHURE_26 = 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf'
+SITE_CHECK = '16 December 2026'  # when the BITSAT section of the admissions site was last read
 OFFICIAL = 'https://admissions.bits-pilani.ac.in/'
 JEE_BULLETIN = 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf'
-TODAY_ISO, TODAY = '2026-12-16', '16 December 2026'
+TODAY_ISO, TODAY = '2027-01-01', '1 January 2027'
 
 tpl = open(os.path.join(ROOT, 'bitsat-syllabus.html'), encoding='utf-8').read()
-HEADER = re.search(r'<header class="site-header".*?</header>', tpl, re.S).group(0)
+HEADER = re.search(r'<header class="site-header".*?</header>', tpl, re.S).group(0).replace(' aria-current="page"', '')
 FOOTER = tpl[tpl.index('<footer class="site-footer">'):]
 THEME = re.search(r'<script>\(function\(\)\{var t;.*?</script>', tpl).group(0)
 CSS_TAG = re.search(r'assets/css/site\.css\?v=[0-9a-z]+', tpl).group(0)
@@ -39,6 +42,8 @@ def strip(s):
 
 def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt, published=None):
     url = SITE + slug
+    # mark this page in the Guides menu, if it is listed there
+    header = HEADER.replace('<a href="%s">' % slug, '<a href="%s" aria-current="page">' % slug, 1)
     article = {
         '@context': 'https://schema.org', '@type': 'Article', 'headline': strip(title), 'description': desc,
         'datePublished': published or TODAY_ISO, 'dateModified': TODAY_ISO, 'inLanguage': 'en-IN',
@@ -90,7 +95,7 @@ def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt,
 </head>
 <body>
 
-{HEADER}
+{header}
 
 <main class="article">
   <article class="wrap narrow">
@@ -110,7 +115,7 @@ def page(slug, title, desc, og_title, og_desc, h1, crumb, body, faq, cites, nxt,
     print('built', slug, len(out))
 
 
-STATUS = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. BITS Pilani had not yet published the BITSAT-2027 brochure; its admissions site said the 2027 application would begin in December 2026. Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one. Rules usually carry over, but confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> before you apply.</p>'''
+STATUS = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY} against the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, which BITS Pilani has now published. Everything below is from that brochure unless a line says otherwise. BITS marks its dates tentative, so confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> before you apply. Full calendar: <a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a>.</p>'''
 
 
 def cta(h, p):
@@ -129,22 +134,22 @@ page(
     '75% aggregate in Physics, Chemistry and Maths, 60% in each, and the class 12 year rule. From the official brochure, with worked examples.',
     'BITSAT eligibility criteria: who can apply in 2027',
     'BITSAT eligibility',
-    f'''    <p class="lead">To get admission through BITSAT you need <b>75% aggregate in Physics, Chemistry and Mathematics</b> in class 12, with <b>at least 60% in each</b> of the three. You must be taking class 12 in the exam year or have passed it the year before. Your class 12 marks only decide whether you are eligible. The merit list is made from your BITSAT score alone.</p>
+    f'''    <p class="lead">To get admission through BITSAT you need <b>75% aggregate in Physics, Chemistry and Mathematics</b> in class 12, with <b>at least 60% in each</b> of the three. For BITSAT-2027 you must be taking class 12 in 2027 or have passed it in 2026. Your class 12 marks only decide whether you are eligible. The merit list is made from your BITSAT score alone.</p>
     {STATUS}
 
     <h2 id="summary">BITSAT eligibility at a glance</h2>
-    {table(['Rule', 'What the BITSAT-2026 brochure says'], [
-        ['Class 12', 'Passed under the 10+2 system from a recognised Central or State board, or an equivalent qualification'],
-        ['Subjects', 'At least five subjects: Physics, Chemistry, Mathematics, one language and one more subject'],
-        ['Aggregate marks', '75% aggregate in Physics, Chemistry and Mathematics'],
-        ['Marks in each subject', 'At least 60% in each of Physics, Chemistry and Mathematics'],
+    {table(['Rule', 'What the BITSAT-2027 brochure says'], [
+        ['Class 12', 'Passed class 12 (10+2) from a recognised Central or State board, or equivalent'],
+        ['Subjects', 'At least five subjects: Physics, Chemistry, Mathematics or Biology, one language and one more subject'],
+        ['Aggregate marks', '75% aggregate in Physics, Chemistry and Mathematics (or Biology)'],
+        ['Marks in each subject', 'At least 60% in each of the three subjects'],
         ['Theory and practical', 'Both count when the percentages are worked out'],
-        ['Year of class 12', 'Appearing in the exam year, or passed the year before. Earlier pass-outs are not eligible'],
-        ['Attempts', 'At most two in the same year: Session 1 and Session 2. The higher score counts'],
+        ['Year of class 12', 'Appearing in 2027, or passed in 2026. Passed in 2025 or earlier: not eligible'],
+        ['Attempts', 'At most two in BITSAT-2027: Session 1 and Session 2. The higher score counts'],
         ['Age limit', 'The eligibility section does not mention one'],
         ['Merit list', 'Made from the BITSAT score only, for candidates who meet the class 12 rule'],
     ])}
-    <p class="small muted">Source: BITSAT-2026 brochure, section 3 "Eligibility Criteria" and section 5 "Details of BITSAT-2026" (pages 4 to 6).</p>
+    <p class="small muted">Source: BITSAT-2027 brochure, section 2 "Eligibility Criteria" and section 4 "Details of BITSAT-2027" (pages 5 to 7).</p>
 
     <h2 id="marks">The 75% and 60% rule, with examples</h2>
     <p>There are two checks, and you must pass both. The 75% is on Physics, Chemistry and Mathematics together. It is not your overall class 12 percentage, so English and your fifth subject do not enter this number.</p>
@@ -160,14 +165,14 @@ page(
     <p>The examples assume each subject is marked out of 100. If your board uses a different total, work out the percentage on your board's totals.</p>
 
     <h2 id="year">Which class 12 year is allowed? (droppers)</h2>
-    <p>For BITSAT-2026 the brochure allowed two groups: students appearing for class 12 in 2026, and students who passed class 12 in 2025. Students who passed in 2024 or earlier were not eligible.</p>
-    {table(['When you passed class 12', 'BITSAT-2026 (official)', 'BITSAT-2027 if the rule is unchanged'], [
-        ['Appearing in the exam year', 'Eligible (class 12 in 2026)', 'Eligible (class 12 in 2027)'],
-        ['Passed one year before', 'Eligible (passed in 2025)', 'Eligible (passed in 2026)'],
-        ['Passed two or more years before', 'Not eligible (2024 or earlier)', 'Not eligible (2025 or earlier)'],
+    <p>The BITSAT-2027 brochure allows two groups: students appearing for class 12 in 2027, and students who passed class 12 in 2026. It says students who passed in 2025 or earlier are not eligible.</p>
+    {table(['When you passed class 12', 'BITSAT-2027 (official)', 'Last year: BITSAT-2026'], [
+        ['Appearing in the exam year', '<b>Eligible</b> (class 12 in 2027)', 'Eligible (class 12 in 2026)'],
+        ['Passed one year before', '<b>Eligible</b> (passed in 2026)', 'Eligible (passed in 2025)'],
+        ['Passed two or more years before', '<b>Not eligible</b> (2025 or earlier)', 'Not eligible (2024 or earlier)'],
     ])}
-    <p>So one drop year is allowed. Two are not. The last column is our reading of last year's rule, not an announcement: wait for the 2027 brochure to confirm it.</p>
-    <p><b>Improvement exams.</b> A student who has passed class 12 may reappear for improvement in specific subjects, as long as the result is available by the deadline BITS sets for submitting marks. If you took class 12 more than once, only your latest performance is considered, and your "Pass" status must stay unchanged.</p>
+    <p>So one drop year is allowed. Two are not. The rule is the same as last year, moved forward by one year.</p>
+    <p><b>Improvement exams.</b> A student who passed class 12 in 2026 may reappear for improvement in specific subjects or in all subjects, through the same board, as long as the results are available by the deadline for submitting marks (the eligibility section gives 12 June 2027). If you took class 12 more than once, only your latest performance is considered, and your "Pass" status must stay unchanged.</p>
 
     <h2 id="programme">Subjects needed for each programme</h2>
     {table(['Programme', 'Class 12 subjects', 'Marks rule'], [
@@ -179,7 +184,7 @@ page(
 
     <h2 id="not">Who cannot apply</h2>
     <ul>
-      <li>Students who passed class 12 two or more years before the exam year.</li>
+      <li>Students who passed class 12 in 2025 or earlier.</li>
       <li>Students already enrolled in any programme at a BITS campus.</li>
       <li>Students who miss either marks check: 75% aggregate, or 60% in any one of the three subjects.</li>
     </ul>
@@ -187,22 +192,24 @@ page(
     <h2 id="merit">Do class 12 marks affect your rank?</h2>
     <p>No. The brochure says admissions are made purely on merit, and the merit position is based on the BITSAT score. Class 12 marks are a gate you must pass, not part of the score.</p>
     <p>If two candidates have the same BITSAT score, the tie is broken in this order: higher Mathematics score (Biology for PCB candidates), then Physics, then Chemistry.</p>
-    <p><b>Board toppers.</b> The 2026 brochure also offered direct admission to first-rank students of State and Central boards, to the programme of their choice, whatever their BITSAT score.</p>
+    <p><b>Board toppers.</b> The 2026 brochure offered direct admission to first-rank students of State and Central boards. The main text of the BITSAT-2027 brochure (pages 3 to 20) has no such section, so do not count on it: check the official admissions site.</p>
 
     {cta('Eligible? Then the score is what matters', 'Free full-length BITSAT mock: 130 questions · 3 hours · +3/−1 · bonus round · full analysis. No login.')}
     <p>See what score each programme needed last year: <a href="bitsat-cutoff.html">official BITSAT cutoffs and good score →</a></p>
 ''',
     [
-        ('Is 75% in class 12 compulsory for BITSAT?', 'Yes. The BITSAT-2026 brochure requires 75% aggregate in Physics, Chemistry and Mathematics (or Biology for B.Pharm.) in class 12, and at least 60% in each of the three subjects. The 75% is on these three subjects, not on your overall percentage.'),
-        ('Can droppers give BITSAT?', 'One-year droppers can. For BITSAT-2026, students who passed class 12 in 2025 were eligible, and students who passed in 2024 or earlier were not, so double droppers could not apply. If the rule is unchanged, BITSAT-2027 will be open to students who passed in 2026 or are appearing in 2027. Confirm in the 2027 brochure.'),
-        ('Is there an age limit for BITSAT?', 'The eligibility section of the BITSAT-2026 brochure does not mention an age limit. The limit is on the year you passed class 12: the exam year or the year before.'),
-        ('How many attempts are allowed in BITSAT?', 'In BITSAT-2026 a candidate could appear at most twice in the same year, once in Session 1 and once in Session 2. The higher of the two scores was used for admission. Because of the class 12 year rule, a student can take BITSAT in at most two years.'),
+        ('Is 75% in class 12 compulsory for BITSAT?', 'Yes. The BITSAT-2027 brochure requires 75% aggregate in Physics, Chemistry and Mathematics (or Biology, for candidates with PCB) in class 12, and at least 60% in each of the three subjects. The 75% is on these three subjects, not on your overall percentage.'),
+        ('Can droppers give BITSAT?', 'One-year droppers can. The BITSAT-2027 brochure says students appearing for class 12 in 2027, or who passed class 12 in 2026, are eligible. It says students who passed in 2025 or earlier are not eligible.'),
+        ('Can a second-year dropper give BITSAT 2027?', 'No. The BITSAT-2027 brochure says students who passed the class 12 examination in 2025 or earlier are not eligible to appear. Only students appearing for class 12 in 2027, or who passed it in 2026, can take BITSAT-2027.'),
+        ('Is there an age limit for BITSAT?', 'The eligibility section of the BITSAT-2027 brochure does not mention an age limit. The limit is on the year you passed class 12: 2027 or 2026 for BITSAT-2027.'),
+        ('How many attempts are allowed in BITSAT?', 'In BITSAT-2027 a candidate can appear at most twice: once in Session 1 (20 to 22 April 2027) and once in Session 2 (27 to 29 May 2027). The higher of the two scores is used for admission. Because of the class 12 year rule, a student can take BITSAT in at most two years.'),
         ('Can PCB students give BITSAT?', 'Yes, for B.Pharm., B.E. Environmental and Sustainability Engineering and M.Sc. Biological Sciences. They need 75% aggregate in Physics, Chemistry and Biology with 60% in each, and they answer Biology in place of Mathematics in the test.'),
         ('Are class 12 marks added to the BITSAT score?', 'No. Class 12 marks only decide eligibility. The merit list is made from the BITSAT score alone.'),
-        ('Can I get into BITS without BITSAT?', 'For the first-degree programmes at Pilani, Goa and Hyderabad, admission is through the BITSAT score. The BITSAT-2026 brochure lists one exception: first-rank students of State and Central boards were offered direct admission. International students have a separate route listed on the official site. BITS warns that no agent or third party can offer admission.'),
+        ('Can I get into BITS without BITSAT?', 'For the first-degree programmes at the Pilani, K K Birla Goa, Hyderabad and Amravati AI+ campuses, the BITSAT-2027 brochure says admission is based on the BITSAT-2027 score. The 2026 brochure offered direct admission to board toppers; the main text of the 2027 brochure does not mention it. International students have a separate route listed on the official site. BITS warns that no agent or third party can offer admission.'),
     ],
     [BROCHURE],
     '<a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="what-is-bitsat.html">what is BITSAT</a>',
+    published='2026-12-16',
 )
 
 # ------------------------------------------------------------------ previous year papers
@@ -215,7 +222,7 @@ page(
     'BITSAT previous year papers and PYQs: what exists, and what to practise',
     'BITSAT previous year papers',
     f'''    <p class="lead"><b>There is no single official BITSAT question paper for any year.</b> BITSAT is taken on a computer, and the official brochure says each candidate gets a different set of questions, picked at random from a large question bank. So a "BITSAT 2026 question paper PDF" is a memory-based reconstruction, not a paper released by BITS.</p>
-    <p class="note"><b>How we checked.</b> Read on {TODAY}: the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a> (the latest official one) and the BITSAT section of the <a href="{OFFICIAL}" rel="noopener">official admissions site</a>. That section linked to the brochure, the advertisement, the syllabus and the admission modality. We found no question papers and no answer keys there.</p>
+    <p class="note"><b>How we checked.</b> The <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, read on {TODAY}, and the BITSAT section of the <a href="{OFFICIAL}" rel="noopener">official admissions site</a>, read on {SITE_CHECK}. That section linked to the brochure, the advertisement, the syllabus and the admission modality. We found no question papers and no answer keys there.</p>
 
     <h2 id="official">What the official brochure says</h2>
     <ul>
@@ -261,21 +268,22 @@ page(
     {cta('Practise on the real pattern, free', '130 original questions · 3 hours · +3/−1 · 12 bonus questions · instant analysis and a mistake notebook. No login.')}
 ''',
     [
-        ('Does BITS Pilani release BITSAT previous year question papers?', f'No official paper exists. The BITSAT-2026 brochure says questions are picked at random from a large question bank and different candidates get different question sets. When we checked the official admissions site on {TODAY}, its BITSAT section had no question papers or answer keys.'),
+        ('Does BITS Pilani release BITSAT previous year question papers?', 'No official paper exists. The BITSAT-2027 brochure says questions are selected at random from a large question bank and different candidates get different question sets. When we checked the official admissions site on 16 December 2026, its BITSAT section had no question papers or answer keys.'),
         ('Where can I download the BITSAT question paper PDF?', 'Any BITSAT question paper PDF online is a memory-based reconstruction made by a coaching site or publisher, not a paper released by BITS. It can show you the style of questions, but its wording and answer key are not official.'),
         ('Are BITSAT questions repeated from previous years?', 'Not publicly verified. BITS says only that questions come from a large question bank. It does not publish how the bank is built or whether questions repeat across years, so do not plan your preparation around repeats.'),
-        ('Is there an official BITSAT mock test?', f'We did not find an official mock or sample test linked in the BITSAT section of the official admissions site on {TODAY}. Check admissions.bits-pilani.ac.in closer to the exam. The mock tests on BitsatPrep are independent practice tests, not official ones.'),
+        ('Is there an official BITSAT mock test?', 'We did not find an official mock or sample test linked in the BITSAT section of the official admissions site on 16 December 2026, and the BITSAT-2027 brochure does not mention one in its main text. Check admissions.bits-pilani.ac.in closer to the exam. The mock tests on BitsatPrep are independent practice tests, not official ones.'),
         ('Are JEE Main previous year papers enough for BITSAT?', 'They help for Physics, Chemistry and Mathematics, and they are official papers. But JEE Main has no English Proficiency or Logical Reasoning, which are 30 of the 130 BITSAT questions, and BITSAT gives about 83 seconds a question against about 144 in JEE Main. You still need full-length BITSAT-pattern practice.'),
         ('Can I get a BITSAT sample paper PDF from BitsatPrep?', 'Yes, one. BITSAT Mock Test 1 is a free PDF with an answer sheet, the answer key and worked solutions: <a href="bitsat-mock-test-pdf.html">BITSAT mock test PDF</a>. It is an original practice paper, not a past BITSAT paper. The other four papers run online, where the timer, the bonus round and the analysis do the marking for you.'),
     ],
     [BROCHURE, JEE_BULLETIN],
     '<a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="bitsat-preparation-strategy.html">how to prepare for BITSAT</a> · <a href="bitsat-study-plan.html">30 and 60-day study plan</a>',
+    published='2026-12-16',
 )
 
 # ------------------------------------------------------------------ BITSAT vs JEE Main
 vs_rows = [
     ['Conducted by', 'BITS Pilani', 'National Testing Agency (NTA)'],
-    ['Leads to', 'First-degree programmes at BITS Pilani: Pilani, Goa and Hyderabad campuses', 'NITs, IIITs, other centrally funded institutes; also the eligibility test for JEE Advanced'],
+    ['Leads to', 'First-degree programmes at BITS Pilani: Pilani, K K Birla Goa, Hyderabad and Amravati AI+ campuses', 'NITs, IIITs, other centrally funded institutes; also the eligibility test for JEE Advanced'],
     ['Questions', '<b>130</b>', '<b>75</b>'],
     ['Subjects', 'Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20, Mathematics 40', 'Mathematics 25, Physics 25, Chemistry 25'],
     ['Question type', 'All multiple choice, four options', '60 multiple choice + 15 numerical-answer (20 + 5 in each subject)'],
@@ -300,7 +308,7 @@ page(
     'BITSAT vs JEE Main: pattern, syllabus and difficulty compared',
     'BITSAT vs JEE Main',
     f'''    <p class="lead">BITSAT and JEE Main test the same class 11 and 12 Physics, Chemistry and Mathematics, but <b>BITSAT is a speed test: 130 questions in 3 hours against JEE Main's 75</b>. BITSAT also has English Proficiency and Logical Reasoning, which JEE Main does not. If you are preparing for JEE Main, you already have most of the syllabus. What you need to add is speed, and those two sections.</p>
-    <p class="note"><b>Sources.</b> BITSAT column: the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one on {TODAY} (the 2027 brochure was not yet out). JEE Main column: NTA's <a href="{JEE_BULLETIN}" rel="noopener">JEE (Main) 2027 Information Bulletin</a>, Paper 1 (B.E./B.Tech.).</p>
+    <p class="note"><b>Sources.</b> BITSAT column: the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, read on {TODAY}. JEE Main column: NTA's <a href="{JEE_BULLETIN}" rel="noopener">JEE (Main) 2027 Information Bulletin</a>, Paper 1 (B.E./B.Tech.).</p>
 
     <h2 id="table">BITSAT vs JEE Main at a glance</h2>
     {table(['', 'BITSAT', 'JEE Main (Paper 1)'], vs_rows)}
@@ -349,36 +357,37 @@ page(
     <h2 id="dates">The 2027 calendar</h2>
     {table(['Exam', 'Session 1', 'Session 2'], [
         ['JEE Main 2027 (official bulletin)', '20 to 24 and 28 January 2027', '2 to 7 April 2027'],
-        ['BITSAT 2027', 'Not announced', 'Not announced'],
+        ['BITSAT 2027 (official brochure, tentative)', '<b>20 to 22 April 2027</b>', '<b>27 to 29 May 2027</b>'],
         ['For reference: BITSAT 2026', '15 to 16 April 2026', '25 to 27 May 2026'],
     ])}
-    <p>JEE Main 2027 Session 2 ends on 7 April. Last year BITSAT Session 1 was on 15 to 16 April. If BITSAT 2027 keeps similar dates, you would have about a week after JEE Main to switch to BITSAT pace, so start timed BITSAT mocks earlier. This is last year's pattern, not a prediction. <a href="bitsat-2027-dates.html">BITSAT 2027 dates →</a></p>
+    <p>JEE Main 2027 Session 2 ends on 7 April, and BITSAT Session 1 starts on 20 April. That is 13 days to switch from JEE Main pace to BITSAT pace, which is too short to learn it from scratch, so start timed BITSAT practice before JEE Main, not after. <a href="bitsat-practice-test.html">A 20-minute BITSAT workout fits into a JEE week →</a> · <a href="bitsat-2027-dates.html">BITSAT 2027 dates →</a></p>
 
     {cta('Feel the difference in one sitting', 'Free BITSAT mock: 130 questions in 3 hours, +3/−1, English and Logical Reasoning, bonus round. Full analysis. No login.')}
 ''',
     [
         ('Is BITSAT harder than JEE Main?', 'There is no official difficulty rating for either test. What the official documents show is that BITSAT has 130 questions in 3 hours, about 83 seconds each, while JEE Main has 75 questions in 3 hours, about 144 seconds each. BITSAT is the faster test. JEE Main includes 15 numerical-answer questions with no options.'),
         ('Is the BITSAT syllabus the same as the JEE Main syllabus?', 'Physics, Chemistry and Mathematics are at class 11 and 12 level in both. BITSAT also has English Proficiency (10 questions) and Logical Reasoning (20 questions), which JEE Main Paper 1 does not have. Compare the unit lists for exact differences.'),
-        ('Can I get into BITS Pilani with my JEE Main score?', 'No. Admission to the first-degree programmes at the Pilani, Goa and Hyderabad campuses is based on the BITSAT score, according to the official BITSAT brochure. JEE Main scores are not used.'),
+        ('Can I get into BITS Pilani with my JEE Main score?', 'No. Admission to the first-degree programmes at the Pilani, K K Birla Goa, Hyderabad and Amravati AI+ campuses is based on the BITSAT score, according to the official BITSAT-2027 brochure. JEE Main scores are not used.'),
         ('How many questions are in BITSAT and JEE Main?', 'BITSAT has 130 questions for 390 marks: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20 and Mathematics 40. JEE Main Paper 1 has 75 questions for 300 marks: 25 each in Mathematics, Physics and Chemistry.'),
         ('What is the marking scheme of BITSAT and JEE Main?', 'BITSAT gives +3 for a correct answer and −1 for a wrong one. JEE Main gives +4 for a correct answer and −1 for a wrong one, in both its multiple-choice and numerical sections. Unanswered questions get 0 in both.'),
         ('Can I prepare for BITSAT and JEE Main together?', 'Yes. JEE Main preparation covers most of the Physics, Chemistry and Mathematics. For BITSAT, add full-length 130-question mocks for speed, and regular practice in English and Logical Reasoning, which are 90 of the 390 marks.'),
-        ('Is BITSAT conducted in Hindi?', 'No. The BITSAT-2026 brochure says all questions and instructions are in English only. JEE Main 2027 is offered in 13 languages.'),
+        ('Is BITSAT conducted in Hindi?', 'No. The BITSAT-2027 brochure says all questions and instructions are in English only. JEE Main 2027 is offered in 13 languages.'),
     ],
     [BROCHURE, JEE_BULLETIN],
     '<a href="bitsat-exam-pattern.html">BITSAT exam pattern in detail</a> · <a href="bitsat-preparation-strategy.html">how to prepare for BITSAT</a> · <a href="bitsat-cutoff.html">official cutoffs</a>',
+    published='2026-12-16',
 )
 
 # ------------------------------------------------------------------ what is BITSAT
 page(
     'what-is-bitsat.html',
     'What is BITSAT? Full Form, Colleges, Courses & How It Works',
-    'BITSAT is the BITS Admission Test, the computer-based entrance exam for BITS Pilani (Pilani, Goa, Hyderabad). Full form, courses, pattern, process and scholarships.',
+    'BITSAT is the BITS Admission Test, the computer-based entrance exam for BITS Pilani (Pilani, Goa, Hyderabad, Amravati AI+). Full form, courses, 2027 dates, pattern and scholarships.',
     'What is BITSAT? The Whole Exam Explained in Plain Words',
     'Full form, which campuses and courses, how the test and admission process work, and scholarships. From the official BITS brochure.',
     'What is BITSAT? Full form, colleges, courses and how it works',
     'What is BITSAT',
-    f'''    <p class="lead"><b>BITSAT is the BITS Admission Test</b>: a computer-based entrance exam run by BITS Pilani for its first-degree programmes (B.E., B.Pharm. and M.Sc.) at the Pilani, K K Birla Goa and Hyderabad campuses. It is BITS Pilani's own test, separate from JEE. It has 130 multiple-choice questions in 3 hours, and you can take it up to twice in a year.</p>
+    f'''    <p class="lead"><b>BITSAT is the BITS Admission Test</b>: a computer-based entrance exam run by BITS Pilani for its first-degree programmes (B.E., B.Pharm. and M.Sc.) at the Pilani, K K Birla Goa, Hyderabad and Amravati AI+ campuses. It is BITS Pilani's own test, separate from JEE. It has 130 multiple-choice questions in 3 hours, and you can take it up to twice in a year.</p>
     {STATUS}
 
     <h2 id="glance">BITSAT at a glance</h2>
@@ -386,7 +395,7 @@ page(
         ['Full form', 'BITS Admission Test. BITS is the Birla Institute of Technology and Science, Pilani'],
         ['Conducted by', 'BITS Pilani itself'],
         ['Used for', 'Admission to the Integrated First Degree programmes: B.E., B.Pharm. and M.Sc.'],
-        ['Campuses', 'Pilani, K K Birla Goa and Hyderabad'],
+        ['Campuses', 'Pilani, K K Birla Goa, Hyderabad and the Amravati AI+ Campus (new in the 2027 brochure)'],
         ['Mode', 'Computer-based online test at a test centre. Not from home'],
         ['Questions', '130 multiple-choice questions, four options each'],
         ['Parts', 'Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20, Mathematics (or Biology) 40'],
@@ -401,36 +410,37 @@ page(
     <p>More detail on each: <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="bitsat-eligibility.html">eligibility</a> · <a href="bitsat-syllabus.html">syllabus</a> · <a href="bitsat-2027-dates.html">2027 dates</a>.</p>
 
     <h2 id="college">BITSAT is for which college? Is BITS government or private?</h2>
-    <p>BITSAT is for BITS Pilani only. The brochure covers its three campuses in India: Pilani (Rajasthan), K K Birla Goa and Hyderabad.</p>
+    <p>BITSAT is for BITS Pilani only. The BITSAT-2027 brochure covers four campuses in India: Pilani, K K Birla Goa, Hyderabad and the Amravati AI+ Campus. The 2026 brochure listed the first three. The brochure spells the new campus “Amravati”; the official admissions site lists it as “BITS Pilani, Amaravati Campus”.</p>
     <p>BITS Pilani is a <b>private</b> institute. The brochure describes it as a Deemed to be University, recognised as an Institution of Eminence by the Ministry of Education, Government of India.</p>
 
     <h2 id="courses">Courses you can get through BITSAT</h2>
     {table(['Campus', 'B.E.', 'Other first-degree programmes'], [
-        ['Pilani', 'Chemical, Civil, Computer Science, Electrical and Electronics, Electronics and Instrumentation, Electronics and Communication, Mathematics and Computing, Mechanical, Manufacturing, Environmental and Sustainability, Pharmaceutical Engg.', 'B.Pharm.; M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics, Semiconductor and Nanoscience; M.Sc. General Studies'],
-        ['K K Birla Goa', 'Chemical, Computer Science, Electronics and Communication, Electrical and Electronics, Electronics and Instrumentation, Electronics and Computer, Mathematics and Computing, Mechanical, Environmental and Sustainability', 'M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics, Semiconductor and Nanoscience'],
-        ['Hyderabad', 'Chemical, Civil, Computer Science, Electronics and Communication, Electrical and Electronics, Electronics and Instrumentation, Mathematics and Computing, Mechanical, Environmental and Sustainability, Pharmaceutical Engg.', 'B.Pharm.; M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics, Semiconductor and Nanoscience'],
+        ['Pilani', 'Chemical, Civil, Computer Science, Electrical and Electronics, Electronics and Instrumentation, Electronics and Communication, Mathematics and Computing, Mechanical, Manufacturing, Environmental and Sustainability, Pharmaceutical Engg.', 'B.Pharm.; M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics &amp; Semiconductor and Nanoscience; M.Sc. General Studies; Integrated B.E. + M.E. in Artificial Intelligence'],
+        ['K K Birla Goa', 'Chemical, Computer Science, Electronics and Communication, Electrical and Electronics, Electronics and Instrumentation, Electronics and Computer, Mathematics and Computing, Mechanical, Environmental and Sustainability', 'M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics &amp; Semiconductor and Nanoscience; Integrated B.E. + M.E. in Artificial Intelligence'],
+        ['Hyderabad', 'Chemical, Civil, Computer Science, Electronics and Communication, Electrical and Electronics, Electronics and Instrumentation, Mathematics and Computing, Mechanical, Environmental and Sustainability, Pharmaceutical Engg.', 'B.Pharm.; M.Sc. Biological Sciences, Chemistry, Economics, Mathematics, Physics &amp; Semiconductor and Nanoscience; Integrated B.E. + M.E. in Artificial Intelligence'],
+        ['Amravati AI+ Campus', 'Artificial Intelligence, Computer Science', 'None listed'],
     ])}
-    <p class="small muted">From the BITSAT-2026 brochure, page 2. The list can change each year.</p>
+    <p class="small muted">From the BITSAT-2027 brochure, page 3, with programme names as printed there. New since the 2026 brochure: the Amravati AI+ Campus and the Integrated B.E. + M.E. in Artificial Intelligence. The brochure says the final list of programmes is put on the admissions website.</p>
     <p><b>The M.Sc. dual degree.</b> Students who join an M.Sc. programme can apply for a dual degree in engineering after the first year. The brochure says it is given by competition, on performance at BITS at the end of the first year. So an M.Sc. seat can lead to a B.E. as well. Last year's score for each programme: <a href="bitsat-cutoff.html">official cutoffs →</a></p>
 
     <h2 id="process">How BITSAT works, step by step</h2>
-    <p>The steps below are from the 2026 brochure, with last year's dates as an example. The 2027 dates were not announced on {TODAY}.</p>
-    {table(['Step', 'What happens', 'In 2026'], [
-        ['1', 'Apply online on the official site and pay the fee. Choose Session 1, or both', '15 Dec 2025 to 19 Mar 2026'],
-        ['2', 'BITS allots your test city (you give three preferences)', '28 March'],
-        ['3', 'Book your test date and slot. If you do not, the system picks one for you', '29 to 31 March'],
-        ['4', 'Download the hall ticket', 'From 10 April'],
-        ['5', 'Take the test. Your score appears on screen at the end', 'Session 1: 15 to 16 April. Session 2: 25 to 27 May'],
-        ['6', 'Fill a second form: class 12 marks and your programme preferences', '29 April to 3 June'],
-        ['7', 'Iteration 1: admit list and waitlist. Accept and pay to hold the seat', '20 June'],
-        ['8', 'More iterations fill seats from the waitlist', '1 July to late August'],
-        ['9', 'Report to campus; classes begin', 'Late July; 3 August'],
+    <p>The steps and dates below are from the BITSAT-2027 brochure, section 8. BITS marks them tentative.</p>
+    {table(['Step', 'What happens', 'In 2027'], [
+        ['1', 'Apply online on the official site and pay the fee. Choose Session 1, or both', '28 Dec 2026 to 23 Mar 2027'],
+        ['2', 'BITS allots your test city (you give three preferences)', '8 April'],
+        ['3', 'Book your test date and slot. If you do not, the system picks one for you', '8 to 9 April'],
+        ['4', 'Download the hall ticket', 'From 17 April'],
+        ['5', 'Take the test. Your score appears on screen at the end', 'Session 1: 20 to 22 April. Session 2: 27 to 29 May'],
+        ['6', 'Fill a second form: class 12 marks and your programme preferences', '3 May to 8 June'],
+        ['7', 'Iteration 1: admit list and waitlist. Accept and pay to hold the seat', '17 June (deadline to accept: to be announced)'],
+        ['8', 'More iterations fill seats from the waitlist', 'To be announced on the admissions site'],
+        ['9', 'Report to campus; classes begin', 'Not in the brochure'],
     ])}
     <p class="note"><b>Do not miss step 6.</b> Taking BITSAT is not enough. Candidates who do not submit class 12 marks and programme preferences in the second form are not considered, whatever their score.</p>
 
     <h2 id="day">On the test day</h2>
     <ul>
-      <li><b>Two slots a day.</b> In 2026: 9:00 AM to 12:00 noon, and 2:00 PM to 5:00 PM.</li>
+      <li><b>Two slots a day.</b> 9:00 AM to 12:00 noon, and 2:00 PM to 5:00 PM.</li>
       <li><b>No calculators</b>, log tables, phones or other devices. A scratch pad for rough work is given at the centre.</li>
       <li><b>Carry your hall ticket and Aadhaar card.</b> Your fingerprint and photograph are taken at the centre.</li>
       <li><b>One clock for the whole paper.</b> You can move between parts and change answers among the 130 questions.</li>
@@ -439,7 +449,8 @@ page(
     <p>More detail: <a href="bitsat-exam-centres-and-slot-booking.html">every test city, slot booking and the hall ticket</a> · <a href="bitsat-score-percentile-rank.html">how the score, tie-break and iterations work</a>.</p>
 
     <h2 id="scholarship">Scholarships</h2>
-    <p>The brochure says about 25% of first-degree students get a tuition fee waiver of 10% to 100% each year:</p>
+    <p><b>New for 2027-28: full tuition for top rankers.</b> The BITSAT-2027 brochure says BITS will give a 100% tuition scholarship for the whole degree to eligible students among the <b>top 1,000 BITSAT rankers</b> whose annual family income is up to ₹20 lakh, as long as they keep a CGPA of 7.5. It is part of the admission offer, not something you apply for after joining.</p>
+    <p>Separately, the brochure says about 25% of students admitted to first-degree programmes get a semester tuition fee waiver of 10% to 100% each year:</p>
     {table(['Scheme', 'Who', 'Waiver'], [
         ['Merit', 'Top 2% of students', '100% of tuition fee'],
         ['Merit', 'Next 1%', '50%'],
@@ -448,16 +459,16 @@ page(
         ['Merit-cum-need', 'Next 5%', '25%'],
         ['Merit-cum-need', 'Next 10%', '10%'],
     ])}
-    <p class="small muted">BITSAT-2026 brochure, section 12. Awards are for one semester at a time and continue based on performance and need. The admission fee is not waived.</p>
+    <p class="small muted">BITSAT-2027 brochure, section 12 (pages 15 to 16). Awards are for one semester at a time and continue based on performance and need. The admission fee is not waived.</p>
 
     <h2 id="hindi">BITSAT kya hai? (Hinglish mein)</h2>
     <div lang="hi-Latn">
-      <p><b>BITSAT ka full form</b> hai BITS Admission Test. Yeh BITS Pilani ka apna entrance exam hai, jisse Pilani, Goa aur Hyderabad campus ke B.E., B.Pharm. aur M.Sc. programmes mein admission milta hai. Yeh JEE se alag exam hai.</p>
+      <p><b>BITSAT ka full form</b> hai BITS Admission Test. Yeh BITS Pilani ka apna entrance exam hai, jisse Pilani, Goa, Hyderabad aur naye Amravati AI+ campus ke B.E., B.Pharm. aur M.Sc. programmes mein admission milta hai. Yeh JEE se alag exam hai.</p>
       <ul>
         <li><b>Exam kaisa hota hai?</b> Computer par, test centre mein. 130 questions, 3 ghante. Sahi jawab par +3, galat par −1.</li>
         <li><b>Kaun de sakta hai?</b> Class 12 mein Physics, Chemistry aur Maths mein 75% aggregate, aur har subject mein kam se kam 60%.</li>
         <li><b>Kitni baar?</b> Ek saal mein do baar (Session 1 aur Session 2). Zyada wala score count hota hai.</li>
-        <li><b>Kab hota hai?</b> 2026 mein Session 1 April mein aur Session 2 May mein tha. 2027 ki dates abhi announce nahi hui hain ({TODAY} tak).</li>
+        <li><b>Kab hota hai?</b> 2027 mein Session 1 20 se 22 April ko hai aur Session 2 27 se 29 May ko (official brochure ke hisaab se, dates tentative hain). Form ki last date 23 March 2027 hai.</li>
         <li><b>Paper kis language mein?</b> Sirf English mein.</li>
       </ul>
     </div>
@@ -466,25 +477,26 @@ page(
 ''',
     [
         ('What is the full form of BITSAT?', 'BITSAT stands for BITS Admission Test. BITS is the Birla Institute of Technology and Science, Pilani. It is a computer-based test conducted by BITS Pilani for admission to its first-degree programmes.'),
-        ('BITSAT is for which college?', 'BITSAT is the entrance test for BITS Pilani. The official brochure covers admission to its Pilani, K K Birla Goa and Hyderabad campuses, for B.E., B.Pharm. and M.Sc. programmes.'),
+        ('BITSAT is for which college?', 'BITSAT is the entrance test for BITS Pilani. The official BITSAT-2027 brochure covers admission to its Pilani, K K Birla Goa, Hyderabad and Amravati AI+ campuses, for B.E., B.Pharm. and M.Sc. programmes.'),
         ('Is BITS Pilani a government or private college?', 'BITS Pilani is a private institute. The official brochure describes it as a Deemed to be University, recognised as an Institution of Eminence by the Ministry of Education, Government of India.'),
-        ('Is BITSAT online or offline?', 'BITSAT is a computer-based online test, but you take it at a test centre, not at home. In 2026 the brochure listed 71 tentative test cities: 68 in India, plus Dubai, Kathmandu and Kuwait.'),
+        ('Is BITSAT online or offline?', 'BITSAT is a computer-based online test, but you take it at a test centre, not at home. The BITSAT-2027 brochure lists 75 tentative test cities: 72 in India, plus Dubai, Kathmandu and Kuwait.'),
         ('How many questions and marks are there in BITSAT?', 'BITSAT has 130 multiple-choice questions for 390 marks: Physics 30, Chemistry 30, English Proficiency 10, Logical Reasoning 20 and Mathematics (or Biology) 40. Each right answer gets 3 marks and each wrong answer loses 1. There are 12 optional bonus questions for students who answer all 130 in time.'),
         ('Is BITSAT the same as JEE?', 'No. BITSAT is run by BITS Pilani and is used only for BITS admissions. JEE Main is run by the National Testing Agency for NITs, IIITs and other institutes. BITS does not use JEE scores for these programmes.'),
-        ('How many students take BITSAT, and how many seats are there?', 'Not publicly verified. The BITSAT-2026 brochure does not give the number of applicants or seats. Treat figures on other websites as estimates unless they cite BITS.'),
-        ('When is BITSAT held?', f'In 2026, Session 1 was on 15 to 16 April and Session 2 on 25 to 27 May. The BITSAT 2027 dates had not been announced on {TODAY}.'),
+        ('How many students take BITSAT, and how many seats are there?', 'Not publicly verified. The main text of the BITSAT-2027 brochure does not give the number of applicants or seats. Treat figures on other websites as estimates unless they cite BITS.'),
+        ('When is BITSAT held?', 'In 2027, Session 1 is on 20 to 22 April and Session 2 on 27 to 29 May, according to the BITSAT-2027 brochure, which marks the dates tentative. The last date to apply for Session 1 or for both sessions is 23 March 2027.'),
     ],
     [BROCHURE],
     '<a href="bitsat-eligibility.html">BITSAT eligibility</a> · <a href="bitsat-vs-jee-main.html">BITSAT vs JEE Main</a> · <a href="bitsat-preparation-strategy.html">how to prepare</a>',
+    published='2026-12-16',
 )
 
 
 # ------------------------------------------------------------------ English and Logical Reasoning (added 22 Dec 2026)
-# Facts: BITSAT-2026 brochure (pattern, Annexure-1 syllabus units, bonus questions). Advice is labelled as advice.
-TODAY_ISO, TODAY = '2026-12-26', '26 December 2026'  # page first published 22 Dec 2026
+# Facts: BITSAT-2027 brochure (pattern on page 8, Annexure-I units on pages 29-30, bonus questions). Advice is labelled as advice.
+TODAY_ISO, TODAY = '2027-01-01', '1 January 2027'  # page first published 22 Dec 2026
 P = 'practice.html?s='
 def tl(s, t, name): return f'<a href="{P}{s}&amp;t={t}">{name}</a>'
-STATUS_22 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. BITS Pilani had not yet published the BITSAT-2027 brochure on that day. Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one. Confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> once the 2027 brochure is out. For the application form and exam dates, see <a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a>.</p>'''
+STATUS_22 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY} against the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, which BITS Pilani has now published. Everything below is from that brochure unless a line says otherwise. BITS marks its dates tentative, so confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> before you apply. Full calendar: <a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a>.</p>'''
 page(
     'bitsat-english-and-logical-reasoning.html',
     'BITSAT English and Logical Reasoning: Syllabus, Questions & Tips',
@@ -503,7 +515,7 @@ page(
         ['<b>Both together</b>', '<b>30</b>', '<b>90</b>', '<b>23%</b>'],
         ['For comparison: Physics', '30', '90', '23%'],
     ], num=(1, 2, 3))}
-    <p>One more reason not to skip Logical Reasoning: in the BITSAT-2026 brochure, <b>3 of the 12 bonus questions</b> were Logical Reasoning. The bonus round opens only if you answer all 130 questions in time. <a href="bitsat-exam-pattern.html#bonus">How the bonus round works</a>.</p>
+    <p>One more reason not to skip Logical Reasoning: in the BITSAT-2027 brochure, <b>3 of the 12 bonus questions</b> are Logical Reasoning. The bonus round opens only if you answer all 130 questions in time. <a href="bitsat-exam-pattern.html#bonus">How the bonus round works</a>.</p>
 
     <h2 id="english">English Proficiency: the 4 official units</h2>
     {table(['Unit', 'What it covers (official)'], [
@@ -512,7 +524,7 @@ page(
         ['<b>Reading Comprehension</b><br>' + tl('english', 'reading-comprehension', 'Practise →'), 'main idea, inference, summary, referents, cloze, jigsaw reading'],
         ['<b>Composition</b><br>' + tl('english', 'composition', 'Practise →'), 'sentence rearrangement, paragraph unity, linkers and connectives'],
     ])}
-    <p class="small muted">Units from the BITSAT-2026 brochure, Annexure-1 (Part III a). The full syllabus for every subject is on the <a href="bitsat-syllabus.html">BITSAT syllabus page</a>.</p>
+    <p class="small muted">Units from the BITSAT-2027 brochure, Annexure-I, page 29 (Part III a). They are the same as in 2026. The full syllabus for every subject is on the <a href="bitsat-syllabus.html">BITSAT syllabus page</a>.</p>
 
     <h2 id="reasoning">Logical Reasoning: the 2 official units</h2>
     {table(['Unit', 'What it covers (official)'], [
@@ -546,10 +558,10 @@ page(
 ''',
     [
         ('How many English and Logical Reasoning questions are there in BITSAT?', 'BITSAT has 10 English Proficiency questions (30 marks) and 20 Logical Reasoning questions (60 marks). Together they are 30 questions and 90 of the 390 marks, the same as Physics.'),
-        ('What is the BITSAT English syllabus?', 'The BITSAT-2026 brochure lists four English units: Grammar, Vocabulary, Reading Comprehension and Composition. Composition covers sentence rearrangement, paragraph unity, and linkers and connectives.'),
+        ('What is the BITSAT English syllabus?', 'The BITSAT-2027 brochure lists four English units: Grammar, Vocabulary, Reading Comprehension and Composition. Composition covers sentence rearrangement, paragraph unity, and linkers and connectives.'),
         ('What topics come in BITSAT Logical Reasoning?', 'The brochure lists two units. Verbal Reasoning: analogy, classification, series completion, logical deduction and chart logic. Nonverbal Reasoning: pattern perception, figure formation, paper cutting, figure matrix and rule detection.'),
         ('Is there negative marking in BITSAT English and Logical Reasoning?', 'Yes. Every BITSAT question, including English and Logical Reasoning, gives +3 for a right answer and −1 for a wrong one. An unanswered question gives 0.'),
-        ('Are BITSAT bonus questions from Logical Reasoning?', 'In the BITSAT-2026 brochure, 3 of the 12 bonus questions were from Logical Reasoning, and 3 each from Physics, Chemistry and Mathematics (or Biology). The bonus round opens only if you answer all 130 questions in time.'),
+        ('Are BITSAT bonus questions from Logical Reasoning?', 'In the BITSAT-2027 brochure, 3 of the 12 extra questions are from Logical Reasoning, and 3 each from Physics, Chemistry and Mathematics (or Biology). The extra questions open only if you answer all 130 questions in time.'),
         ('How long should I spend on English and Logical Reasoning in the exam?', 'There is no separate time limit: one 3-hour clock covers all 130 questions. Thirty questions out of 130 is about 42 minutes at an even pace. Try different orders in full mocks and keep the one that gives you the better score.'),
         ('Which book should I use for BITSAT English and reasoning?', 'We do not recommend a particular book. Any book that covers the official units above will do. For nonverbal reasoning, use one with figure-based questions, because our practice questions are text-based.'),
     ],
@@ -560,10 +572,10 @@ page(
 
 
 # ================================================================== three pages added 24 Dec 2026
-# Facts: BITSAT-2026 brochure (39 pages), read in full on 24 Dec 2026. Page numbers are the PDF's.
+# Facts: BITSAT-2027 brochure (44 pages), pages 3-20 read on 1 Jan 2027. Page numbers are the PDF's.
 # Cutoff numbers: official 2026-27 list (same data as bitsat-cutoff.html and progress.js).
-TODAY_ISO, TODAY = '2026-12-24', '24 December 2026'
-STATUS_24 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY}. The BITSAT-2027 brochure is not out yet, and the 2027 application form had not opened when we checked. Everything below is from the <a href="{BROCHURE}" rel="noopener">BITSAT-2026 brochure</a>, the latest official one, with last year's dates as examples. Rules usually carry over, but confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> when the 2027 brochure is published. <a href="bitsat-2027-dates.html">2027 dates as they are announced</a>.</p>'''
+TODAY_ISO, TODAY = '2027-01-01', '1 January 2027'
+STATUS_24 = f'''<p class="note"><b>How current is this?</b> Checked on {TODAY} against the <a href="{BROCHURE}" rel="noopener">BITSAT-2027 brochure</a>, which BITS Pilani has now published. Everything below is from that brochure unless a line says otherwise. BITS marks its dates tentative, so confirm on <a href="{OFFICIAL}" rel="noopener">admissions.bits-pilani.ac.in</a> before you apply. Full calendar: <a href="bitsat-2027-dates.html">BITSAT 2027 dates and registration</a>.</p>'''
 
 # ------------------------------------------------------------------ chapter-wise weightage
 page(
@@ -586,7 +598,7 @@ page(
         ['Mathematics', '40', '120 (31%)', '12'],
         ['<b>Total</b>', '<b>130</b>', '<b>390</b>', '<b>50</b>'],
     ], num=(1, 2, 3))}
-    <p class="small muted">Questions per part: BITSAT-2026 brochure, page 7. Units: Annexure-1. B.Pharm candidates answer 40 Biology questions in place of Mathematics.</p>
+    <p class="small muted">Questions per part: BITSAT-2027 brochure, page 8. Units: Annexure-I (pages 21 to 32), the same unit names as in 2026. B.Pharm candidates answer 40 Biology questions in place of Mathematics.</p>
 
     <h2 id="chapter">Is there an official chapter-wise weightage?</h2>
     <p>No. Here is what the brochure says about how questions are chosen:</p>
@@ -639,72 +651,75 @@ page(
     {cta('Find the chapters that cost you marks', 'Free full-length BITSAT mock with a topic-wise analysis: which chapters lost marks, and which ate your time. No login.')}
 ''',
     [
-        ('Does BITS publish chapter-wise weightage for BITSAT?', 'No. The official BITSAT-2026 brochure gives only the number of questions in each subject and the list of syllabus units. It says questions are selected at random from a large question bank and different candidates get different question sets. Chapter-wise weightage tables online are estimates.'),
+        ('Does BITS publish chapter-wise weightage for BITSAT?', 'No. The official BITSAT-2027 brochure gives only the number of questions in each subject and the list of syllabus units. It says questions are selected at random from a large question bank and different candidates get different question sets. Chapter-wise weightage tables online are estimates.'),
         ('What is the subject-wise weightage of BITSAT?', 'Physics 30 questions (90 marks), Chemistry 30 (90), English Proficiency 10 (30), Logical Reasoning 20 (60) and Mathematics 40 (120). That is 130 questions and 390 marks. B.Pharm candidates answer 40 Biology questions in place of Mathematics.'),
         ('Which chapters are most important for BITSAT?', 'There is no official list. Any unit in the syllabus can appear. On average one Mathematics unit is worth about 3.3 questions and one Physics unit about 1.7, while the two Logical Reasoning units share 20 questions. The most useful list is your own: the topics where your full mocks lose the most marks.'),
-        ('Do all students get the same questions in BITSAT?', 'No. The BITSAT-2026 brochure says questions are selected at random from a large question bank, so different candidates get different question sets. An expert committee keeps the sets comparable in difficulty, content and question type.'),
+        ('Do all students get the same questions in BITSAT?', 'No. The BITSAT-2027 brochure says questions are selected at random from a large question bank, so different candidates get different question sets. An expert committee keeps the sets comparable in difficulty, content and question type.'),
         ('Are BITSAT chapter-wise weightage PDFs reliable?', 'They are not official. BITS does not publish chapter-wise data, and each candidate gets a different question set, so these lists are usually built from questions some students remembered after the exam. Use them as a rough guide at most.'),
         ('What is the weightage of Maths in BITSAT?', 'Mathematics has 40 of the 130 questions, which is 120 of the 390 marks, or about 31%. It is the largest part of the paper.'),
-        ('How many units are in the BITSAT syllabus?', 'In the BITSAT-2026 brochure, Physics has 18 units, Chemistry 14, Mathematics 12, English Proficiency 4 and Logical Reasoning 2.'),
+        ('How many units are in the BITSAT syllabus?', 'In the BITSAT-2027 brochure, Physics has 18 units, Chemistry 14, Mathematics 12, English Proficiency 4 and Logical Reasoning 2. The unit names are the same as in the 2026 brochure.'),
     ],
     [BROCHURE],
     '<a href="bitsat-syllabus.html">full official syllabus</a> · <a href="how-to-analyse-a-mock-test.html">how to analyse a mock</a> · <a href="practice.html">topic-wise practice</a>',
+    published='2026-12-24',
 )
 
 # ------------------------------------------------------------------ exam centres, slot booking, hall ticket
 CENTRES = [
-    ('Andhra Pradesh', 'Rajahmundry, Tirupathi, Vijayawada, Visakhapatnam'),
+    ('Andhra Pradesh', 'Rajahmundry, Tirupati, Vijayawada, Visakhapatnam'),
     ('Assam', 'Dibrugarh, Guwahati, Jorhat'),
     ('Bihar', 'Patna'),
-    ('Chhattisgarh', 'Raipur'),
+    ('Chhattisgarh', 'Bhilai, Raipur'),
     ('Delhi', 'New Delhi'),
     ('Goa', 'K K Birla Goa Campus of BITS'),
     ('Gujarat', 'Ahmedabad, Rajkot, Surat'),
+    ('Haryana', 'Faridabad'),
     ('Himachal Pradesh', 'Hamirpur'),
     ('Jammu and Kashmir', 'Jammu'),
-    ('Jharkhand', 'Dhanbad, Jamshedpur, Ranchi'),
-    ('Karnataka', 'Belagavi (Belgaum), Bengaluru, Kalaburagi (Gulbarga), Mangaluru (Mangalore), Mysuru (Mysore), Shimoga, Udupi'),
+    ('Jharkhand', 'Dhanbad, Ranchi'),
+    ('Karnataka', 'Belagavi (Belgaum), Bengaluru, Kalaburagi (Gulbarga), Mangaluru (Mangalore), Mysuru (Mysore), Shivamogga (Shimoga), Udupi'),
     ('Kerala', 'Ernakulam, Kollam'),
     ('Madhya Pradesh', 'Bhopal, Gwalior, Indore, Jabalpur'),
-    ('Maharashtra', 'Chhatrapati Sambhaji Nagar, Kolhapur, Mumbai, Nagpur, Pune'),
+    ('Maharashtra', 'Amravati, Chhatrapati Sambhaji Nagar, Kolhapur, Mumbai, Nagpur, Pune'),
     ('Mizoram', 'Aizawl'),
-    ('Odisha', 'Bhubaneswar, Sambalpur'),
+    ('Odisha', 'Bhubaneswar, Rourkela'),
     ('Punjab', 'Bathinda, Jalandhar, Mohali, Patiala'),
-    ('Rajasthan', 'Ajmer, Jaipur, Jodhpur, Pilani Campus of BITS, Udaipur'),
+    ('Rajasthan', 'Ajmer, Jaipur, Jodhpur, Kota, Pilani Campus of BITS, Sikar, Udaipur'),
     ('Tamil Nadu', 'Chennai, Coimbatore, Tiruchirappalli'),
-    ('Telangana', 'Hyderabad Campus of BITS, Hyderabad City, Karimnagar, Warangal'),
+    ('Telangana', 'Hyderabad Campus of BITS, Hyderabad, Karimnagar, Warangal'),
     ('Uttar Pradesh', 'Agra, Bareilly, Ghaziabad, Kanpur, Lucknow, Noida, Prayagraj, Varanasi'),
     ('Uttarakhand', 'Haldwani'),
     ('West Bengal', 'Asansol, Kolkata, Siliguri'),
-    ('<b>Outside India</b>', 'Dubai Campus of BITS (UAE), Kathmandu (Nepal), Kuwait'),
+    ('<b>Outside India</b>', 'Dubai Campus of BITS (UAE), Kathmandu (Nepal), Salmiya (Kuwait)'),
 ]
-assert sum(len(c.split(', ')) for _, c in CENTRES) == 71
+assert sum(len(c.split(', ')) for _, c in CENTRES) == 75
 page(
     'bitsat-exam-centres-and-slot-booking.html',
     'BITSAT Exam Centres, Slot Booking & Hall Ticket (Official)',
-    'Every BITSAT test city by state (71 in the 2026 list), how city allotment and slot booking work, when the hall ticket comes, and what is allowed in the exam hall.',
+    'Every BITSAT 2027 test city by state (75 on the official list), how city allotment and slot booking work, the 2027 hall ticket dates, and what is allowed in the exam hall.',
     'BITSAT Exam Centres by State, Slot Booking and Hall Ticket',
-    'The official 2026 list of 71 test cities, how slot booking works, what happens if you miss it, and the exam-day rules. From the BITS brochure.',
+    'The official 2027 list of 75 test cities, the slot booking dates, what happens if you miss them, and the exam-day rules. From the BITSAT-2027 brochure.',
     'BITSAT exam centres, slot booking and hall ticket',
     'Exam centres and slot booking',
-    f'''    <p class="lead">The BITSAT-2026 brochure listed <b>71 test cities</b>: 68 in India, plus Dubai, Kathmandu and Kuwait. You give <b>three city preferences</b> in the application and BITS allots one. Later you <b>book a date and slot</b> yourself; if you miss the booking window, the system picks one for you. The <b>hall ticket</b> (BITSAT's admit card) comes a few days before the test.</p>
+    f'''    <p class="lead">The BITSAT-2027 brochure lists <b>75 test cities</b>: 72 in India, plus Dubai, Kathmandu and Kuwait. You give <b>three city preferences</b> in the application and BITS allots one. Later you <b>book a date and slot</b> yourself; if you miss the booking window, the system picks one for you. The <b>hall ticket</b> (BITSAT's admit card) comes a few days before the test.</p>
 {STATUS_24}
 
     <h2 id="steps">From application to exam hall: the steps</h2>
-    {table(['What happens', 'In 2026'], [
-        ['<b>1.</b> Apply online, give three test-city preferences, pay the fee', 'S1: 15 Dec 2025 to 19 Mar<br>S2: 20 Apr to 5 May'],
-        ['<b>2.</b> Edit window for mistakes in the form (test city cannot be changed)', 'S1: 21 to 22 Mar<br>S2: 8 to 9 May'],
-        ['<b>3.</b> Test city allotted and announced', 'S1: 28 Mar<br>S2: 12 May'],
-        ['<b>4.</b> Book your test date and slot', 'S1: 29 to 31 Mar<br>S2: 14 to 15 May'],
-        ['<b>5.</b> Download the hall ticket', 'S1: from 10 Apr<br>S2: from 20 May'],
-        ['<b>6.</b> Take the test', 'S1: 15 to 16 Apr<br>S2: 25 to 27 May'],
+    {table(['What happens', 'In 2027'], [
+        ['<b>1.</b> Apply online, give three test-city preferences, pay the fee', 'S1 or both: 28 Dec 2026 to 23 Mar 2027<br>S2 only: 21 Apr to 3 May'],
+        ['<b>2.</b> Edit window for mistakes in the form (test city cannot be changed)', 'S1: 29 to 30 Mar<br>S2: 7 May'],
+        ['<b>3.</b> Test city allotted and announced', 'S1: 8 Apr<br>S2: 14 May'],
+        ['<b>4.</b> Book your test date and slot', 'S1: 8 to 9 Apr<br>S2: 14 to 15 May'],
+        ['<b>5.</b> Download the hall ticket', 'S1: from 17 Apr<br>S2: from 24 May'],
+        ['<b>6.</b> Take the test', 'S1: 20 to 22 Apr<br>S2: 27 to 29 May'],
     ])}
     <p class="small muted">S1 = Session 1, S2 = Session 2.</p>
-    <p class="small muted">BITSAT-2026 brochure, section 8 (dates marked tentative). In a few places the brochure itself gives slightly different dates, such as 13 to 15 May for Session 2 slot booking and 15 to 17 April for Session 1. The 2027 dates were not announced on {TODAY}.</p>
+    <p class="small muted">BITSAT-2027 brochure, section 8, pages 12 to 13. BITS marks the dates tentative and says exam dates and the number of days may vary across centres.</p>
 
-    <h2 id="centres">BITSAT exam centres by state (2026 list)</h2>
+    <h2 id="centres">BITSAT exam centres by state (2027 list)</h2>
     {table(['State', 'Test cities'], [[s, c] for s, c in CENTRES])}
-    <p class="small muted">BITSAT-2026 brochure, section 7, “Test Centers for BITSAT-2026 (Session-1 and Session-2)”. The brochure calls it a tentative list, to be finalised by the number of applications. It also says BITS cannot guarantee a centre in every city, and may move candidates to another centre, including the Pilani, Goa and Hyderabad campuses.</p>
+    <p class="small muted">BITSAT-2027 brochure, section 7, “Test Centers for BITSAT-2027 (Session-1 and Session-2)”, pages 10 to 11. The brochure calls it a tentative list, to be finalised by the number of applications. It also says BITS cannot guarantee a centre in every city, and may move candidates to another centre, including the Pilani, Goa, Hyderabad and Amravati AI+ campuses.</p>
+    <p class="note"><b>Changed from the 2026 list.</b> New: Amravati, Bhilai, Faridabad, Kota, Rourkela and Sikar. No longer listed: Jamshedpur and Sambalpur. The list shows Amravati under Maharashtra and does not name the new Amravati AI+ Campus as a separate centre, so go by the centre printed on your hall ticket.</p>
 
     <h2 id="city">How test-city allotment works</h2>
     <ul>
@@ -716,7 +731,7 @@ page(
 
     <h2 id="slot">How slot booking works</h2>
     <ul>
-      <li><b>Two slots a day:</b> 9:00 AM to 12:00 noon, and 2:00 PM to 5:00 PM (2026).</li>
+      <li><b>Two slots a day:</b> 9:00 AM to 12:00 noon, and 2:00 PM to 5:00 PM.</li>
       <li><b>You pick the date and slot</b> during the booking window, from what is still available at your allotted centre.</li>
       <li><b>Missed the window?</b> The brochure says the system automatically allots a date and slot, based on your preferences and what is left.</li>
       <li><b>Some centres run only a few days</b>, depending on how many students applied there.</li>
@@ -740,18 +755,18 @@ page(
       <li>All questions and instructions are in <b>English only</b>.</li>
     </ul>
 
-    <h2 id="fees">Application fee (2026)</h2>
-    {table(['Option', 'Male', 'Female or transgender', 'Dubai (all)'], [
+    <h2 id="fees">Application fee (2027)</h2>
+    {table(['Option', 'Male', 'Female or transgender', 'Dubai or Kuwait (all)'], [
         ['One session', '₹3,600', '₹3,100', '₹7,250'],
         ['Both sessions', '₹5,600', '₹4,600', '₹9,250'],
         ['Add Session 2 later', '₹2,000', '₹1,500', '₹2,000'],
     ], num=(1, 2, 3))}
-    <p class="small muted">BITSAT-2026 brochure, page 6. Indian and Nepal centres have the same fee. The fee is non-refundable.</p>
+    <p class="small muted">BITSAT-2027 brochure, page 7. Indian and Nepal centres have the same fee. The fee is non-refundable and non-transferable. The amounts are the same as in 2026.</p>
 
     <h2 id="hindi">BITSAT exam centre aur slot booking (Hinglish mein)</h2>
     <div lang="hi-Latn">
       <ul>
-        <li><b>Kitne centres?</b> 2026 ki list mein 71 shehar: India mein 68, aur Dubai, Kathmandu, Kuwait.</li>
+        <li><b>Kitne centres?</b> 2027 ki list mein 75 shehar: India mein 72, aur Dubai, Kathmandu, Kuwait.</li>
         <li><b>Centre kaise milta hai?</b> Form mein 3 shehar chuno, BITS unmein se ek deta hai. Baad mein shehar badal nahi sakte.</li>
         <li><b>Slot booking?</b> Date aur slot (subah 9–12 ya dopahar 2–5) khud book karo. Booking chhoot gayi toh system khud de dega.</li>
         <li><b>Admit card?</b> Iska naam Hall Ticket hai, website se download hota hai. Saath mein Aadhaar card le jaana.</li>
@@ -762,17 +777,18 @@ page(
     {cta('Practise in your exam slot', 'Free full-length BITSAT mock: 130 questions · 3 hours · +3/−1 · bonus round. Take it at the time you plan to book. No login.')}
 ''',
     [
-        ('How many BITSAT exam centres are there?', 'The BITSAT-2026 brochure listed 71 test cities: 68 in India, plus the Dubai campus of BITS, Kathmandu (Nepal) and Kuwait. It calls the list tentative, to be finalised by the number of applications. The 2027 list is not out yet.'),
-        ('Which BITSAT exam centres are in Kerala, Bihar, Odisha and West Bengal?', 'In the 2026 list: Kerala has Ernakulam and Kollam; Bihar has Patna; Odisha has Bhubaneswar and Sambalpur; West Bengal has Asansol, Kolkata and Siliguri.'),
-        ('How does BITSAT slot booking work?', 'After BITS allots your test city, you book a test date and one of two daily slots (9 AM to 12 noon, or 2 PM to 5 PM in 2026) during a short booking window. In 2026 it was 29 to 31 March for Session 1.'),
-        ('What happens if I miss BITSAT slot booking?', 'The BITSAT-2026 brochure says that if you do not book in the given period, the system automatically allots a test date and slot based on your preferences and the slots still available.'),
-        ('When is the BITSAT admit card released?', 'BITSAT calls it the Hall Ticket. In 2026 it could be downloaded from 10 April for Session 1 and from 20 May for Session 2, a few days before each test. The 2027 dates are not announced yet.'),
+        ('How many BITSAT exam centres are there?', 'The BITSAT-2027 brochure lists 75 test cities: 72 in India, plus the Dubai campus of BITS, Kathmandu (Nepal) and Kuwait. It calls the list tentative, to be finalised by the number of applications. The 2026 list had 71.'),
+        ('Which BITSAT exam centres are in Kerala, Bihar, Odisha and West Bengal?', 'In the 2027 list: Kerala has Ernakulam and Kollam; Bihar has Patna; Odisha has Bhubaneswar and Rourkela; West Bengal has Asansol, Kolkata and Siliguri.'),
+        ('How does BITSAT slot booking work?', 'After BITS allots your test city, you book a test date and one of two daily slots (9 AM to 12 noon, or 2 PM to 5 PM) during a short booking window. For 2027 the brochure gives 8 to 9 April for Session 1 and 14 to 15 May for Session 2.'),
+        ('What happens if I miss BITSAT slot booking?', 'The BITSAT-2027 brochure says that if you do not book in the given period, the system automatically allots a test date and slot based on your preferences and the slots still available.'),
+        ('When is the BITSAT admit card released?', 'BITSAT calls it the Hall Ticket. For 2027 the brochure says it can be downloaded from 17 April for Session 1 and from 24 May for Session 2, until the exam date. BITS marks these dates tentative.'),
         ('Is a calculator allowed in BITSAT?', 'No. The brochure prohibits calculators, log tables, mobile phones and other electronic devices. A scratch pad for rough work is provided at the centre; bring your own pen.'),
-        ('Can I change my BITSAT test city?', 'According to the BITSAT-2026 brochure, no. Test city preferences cannot be changed in the edit window, so choose your three cities carefully when you apply.'),
+        ('Can I change my BITSAT test city?', 'According to the BITSAT-2027 brochure, no. Test city preferences cannot be changed in the edit window, so choose your three cities carefully when you apply.'),
         ('What should I carry to the BITSAT exam centre?', 'Your hall ticket, your Aadhaar card (your application details should match it) and a pen. Personal belongings and electronic devices are not allowed in the hall.'),
     ],
     [BROCHURE],
     '<a href="bitsat-2027-dates.html">BITSAT 2027 dates</a> · <a href="bitsat-exam-pattern.html">exam pattern and marking</a> · <a href="bitsat-score-percentile-rank.html">score, percentile and rank</a>',
+    published='2026-12-24',
 )
 
 # ------------------------------------------------------------------ score, percentile, rank, iterations
@@ -794,7 +810,7 @@ page(
       <p>88 right, 23 wrong, 19 blank: 88 × 3 − 23 × 1 = 264 − 23 = <b>241 out of 390</b>. That number is your BITSAT score. Nothing converts it into a percentile.</p></div>
 
     <h2 id="percentile">Is BITSAT percentile based?</h2>
-    <p>No. The 2026 brochure describes no percentile and no normalisation between sessions or slots. The official cutoffs are published as scores out of 390. JEE Main is different: it converts marks into a percentile-based NTA score.</p>
+    <p>No. The BITSAT-2027 brochure describes no percentile and no normalisation between sessions or slots. The official cutoffs are published as scores out of 390. JEE Main is different: it converts marks into a percentile-based NTA score.</p>
     <p>So "BITSAT percentile calculators" and "99 percentile marks" tables are made by the websites that publish them. They are not official, and BITS does not use them for admission.</p>
 
     <h2 id="rank">Is there a BITSAT rank?</h2>
@@ -802,7 +818,7 @@ page(
     <p>To judge a score, compare it with last year's official closing scores. On the 2026-27 list, a score of <b>250</b> was at or above the cutoff for 35 of 50 programme and campus options, and <b>300</b> for 49 of 50, everything except Computer Science at Pilani (308). <a href="bitsat-cutoff.html#lookup">Check any score against the official list →</a></p>
 
     <h2 id="two-attempts">Taking BITSAT twice: which score counts?</h2>
-    <blockquote>“For a candidate who has appeared twice in BITSAT-2026, and then seeks admission to any of the First Degree programmes in BITS Pilani, the higher of the two scores will be considered for admission.”</blockquote>
+    <blockquote>“For a candidate who has appeared twice (in Session-1 and Session-2 both) in BITSAT-2027 and then seeks admission to any of the First Degree programmes at BITS Pilani, the higher of the two scores will be considered for admission.”</blockquote>
     <p>A second attempt cannot pull your result down. If Session 1 goes badly, Session 2 is a clean second chance. <a href="bitsat-exam-centres-and-slot-booking.html#fees">What a second session costs →</a></p>
 
     <h2 id="tie">Same score as someone else? The official tie-break</h2>
@@ -821,20 +837,14 @@ page(
 
     <h2 id="iterations">From score to seat: what an iteration is</h2>
     <p>Taking the test is not enough. You must also fill the admission form with your class 12 marks and programme preferences. BITS then offers seats in rounds called <b>iterations</b>. Each one gives seats to students on the waitlist as other students decline or withdraw.</p>
-    {table(['Step (2026)', 'Date'], [
-        ['Apply for admission with class 12 marks and programme preferences', '29 April to 3 June'],
-        ['Edit marks and preferences', '9 to 10 June'],
-        ['Iteration I: admit list and waitlist', '20 June'],
-        ['Accept the offer and pay the fee or advance', 'By 26 June'],
-        ['Iteration II', '1 July'],
-        ['Iteration III', '14 July'],
-        ['Iteration IV', '22 July'],
-        ['Reporting at campus (Iterations I to IV)', '28 to 30 July'],
-        ['Iteration V', '1 August'],
-        ['Iteration VI', '10 August'],
-        ['Iterations VII and VIII, if required', '18 and 23 August'],
+    {table(['Step (2027)', 'Date'], [
+        ['Apply for admission with class 12 marks and programme preferences', '3 May to 8 June 2027'],
+        ['Edit marks and preferences', '11 to 12 June'],
+        ['Iteration I: admit list and waitlist', '17 June'],
+        ['Accept the offer and pay the fee or advance', 'To be announced'],
+        ['Later iterations', 'To be announced on the admissions website'],
     ])}
-    <p class="small muted">BITSAT-2026 brochure, section 8 (tentative dates). Results of each iteration are announced on admissions.bits-pilani.ac.in.</p>
+    <p class="small muted">BITSAT-2027 brochure, section 8, page 12 (tentative dates). For a sense of the pace: in 2026 there were six planned iterations from 20 June to 10 August, and two more if required.</p>
 
     <h2 id="hindi">BITSAT score, percentile aur rank (Hinglish mein)</h2>
     <div lang="hi-Latn">
@@ -849,15 +859,16 @@ page(
     {cta('See your own score on the real scale', 'Free full-length BITSAT mock, scored out of 390 the official way, with a check against last year’s cutoffs. No login.')}
 ''',
     [
-        ('Is BITSAT percentile based?', 'No. The official BITSAT-2026 brochure says the merit list is prepared from BITSAT scores. It mentions no percentile and no normalisation, and the official cutoffs are published as scores out of 390.'),
+        ('Is BITSAT percentile based?', 'No. The official BITSAT-2027 brochure says the merit list is prepared from BITSAT scores. It mentions no percentile and no normalisation, and the official cutoffs are published as scores out of 390.'),
         ('Is there a rank in BITSAT?', 'BITS places applicants in a merit position based on their BITSAT scores, but the brochure describes no all-India rank card, and the official cutoffs are scores, not ranks. Rank predictors and marks-vs-rank charts online are estimates.'),
-        ('Which score counts if I take BITSAT twice?', 'The higher of the two. The BITSAT-2026 brochure says that for a candidate who appeared twice, the higher of the two scores will be considered for admission.'),
+        ('Which score counts if I take BITSAT twice?', 'The higher of the two. The BITSAT-2027 brochure says that for a candidate who appeared in both Session 1 and Session 2, the higher of the two scores will be considered for admission.'),
         ('What happens if two students have the same BITSAT score?', 'The brochure breaks ties by the BITSAT Mathematics score (Biology for some programmes), then Physics, then Chemistry, then total positive aggregate marks, then preference to the female candidate, and then the older application.'),
-        ('What is an iteration in BITS admission?', 'An iteration is a round of seat offers. After students apply with class 12 marks and preferences, BITS announces an admit list and a waitlist in Iteration I, then fills seats from the waitlist in later iterations. In 2026 there were six planned iterations from June to August, and two more if required.'),
+        ('What is an iteration in BITS admission?', 'An iteration is a round of seat offers. After students apply with class 12 marks and preferences, BITS announces an admit list and a waitlist in Iteration I, then fills seats from the waitlist in later iterations. For 2027 the brochure gives 17 June for Iteration I and says later iterations will be announced on the admissions website. In 2026 there were six planned iterations from June to August, and two more if required.'),
         ('When is the BITSAT result declared?', 'Your score appears on screen as soon as you finish the test. The brochure says a score report is available on the BITS admissions website a few days after the test.'),
         ('Is 300 a good score in BITSAT?', 'Yes. On the official 2026-27 cutoff list, 300 was at or above the cutoff for 49 of the 50 programme and campus options. The only one above it was Computer Science at Pilani, which closed at 308. Cutoffs change every year.'),
         ('Is 250 a good score in BITSAT?', 'It is a solid score. On the official 2026-27 list, 250 was at or above the cutoff for 35 of the 50 programme and campus options. Computer Science closed at 272 to 308 depending on the campus.'),
     ],
     [BROCHURE],
     '<a href="bitsat-cutoff.html">official cutoffs and score lookup</a> · <a href="bitsat-exam-centres-and-slot-booking.html">exam centres and slot booking</a> · <a href="what-is-bitsat.html">how BITSAT works</a>',
+    published='2026-12-24',
 )

@@ -143,7 +143,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.25em; }
 .nav a[aria-current="page"] { background: var(--slab); color: #fff; }
 .nav .btn { margin-left: 6px; }
 .nav-toggle { display: none; margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 9px; width: 42px; height: 40px; font-size: 1.2rem; cursor: pointer; color: var(--ink); }
-@media (max-width: 1060px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 62px; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; padding: 10px 16px 16px; gap: 2px; }
   .nav.open { display: flex; }
@@ -599,7 +599,7 @@ button.ropt:hover { border-color: var(--edge); }
 .nav-more summary::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); }
 .nav-more summary:hover, .nav-more[open] summary, .nav-more[data-here] summary { background: var(--line-2); }
 .nav-menu { position: absolute; right: 0; top: calc(100% + 8px); display: grid; min-width: 15rem; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-@media (max-width: 1060px) {
+@media (max-width: 1180px) {
   .theme-btn { margin-left: auto; }
   .nav-toggle { margin-left: 0; }
   .site-header .wrap { gap: 10px; }
