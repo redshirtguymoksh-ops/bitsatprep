@@ -108,10 +108,31 @@
     return { attempt: last, count: n };
   };
 
+  // Short workouts done on this device: how many of each length, and whether one was done today.
+  P.WORKOUT = 'bitsat-practice-test.html';
+  P.workouts = function () {
+    var out = { n5: 0, n20: 0, today: false }, day = BMT.dayKey();
+    BMT.store.getWorkouts().forEach(function (w) {
+      if (w.len === 20) out.n20++; else out.n5++;
+      if (BMT.dayKey(w.at) === day) out.today = true;
+    });
+    return out;
+  };
+  // Before the first full mock, the steps are short on purpose: 5 minutes, then 20, then a full paper.
+  P.ladderStep = function () {
+    var w = P.workouts(), sections = BMT.store.getAttempts().length;
+    if (!(w.n5 + w.n20) || w.n20 >= 3 || sections) return null;
+    if (w.n5 >= 3 && !w.n20) return { title: 'Step up to 20 minutes', text: 'You have done ' + w.n5 + ' five-minute workouts. Fifteen questions at exam pace is the next step.', href: P.WORKOUT + '?t=20', cta: 'Start 20 minutes' };
+    if (w.n20) return { title: w.today ? 'Another 20 minutes?' : "Today's 20-minute workout", text: w.n20 + ' of 3 done. After three, you are ready to sit a full paper.', href: P.WORKOUT + '?t=20', cta: 'Start 20 minutes' };
+    return { title: w.today ? 'Another 5 minutes?' : "Today's 5-minute workout", text: w.n5 + ' of 3 done. Four questions on the clock keep the habit going.', href: P.WORKOUT + '?t=5', cta: 'Start 5 minutes' };
+  };
+
   // The one thing to do now. The order is the site's whole method: take a mock, analyse it, redo the mistakes, take the next.
   P.nextStep = function () {
     var cur = BMT.store.getCurrent(), m = P.mistakes(), next = P.nextMock(), n = next && next.title.replace('BITSAT ', ''), u = P.untagged();
     if (cur && cur.status === 'in_progress') return { title: 'Finish ' + cur.mockTitle.replace('BITSAT ', ''), text: BMT.fmtClock(cur.remainingSec) + ' left on the clock. Your answers are saved.', href: 'test.html', cta: 'Resume the test' };
+    var ladder = !u.attempt && P.ladderStep();
+    if (ladder) return ladder;
     if (!u.attempt && next) return { title: 'Take your first full mock', text: 'A full paper shows where you stand and what to fix first. Three hours, one sitting.', href: 'test.html?mock=' + next.id, cta: 'Start ' + n };
     if (u.count > 0) {
       var name = u.attempt.mockTitle ? u.attempt.mockTitle.replace('BITSAT ', '') : 'your last mock';
@@ -150,9 +171,9 @@
   P.streakLine = function (s) {
     if (s.todayDone) return s.count === 1 ? 'Day 1 is done. Come back tomorrow.' : s.count + ' days of practice in this streak. Today is done.';
     if (s.today) return s.today + ' of ' + P.DAY_GOAL + ' questions done today.';
-    if (s.atRisk) return 'You missed yesterday, which is fine. Five questions today keeps your ' + s.count + '-day streak.';
-    if (s.count) return 'Five questions today makes it ' + (s.count + 1) + ' days.';
-    return 'Five questions make a day count. Miss one day and the streak survives.';
+    if (s.atRisk) return 'You missed yesterday, which is fine. One 5-minute workout today keeps your ' + s.count + '-day streak.';
+    if (s.count) return 'One 5-minute workout today makes it ' + (s.count + 1) + ' days.';
+    return 'One 5-minute workout makes a day count. Miss one day and the streak survives.';
   };
   P.goalName = function (g) { return g.prog ? g.prog + ', ' + g.campus : 'Your own target'; };
   P.gapLine = function (g, best) {

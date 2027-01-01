@@ -55,7 +55,7 @@
     setNotebook: function (nb) { return write('notebook', nb); },
     exportAll: function () {
       return { app: 'bitsatprep', version: 1, exportedAt: new Date().toISOString(),
-        attempts: read('attempts', []), notebook: read('notebook', {}), days: read('days', {}), goal: read('goal', null), plan: read('plan', null) };
+        attempts: read('attempts', []), notebook: read('notebook', {}), days: read('days', {}), goal: read('goal', null), plan: read('plan', null), workouts: read('workouts', []) };
     },
     importAll: function (data) {
       if (!data || (data.app !== 'bitsatprep' && data.app !== 'bitsatmocktest')) return false;
@@ -69,6 +69,7 @@
         write('days', days);
       }
       if (data.goal && typeof data.goal.score === 'number') write('goal', data.goal);
+      if (Array.isArray(data.workouts)) write('workouts', data.workouts.filter(function (w) { return w && (w.len === 5 || w.len === 20) && typeof w.at === 'number'; }).slice(-300));
       if (data.plan && (data.plan.len === 30 || data.plan.len === 60) && /^\d{4}-\d\d-\d\d$/.test(data.plan.start || '')) {
         var done = {}, src = data.plan.done || {};
         Object.keys(src).forEach(function (k) { if (/^\d{1,2}$/.test(k) && Number(k) >= 1 && Number(k) <= data.plan.len) done[k] = Number(src[k]) || 1; });
@@ -83,7 +84,13 @@
     setSlot: function (s) { return write('slot', s); },
     // study plan: { len: 30 | 60, start: 'YYYY-MM-DD', done: { '1': time ticked, ... } }
     getPlan: function () { return read('plan', null); },
-    setPlan: function (p) { return write('plan', p); }
+    setPlan: function (p) { return write('plan', p); },
+    // short workouts: [{ at, len: 5 | 20, n, right, wrong, blank, secs }], newest last
+    getWorkouts: function () { return read('workouts', []); },
+    addWorkout: function (w) { var list = read('workouts', []); list.push(w); return write('workouts', list.slice(-300)); },
+    // questions already used in a workout, so the next one is new: { 'mock-5:P01': 1 }
+    getSeen: function () { return read('wseen', {}); },
+    setSeen: function (o) { return write('wseen', o); }
   };
 
   /* ---------------- practice days (for the streak) ---------------- */
