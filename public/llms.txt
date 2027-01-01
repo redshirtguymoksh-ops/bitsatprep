@@ -2,7 +2,7 @@
 
 > Free BITSAT practice site for 2027 aspirants: 5 full-length BITSAT mock tests on the real pattern (130 questions, 3 hours, +3/−1, 12 bonus questions), with instant analysis after each test, a mistake notebook, section tests for each subject, topic-wise practice and one printable PDF paper. No login, no fee, no paid plan. Run by a BITS Pilani alumnus. Independent: not affiliated with BITS Pilani. Questions are original, not past BITSAT papers.
 
-Facts on this site come from the official BITSAT-2026 brochure, the official BITS cutoff list for 2026-27 (admissions.bits-pilani.ac.in) and, for JEE Main comparisons, NTA's JEE (Main) 2027 Information Bulletin. As of 25 December 2026, BITS had not published the BITSAT-2027 brochure or 2027 exam dates. The 2027 application form was not open; the official notice said it would be live by 28 December 2026 (tentative).
+Facts on this site come from the official BITSAT-2026 brochure, the official BITS cutoff list for 2026-27 (admissions.bits-pilani.ac.in) and, for JEE Main comparisons, NTA's JEE (Main) 2027 Information Bulletin. The BITSAT-2027 brochure is out and the 2027 application form opened on 28 December 2026 (read on 1 January 2027). Official tentative dates: last date to apply 23 March 2027; Session 1 on 20–22 April 2027; Session 2 on 27–29 May 2027. Guides other than the dates page still quote the BITSAT-2026 brochure and are being checked against the 2027 one.
 
 ## Practice (free, no login)
 
@@ -31,7 +31,7 @@ Facts on this site come from the official BITSAT-2026 brochure, the official BIT
 - [BITSAT score, percentile and rank](https://bitsatprep.com/bitsat-score-percentile-rank.html): BITSAT uses raw scores, not percentiles; the higher of two attempts counts; the official tie-break order; admission iterations
 - [BITSAT exam pattern and marking scheme](https://bitsatprep.com/bitsat-exam-pattern.html): 130 questions, 390 marks, +3/−1, how the 12 bonus questions work
 - [BITSAT cutoff 2026-27 and what is a good score](https://bitsatprep.com/bitsat-cutoff.html): official closing scores for every programme at Pilani, Goa and Hyderabad
-- [BITSAT 2027 dates and registration](https://bitsatprep.com/bitsat-2027-dates.html): only officially announced dates, with last year's timeline
+- [BITSAT 2027 dates and registration](https://bitsatprep.com/bitsat-2027-dates.html): official 2027 dates and fees from the BITSAT-2027 brochure (form open, apply by 23 March 2027; Session 1 on 20–22 April, Session 2 on 27–29 May 2027), with last year's timeline
 - [How to prepare for BITSAT](https://bitsatprep.com/bitsat-preparation-strategy.html): a plan built on mock tests and analysis
 - [BITSAT 30-day and 60-day study plan](https://bitsatprep.com/bitsat-study-plan.html): a day-by-day timetable that shows today's task and lets you tick each day off
 - [How to analyse a BITSAT mock test](https://bitsatprep.com/how-to-analyse-a-mock-test.html)
