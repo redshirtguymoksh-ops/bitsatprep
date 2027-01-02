@@ -143,7 +143,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.25em; }
 .nav a[aria-current="page"] { background: var(--slab); color: #fff; }
 .nav .btn { margin-left: 6px; }
 .nav-toggle { display: none; margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 9px; width: 42px; height: 40px; font-size: 1.2rem; cursor: pointer; color: var(--ink); }
-@media (max-width: 1180px) {
+@media (max-width: 1260px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 62px; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; padding: 10px 16px 16px; gap: 2px; }
   .nav.open { display: flex; }
@@ -599,7 +599,7 @@ button.ropt:hover { border-color: var(--edge); }
 .nav-more summary::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); }
 .nav-more summary:hover, .nav-more[open] summary, .nav-more[data-here] summary { background: var(--line-2); }
 .nav-menu { position: absolute; right: 0; top: calc(100% + 8px); display: grid; min-width: 15rem; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-@media (max-width: 1180px) {
+@media (max-width: 1260px) {
   .theme-btn { margin-left: auto; }
   .nav-toggle { margin-left: 0; }
   .site-header .wrap { gap: 10px; }
@@ -843,3 +843,59 @@ div.opt { cursor: default; }
 .wk-next { margin: 18px 0; max-width: 40rem; }
 .wk-next p { margin: 4px 0 12px; }
 .wk-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ---------------- GRE practice (gre-mock-test.html) ---------------- */
+.g-four .big-number { font-size: 1.7rem; white-space: nowrap; }
+.g-tests { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 14px 0; }
+a.g-test { display: grid; gap: 4px; padding: 16px 18px; text-decoration: none; color: var(--ink) !important; }
+a.g-test:hover { border-color: var(--edge); }
+a.g-test span { color: var(--muted); font-size: .9rem; }
+.g-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: flex-end; }
+.btn.is-on { border-color: var(--review); color: var(--review) !important; background: var(--review-bg); }
+.wk-dot.marked { box-shadow: inset 0 -4px 0 var(--review); }
+.g-passage { background: var(--alt); border-radius: var(--radius-sm); padding: 14px 16px; margin-bottom: 16px; line-height: 1.7; max-height: 60vh; overflow: auto; }
+.g-passage p { margin: 0 0 .75em; }
+.g-passage p:last-child { margin: 0; }
+.g-sent { font: inherit; color: inherit; background: none; border: 0; padding: 2px 0; margin: 0; text-align: left; cursor: pointer; display: inline; border-radius: 4px; }
+button.g-sent:hover { background: var(--brand-soft); }
+.g-sent.selected { background: var(--brand-soft); box-shadow: inset 0 -2px 0 var(--brand); }
+.g-sent.right { background: var(--good-bg); box-shadow: inset 0 -2px 0 var(--good); }
+.g-sent.wrong { background: var(--bad-bg); box-shadow: inset 0 -2px 0 var(--bad); }
+.g-inst { font-size: .88rem; color: var(--muted); margin: 0 0 10px; }
+.g-given { text-align: center; margin: 0 0 12px; font-size: 1.05rem; }
+.g-qc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 16px; }
+.g-qc > div { background: var(--alt); border-radius: var(--radius-sm); padding: 12px 14px; font-size: 1.05rem; overflow-wrap: anywhere; }
+.g-qc small { display: block; font-weight: 600; color: var(--muted); font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+.g-blanks { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+.g-blanks h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; font-family: var(--font-body); }
+.opt .letter.sq { border-radius: 7px; }
+.g-num { display: flex; align-items: center; gap: 10px; }
+.g-num input { font: inherit; font-size: 1.1rem; width: 9.5rem; max-width: 100%; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 11px; background: var(--surface); color: var(--ink); }
+.g-num input:focus { outline: none; border-color: var(--brand); }
+.g-frac { display: inline-grid; gap: 6px; }
+.g-frac i { display: block; height: 2px; background: var(--ink); border-radius: 2px; }
+.g-calc { position: fixed; right: 14px; bottom: 14px; z-index: 40; width: 220px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 12px; box-shadow: 0 14px 44px rgba(0, 0, 0, .2); }
+.g-calc .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: .9rem; }
+.g-calc output { display: block; text-align: right; font-size: 1.3rem; font-variant-numeric: tabular-nums; padding: 8px 10px; background: var(--alt); border-radius: 10px; margin-bottom: 8px; overflow: hidden; min-height: 1.7em; }
+.g-calc .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.g-calc .keys button { font: inherit; font-size: 1rem; padding: 10px 0; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.g-calc .keys button.op { background: var(--alt); }
+.g-calc .keys button.eq { background: var(--brand-fill); border-color: var(--brand-fill); color: #fff; grid-column: span 2; }
+.g-score { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 18px 0 10px; max-width: 40rem; }
+.g-score .card { padding: 16px 18px; }
+.g-fix { padding-left: 1.3em; max-width: 44rem; }
+.g-fix li { margin-bottom: .7em; }
+.g-bars { display: grid; gap: 10px; margin: 12px 0; max-width: 44rem; }
+.g-bar { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: .93rem; }
+.g-bar .track { display: block; height: 10px; border-radius: 999px; background: var(--line-2); overflow: hidden; }
+.g-bar .fill { display: block; height: 100%; border-radius: 999px; background: var(--brand-fill); }
+.g-bar .fill.low { background: var(--bad-fill); }
+.g-bar .fill.high { background: var(--good-fill); }
+.g-bar .n { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink-2); }
+@media (max-width: 600px) {
+  .g-bar { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; }
+  .g-bar .track { grid-column: 1 / -1; grid-row: 2; }
+  .wk-bar { flex-wrap: wrap; }
+  .g-calc { right: 8px; bottom: 8px; }
+  .g-passage { max-height: none; }
+}
