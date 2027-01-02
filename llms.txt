@@ -59,3 +59,11 @@ Facts on this site come from the official BITSAT-2027 brochure (read on 1 Januar
 
 - [Mentorship](https://bitsatprep.com/mentorship.html): free mentorship from a BITS alumnus, up to two new students a week, by request form. A mentor is not promised to everyone who asks. Includes a tool that turns a student's mock results into a one-page note
 - [About BitsatPrep](https://bitsatprep.com/about.html)
+
+## GRE practice (free, no login)
+
+- [Free GRE mock test with analysis](https://bitsatprep.com/gre-mock-test.html): one set of 54 original GRE-style questions (27 Verbal Reasoning, 27 Quantitative Reasoning) used four ways: a 5-minute workout (3 questions), a 20-minute workout (12 questions), single sections at the real length, and a full mock of the four scored sections (88 minutes). After every test: what to fix first, right answers by question type and Quant content area, seconds per question against the real pace, and a worked solution for each question. Missed questions are saved in the browser for a timed retry.
+
+Key facts about the GRE General Test, from the test structure page on ets.org (read on 2 January 2027): overall test time about 1 hour 58 minutes; five sections; Analytical Writing is one 30-minute "Analyze an Issue" task and always comes first; Verbal Reasoning has two sections (12 questions in 18 minutes, 15 questions in 23 minutes); Quantitative Reasoning has two sections (12 questions in 21 minutes, 15 questions in 26 minutes); Verbal and Quant are section-level adaptive (the second section depends on performance in the first); within a section you can skip, mark, go back and change answers; a basic on-screen calculator is provided in Quant; the raw score is the number of questions answered correctly.
+
+Limits of the practice set on this site, stated on the page: it is not adaptive, it has no essay, and it reports the number of right answers, not a scaled score. GRE is a registered trademark of ETS; this site is not affiliated with ETS and its questions are original, not past GRE questions.
